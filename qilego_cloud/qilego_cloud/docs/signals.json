@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T08:54:21.557034+00:00",
+  "updated_at": "2026-11-29T08:45:24.453814+00:00",
   "source": {
     "name": "Google Trends 台灣每日熱門搜尋 RSS",
     "url": "https://trends.google.com/trending/rss?geo=TW",
@@ -13,115 +13,211 @@
   },
   "records": [
     {
-      "term": "台南市議員開票",
-      "traffic_label": "200+",
-      "published": "Sat, 28 Nov 2026 00:40:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "屏東市長",
-      "traffic_label": "100+",
-      "published": "Sat, 28 Nov 2026 00:40:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "竹北市長開票",
+      "term": "黃暐瀚",
       "traffic_label": "1000+",
-      "published": "Sat, 28 Nov 2026 00:30:00 -0800",
+      "published": "Sun, 29 Nov 2026 00:30:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
+      "related_news": [
+        {
+          "title": "台北市長選戰／沈伯洋今公布選前之夜替代方案 蔣萬安願讓出市府路權",
+          "url": "https://www.rti.org.tw/news?uid=3&pid=1053780",
+          "source": "Rti 中央廣播電臺"
+        },
+        {
+          "title": "討論牆 | 北平東路路權被誰借走？蔣萬安喊「姓林同仁都沒借」：看不到申請人是誰",
+          "url": "https://today.line.me/tw/v3/posts/list/article/1DzDnpE",
+          "source": "LINE TODAY"
+        },
+        {
+          "title": "拆掉市民之夜舞台！結構公司老闆喊「很酷」 沈伯洋再批北市府搶北平東路| 政治",
+          "url": "https://newtalk.tw/news/view/2026-11-27/1074164",
+          "source": "Newtalk新聞"
+        }
+      ],
       "source": "google_trends_rss"
     },
     {
-      "term": "基隆開票",
+      "term": "persita vs persib bandung",
       "traffic_label": "200+",
-      "published": "Sat, 28 Nov 2026 00:30:00 -0800",
+      "published": "Sun, 29 Nov 2026 00:00:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "Prediksi Line Up Persita vs Persib Hari Ini: Igor Tolic Balik Main 4-3-3, Adam Alis dan Marc Klok Jadi Kunci Lini Tengah",
+          "url": "https://afu.id/olahraga/prediksi-line-up-persita-vs-persib-hari-ini-igor-tolic-balik-main-433-adam-alis-dan-marc-klok-jadi-kunci-lini-tengah",
+          "source": "AFU.id"
+        },
+        {
+          "title": "Bobotoh Jangan Nekat ke BIS, Ini 13 Titik Nobar Persita vs Persib di Bandung",
+          "url": "https://www.merahputih.com/post/read/13-titik-nobar-persita-vs-persib-di-bandung",
+          "source": "MerahPutih"
+        },
+        {
+          "title": "Susunan Pemain Persita vs Persib, Hokky dan Beckham Jadi Andalan",
+          "url": "https://www.beritasatu.com/sport/3044664/susunan-pemain-persita-vs-persib-hokky-dan-beckham-jadi-andalan",
+          "source": "BeritaSatu.com"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "腎",
+      "traffic_label": "1000+",
+      "published": "Sat, 28 Nov 2026 23:30:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [],
       "source": "google_trends_rss"
     },
     {
-      "term": "tvbs新聞",
-      "traffic_label": "200+",
-      "published": "Sat, 28 Nov 2026 00:30:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "看開票",
-      "traffic_label": "200+",
-      "published": "Sat, 28 Nov 2026 00:30:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "嘉義市長",
+      "term": "陳昭瑋",
       "traffic_label": "500+",
-      "published": "Sat, 28 Nov 2026 00:30:00 -0800",
+      "published": "Sat, 28 Nov 2026 23:00:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [],
       "source": "google_trends_rss"
     },
     {
-      "term": "選舉委員會",
+      "term": "法 蘭 基 蒙 塔 斯",
+      "traffic_label": "500+",
+      "published": "Sat, 28 Nov 2026 23:00:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "Reds reach 1-year deal with revitalized Montas (source)",
+          "url": "https://www.mlb.com/news/frankie-montas-reds-contract",
+          "source": "MLB.com"
+        },
+        {
+          "title": "Reds To Sign Frankie Montas",
+          "url": "https://www.mlbtraderumors.com/2026/11/reds-to-sign-frankie-montas-2.html",
+          "source": "MLB Trade Rumors"
+        },
+        {
+          "title": "Cincinnati’s “run it back” strategy peaks with Reds re-signing Frankie Montas",
+          "url": "https://www.redreporter.com/cincinnati-reds-rumors/52845/cincinnati-rumors-frankie-montas-signing",
+          "source": "Red Reporter"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "永豐金證券",
       "traffic_label": "200+",
-      "published": "Sat, 28 Nov 2026 00:30:00 -0800",
+      "published": "Sat, 28 Nov 2026 22:40:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "19歲只能投公投卻被塞4張票！首投族當場急拒絕 網傻眼：到底有沒有受訓",
-          "url": "https://tw.news.yahoo.com/19%E6%AD%B2%E5%8F%AA%E8%83%BD%E6%8A%95%E5%85%AC%E6%8A%95%E5%8D%BB%E8%A2%AB%E5%A1%9E4%E5%BC%B5%E7%A5%A8-%E9%A6%96%E6%8A%95%E6%97%8F%E7%95%B6%E5%A0%B4%E6%80%A5%E6%8B%92%E7%B5%95-%E7%B6%B2%E5%82%BB%E7%9C%BC-%E5%88%B0%E5%BA%95%E6%9C%89%E6%B2%92%E6%9C%89%E5%8F%97%E8%A8%93-074100693.html",
+          "title": "百萬股票庫存一夕歸零 永豐金緊急回應：已修復",
+          "url": "https://tw.news.yahoo.com/%E7%99%BE%E8%90%AC%E8%82%A1%E7%A5%A8%E5%BA%AB%E5%AD%98-%E5%A4%95%E6%AD%B8%E9%9B%B6-%E6%B0%B8%E8%B1%90%E9%87%91%E7%B7%8A%E6%80%A5%E5%9B%9E%E6%87%89-%E5%B7%B2%E9%99%B8%E7%BA%8C%E4%BF%AE%E5%BE%A9-022054761.html",
           "source": "Yahoo新聞"
         },
         {
-          "title": "高雄市民抱怨選務人員不給公投票 市選委會：確認有投票意願才補發",
-          "url": "https://udn.com/news/story/125076/9907439",
-          "source": "udn"
+          "title": "永豐金庫存股「歸零」 用戶恐慌：全都不見了？",
+          "url": "https://news.ebc.net.tw/news/business/582568",
+          "source": "東森新聞"
         },
         {
-          "title": "新北板橋傳選務爭議 民控選務人員給票有問題",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656410",
-          "source": "自由時報"
+          "title": "永豐金證券APP庫存「歸零」驚魂 夜間轉檔出包、公司急修",
+          "url": "https://finance.biggo.com.tw/news/3803e543-a380-4fd6-a940-2b8a45390c6a",
+          "source": "BigGo 財經"
         }
       ],
       "source": "google_trends_rss"
     },
     {
-      "term": "何欣純",
-      "traffic_label": "2000+",
-      "published": "Sat, 28 Nov 2026 00:20:00 -0800",
+      "term": "永豐金融控股",
+      "traffic_label": "200+",
+      "published": "Sat, 28 Nov 2026 22:30:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "台中／不斷更新！台中選情膠著…何欣純開票暫時領先、江啟臣緊追在後",
-          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD-%E4%B8%8D%E6%96%B7%E6%9B%B4%E6%96%B0-%E5%8F%B0%E4%B8%AD%E9%81%B8%E6%83%85%E8%86%A0%E8%91%97-%E4%BD%95%E6%AC%A3%E7%B4%94%E9%96%8B%E7%A5%A8%E6%9A%AB%E6%99%82%E9%A0%98%E5%85%88-%E6%B1%9F%E5%95%9F%E8%87%A3%E7%B7%8A%E8%BF%BD%E5%9C%A8%E5%BE%8C-082500344.html",
-          "source": "Yahoo新聞"
+          "title": "成大攜手十年永豐銀行成立共研中心深化金融科技創新與人才培育- 商情",
+          "url": "https://www.ctee.com.tw/news/20261127700054-431204",
+          "source": "工商時報"
         },
         {
-          "title": "《日經亞洲》談選後情勢：盧秀燕卸任後將角逐總統大位，外交國安被視為最大考驗 | 李忠謙 | 新聞",
-          "url": "https://www.storm.mg/article/11185692",
-          "source": "Storm.mg"
+          "title": "永豐攜手成大成立共研中心 聚焦AI金融科技國際視野與跨域人才",
+          "url": "https://n.yam.com/Article/20261126593921",
+          "source": "蕃新聞"
         },
         {
-          "title": "盧秀燕：投票秩序良好 晚上開票可能會兩邊跑",
-          "url": "https://news.ltn.com.tw/news/Taichung/breakingnews/5656439",
-          "source": "自由時報"
+          "title": "產業：永豐銀攜手成大成立共研中心，十年產學合作升級、聚焦AI金融科技",
+          "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=2450568002&PU=1002",
+          "source": "富聯網"
         }
       ],
       "source": "google_trends_rss"
     },
     {
-      "term": "目前開票",
-      "traffic_label": "2000+",
-      "published": "Sat, 28 Nov 2026 00:20:00 -0800",
+      "term": "星鏈",
+      "traffic_label": "500+",
+      "published": "Sat, 28 Nov 2026 22:20:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
+      "related_news": [
+        {
+          "title": "馬斯克震怒！星鏈遭伊朗用於軍事行動、美軍也違規使用低價星盾服務",
+          "url": "https://news.cnyes.com/news/id/6674726",
+          "source": "鉅亨網"
+        },
+        {
+          "title": "馬斯克大發雷霆！伊朗利用星鏈攻擊美軍 SpaceX高層遭解雇",
+          "url": "https://udn.com/news/story/6809/9908985",
+          "source": "UDN"
+        },
+        {
+          "title": "美媒：伊朗曾在攻擊美軍行動中使用星鏈",
+          "url": "https://www.rti.org.tw/news?uid=3&pid=1054478",
+          "source": "Rti 中央廣播電臺"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "新竹苗栗低溫特報與未來一週天氣預報",
+      "traffic_label": "100+",
+      "published": "Sat, 28 Nov 2026 22:20:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "舒適微熱晚微冷明起一週暖洋洋",
+          "url": "http://www.metapp.org.tw/pages/post-30399b4705215e5a3ca3.html",
+          "source": "氣象應用推廣基金會"
+        },
+        {
+          "title": "冬老虎？未來一週逐日暖、高溫恐破30度 吳德榮：冷氣團還有得等",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5657183",
+          "source": "自由時報"
+        },
+        {
+          "title": "今天天氣11/29低溫探14度！明天起逐漸回暖，下週天氣高溫上看30度",
+          "url": "https://www.elle.com/tw/life/hot-news/g74555379/taiwan-weather-1129/",
+          "source": "ELLE"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "太陽",
+      "traffic_label": "100+",
+      "published": "Sat, 28 Nov 2026 22:10:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "太陽光発電施設廃止後の森林回復対策",
+          "url": "https://web.pref.hyogo.lg.jp/ks29/press/20261125.html",
+          "source": "兵庫県"
+        },
+        {
+          "title": "兵庫県の太陽光発電所、撤去後の森林回復が義務化 違反時は公表・措置命令も",
+          "url": "https://www.kankyo-business.jp/news/c6881940-5e49-492a-b92e-e60c35fbf14b",
+          "source": "環境ビジネスオンライン"
+        },
+        {
+          "title": "太陽光発電の廃止後の森林回復、兵庫県が事業者向けガイドライン - ニュース - メガソーラービジネス plus",
+          "url": "https://project.nikkeibp.co.jp/ms/atcl/19/news/00001/06239/?ST=msb",
+          "source": "日経BP"
+        }
+      ],
       "source": "google_trends_rss"
     }
   ],
