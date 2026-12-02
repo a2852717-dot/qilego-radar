@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T17:23:52.388627+00:00",
+  "updated_at": "2026-12-02T22:43:06.607574+00:00",
   "source": {
     "name": "Google Trends 台灣每日熱門搜尋 RSS",
     "url": "https://trends.google.com/trending/rss?geo=TW",
@@ -13,215 +13,193 @@
   },
   "records": [
     {
-      "term": "michael caine",
-      "traffic_label": "200+",
-      "published": "Tue, 1 Dec 2026 09:10:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "Michael Caine Dies: Oscar-Winning Star Of ‘Hannah And Her Sisters’, ‘Alfie’ And Batman Franchise Was 93.",
-          "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
-          "source": "Deadline"
-        }
-      ],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "謝立功",
-      "traffic_label": "100+",
-      "published": "Tue, 1 Dec 2026 08:10:00 -0800",
+      "term": "台積電",
+      "traffic_label": "1000+",
+      "published": "Wed, 2 Dec 2026 14:30:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [],
       "source": "google_trends_rss"
     },
     {
-      "term": "寒流",
-      "traffic_label": "1000+",
-      "published": "Tue, 1 Dec 2026 07:20:00 -0800",
+      "term": "費城半導體指數",
+      "traffic_label": "2000+",
+      "published": "Wed, 2 Dec 2026 14:20:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "1張圖看懂為什麼會有寒流 專家：本周極區冷空氣很乖",
-          "url": "https://udn.com/news/story/7266/9912065",
-          "source": "UDN"
-        },
-        {
-          "title": "明天的天氣/寒流何時來？「這1天起變天」轉雨降溫探17度， 本周天氣一次看",
-          "url": "https://www.storm.mg/lifestyle/11186842",
-          "source": "Storm.mg"
-        },
-        {
-          "title": "12月飆30度高溫！寒流究竟何時來？專家點出「4大關鍵指標」",
-          "url": "https://tw.news.yahoo.com/12%E6%9C%88%E9%A3%8630%E5%BA%A6%E9%AB%98%E6%BA%AB-%E5%AF%92%E6%B5%81%E7%A9%B6%E7%AB%9F%E4%BD%95%E6%99%82%E4%BE%86-%E5%B0%88%E5%AE%B6%E9%BB%9E%E5%87%BA-4%E5%A4%A7%E9%97%9C%E9%8D%B5%E6%8C%87%E6%A8%99-031300142.html",
-          "source": "Yahoo新聞"
-        }
-      ],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "彭金隆",
-      "traffic_label": "100+",
-      "published": "Tue, 1 Dec 2026 07:20:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "台股劇震會重現「漲跌幅限制」措施？限空令何時退場？彭金隆這樣說- 金融",
-          "url": "https://www.ctee.com.tw/news/20261130700724-430301",
-          "source": "工商時報"
-        },
-        {
-          "title": "〈財委會質詢〉彭金隆：處置股檢討最快年底公布 2027關鍵字選「鑫」期許三業共榮",
-          "url": "https://news.cnyes.com/news/id/6675424",
-          "source": "鉅亨網"
-        },
-        {
-          "title": "藍委憂四貸同堂槓桿綠委盼ETF調整揭露- 財經新聞",
-          "url": "https://news.pchome.com.tw/finance/awakening/20261130/index-17960109934705043003.html",
-          "source": "PChome Online 新聞"
-        }
-      ],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "coco都可",
-      "traffic_label": "500+",
-      "published": "Tue, 1 Dec 2026 07:20:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "星巴克連3天「大杯飲品半價」！ CoCo都可咖啡買1送1",
-          "url": "https://tw.news.yahoo.com/%E6%98%9F%E5%B7%B4%E5%85%8B%E9%80%A33%E5%A4%A9-%E5%A4%A7%E6%9D%AF%E9%A3%B2%E5%93%81%E5%8D%8A%E5%83%B9-coco%E9%83%BD%E5%8F%AF%E5%92%96%E5%95%A1%E8%B2%B71%E9%80%811-001500923.html",
-          "source": "Yahoo新聞"
-        },
-        {
-          "title": "星巴克熊寶寶換上羽絨冬裝！大熊還揹迷你斜背包、全台僅兩門市首賣",
-          "url": "https://istyle.ltn.com.tw/article/41772",
-          "source": "自由時報"
-        },
-        {
-          "title": "星巴克12/2香烤蘋果那堤回歸、草莓蜜桃茶登場！羽絨Bearista熊與台北限定提袋亮相",
-          "url": "https://travel.yam.com/article/141768",
-          "source": "輕旅行"
-        }
-      ],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "spacex 股票",
-      "traffic_label": "200+",
-      "published": "Tue, 1 Dec 2026 07:10:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "SpaceX與特斯拉傳年底合併！盟立、所羅門10檔機器人概念股飆漲停",
-          "url": "https://tw.stock.yahoo.com/news/spacex%E8%88%87%E7%89%B9%E6%96%AF%E6%8B%89%E5%82%B3%E5%B9%B4%E5%BA%95%E5%90%88%E4%BD%B5%EF%BC%81%E7%9B%9F%E7%AB%8B%E3%80%81%E6%89%80%E7%BE%85%E9%96%8010%E6%AA%94%E6%A9%9F%E5%99%A8%E4%BA%BA%E6%A6%82%E5%BF%B5%E8%82%A1%E9%A3%86%E6%BC%B2%E5%81%9C-024604739.html",
+          "title": "AI股滿血復活！費半狂飆4.71% 台指期夜盤暴漲",
+          "url": "https://tw.stock.yahoo.com/news/ai%E8%82%A1%E6%BB%BF%E8%A1%80%E5%BE%A9%E6%B4%BB-%E8%B2%BB%E5%8D%8A%E7%8B%82%E9%A3%864-71-%E5%8F%B0%E6%8C%87%E6%9C%9F%E5%A4%9C%E7%9B%A4%E6%9A%B4%E6%BC%B2-224445350.html",
           "source": "Yahoo股市"
         },
         {
-          "title": "馬斯克合成 AI 巨獸 SpaceX 合併特斯拉快了 鴻海、緯創等利多",
-          "url": "https://money.udn.com/money/story/5612/9911862",
-          "source": "經濟日報"
+          "title": "〈美股早盤〉AI買氣回來了！輝達跳漲助攻 主要指數開高",
+          "url": "https://m.cnyes.com/news/id/6677307",
+          "source": "鉅亨網"
         },
         {
-          "title": "SpaceX 近期有望併 Tesla？恐須溢價 20%、監管添憂",
-          "url": "https://finance.technews.tw/2026/11/30/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire/",
-          "source": "TechNews 科技新報"
+          "title": "《美股》輝達、Anthropic等AI股衝 費半、那指嗨-新聞內容-基金",
+          "url": "https://www.moneydj.com/funddj/ya/yp050000.djhtm?a=9d120b1d-0ec2-4291-96c3-0cfc55bcb911",
+          "source": "MoneyDJ"
         }
       ],
       "source": "google_trends_rss"
     },
     {
-      "term": "be stock",
+      "term": "spacex 股價",
+      "traffic_label": "200+",
+      "published": "Wed, 2 Dec 2026 14:20:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "SpaceX部署100萬顆衛星 台廠10強股價旺",
+          "url": "https://tw.news.yahoo.com/spacex%E9%83%A8%E7%BD%B2100%E8%90%AC%E9%A1%86%E8%A1%9B%E6%98%9F-%E5%8F%B0%E5%BB%A010%E5%BC%B7%E8%82%A1%E5%83%B9%E6%97%BA-235000843.html",
+          "source": "Yahoo新聞"
+        },
+        {
+          "title": "太空AI資料中心帶旺「3族群」 法人點名華通、昇達科有望受惠",
+          "url": "https://fnc.ebc.net.tw/fncnews/business/223808",
+          "source": "東森電視"
+        },
+        {
+          "title": "SpaceX百萬顆Starmind衛星部署獲綠燈 太空算力供應鏈迎商機",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=776686",
+          "source": "DIGITIMES"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "世界棒球12強賽",
       "traffic_label": "100+",
-      "published": "Tue, 1 Dec 2026 07:10:00 -0800",
+      "published": "Wed, 2 Dec 2026 14:20:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "SpaceX to use Bloom fuel cells for Texas AI data center, Bloomberg News reports",
-          "url": "https://www.reuters.com/business/energy/spacex-use-bloom-fuel-cells-texas-ai-data-center-bloomberg-news-reports-2026-11-30/",
-          "source": "Reuters"
-        },
-        {
-          "title": "SpaceX to Use Bloom Energy Systems at Huge Texas Data Center",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-30/spacex-to-use-bloom-energy-systems-at-massive-texas-data-center",
-          "source": "Bloomberg.com"
-        },
-        {
-          "title": "Elon Musk Just Helped Nancy Pelosi Make 2.87x Her Congressional Salary With One SpaceX Announcement",
-          "url": "https://www.benzinga.com/news/politics/26/12/63749636/elon-musk-just-helped-nancy-pelosi-make-2-87x-her-congressional-salary-with-one-spacex-announcement",
-          "source": "Benzinga"
-        }
-      ],
+      "related_news": [],
       "source": "google_trends_rss"
     },
     {
-      "term": "曾峻岳",
-      "traffic_label": "1000+",
-      "published": "Tue, 1 Dec 2026 07:00:00 -0800",
+      "term": "巴塞隆納 對 馬德里競技",
+      "traffic_label": "200+",
+      "published": "Wed, 2 Dec 2026 14:10:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "MLB／韓籍重砲旅美夢恐破滅？美媒爆乏人問津 亞洲選手拚簽約剩曾峻岳",
-          "url": "https://tw.sports.yahoo.com/news/mlb-%E9%9F%93%E7%B1%8D%E9%87%8D%E7%A0%B2%E6%97%85%E7%BE%8E%E5%A4%A2%E6%81%90%E7%A0%B4%E6%BB%85-%E7%BE%8E%E5%AA%92%E7%88%86%E4%B9%8F%E4%BA%BA%E5%95%8F%E6%B4%A5-%E4%BA%9E%E6%B4%B2%E9%81%B8%E6%89%8B%E6%8B%9A%E7%B0%BD%E7%B4%84%E5%89%A9%E6%9B%BE%E5%B3%BB%E5%B2%B3-061400423.html",
+          "title": "足球運彩分析》12/3 馬德里競技客場復仇之戰 巴塞隆納主場嚴防備戰",
+          "url": "https://tw.sports.yahoo.com/news/%E8%B6%B3%E7%90%83%E9%81%8B%E5%BD%A9%E5%88%86%E6%9E%90%E3%80%8B123-%E9%A6%AC%E5%BE%B7%E9%87%8C%E7%AB%B6%E6%8A%80%E5%AE%A2%E5%A0%B4%E5%BE%A9%E4%BB%87%E4%B9%8B%E6%88%B0-%E5%B7%B4%E5%A1%9E%E9%9A%86%E7%B4%8D%E4%B8%BB%E5%A0%B4%E5%9A%B4%E9%98%B2%E5%82%99%E6%88%B0-080928166.html",
           "source": "Yahoo運動"
         },
         {
-          "title": "中職／曾峻岳獲2支美職國聯球隊報價不受封館影響交涉期至22日 | 棒球 | 運動",
-          "url": "https://udn.com/news/story/7001/9913310",
-          "source": "UDN"
+          "title": "足球智庫／西甲龍頭矛盾大戰 巴薩火力強大看好擊退馬競 | Go Goal 勁球網",
+          "url": "https://today.line.me/tw/v3/article/DRqeNwo",
+          "source": "LINE TODAY"
         },
         {
-          "title": "赴美機票都訂了！韓國29轟重砲盧施煥留韓華　美媒看見一項隱憂",
-          "url": "https://sports.ettoday.net/news/3281304",
-          "source": "ETtoday運動雲"
+          "title": "【西甲】最強之矛即將對決最佳之盾 馬德里競技成Flick戰術體系重要考驗｜西班牙足球甲級聯賽",
+          "url": "https://www.dazn.com/zh-TW/news/%E8%B6%B3%E7%90%83/%E8%A5%BF%E7%94%B2%E6%9C%80%E5%BC%B7%E4%B9%8B%E7%9F%9B%E5%8D%B3%E5%B0%87%E5%B0%8D%E6%B1%BA%E6%9C%80%E4%BD%B3%E4%B9%8B%E7%9B%BE%E9%A6%AC%E5%BE%B7%E9%87%8C%E7%AB%B6%E6%8A%80%E6%88%90flick%E6%88%B0%E8%A1%93%E9%AB%94%E7%B3%BB%E9%87%8D%E8%A6%81%E8%80%83%E9%A9%97%E8%A5%BF%E7%8F%AD%E7%89%99%E8%B6%B3%E7%90%83%E7%94%B2%E7%B4%9A%E8%81%AF%E8%B3%BD/1y0o7l41g5q7w18ob5ohs0yd1u",
+          "source": "DAZN"
         }
       ],
       "source": "google_trends_rss"
     },
     {
-      "term": "voltron",
+      "term": "newcastle đấu với man utd",
       "traffic_label": "200+",
-      "published": "Tue, 1 Dec 2026 07:00:00 -0800",
+      "published": "Wed, 2 Dec 2026 14:10:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "‘Voltron’ Trailer: Henry Cavill Stars in Live-Action Movie About ’80s Animated Mech Series",
-          "url": "https://variety.com/2026/film/news/voltron-trailer-henry-cavill-live-action-movie-1236961211/",
-          "source": "Variety"
+          "title": "ΖΩΝΤΑΝΑ Νιούκαστλ εναντίον Μάντσεστερ Γιουνάιτεντ Ζωντανά: Ο αγώνας βρίσκεται σε εξέλιξη",
+          "url": "https://www.vietnam.vn/el/truc-tieptruc-tiep-newcastle-vs-manchester-united-tran-dau-dang-dien-ra",
+          "source": "Vietnam.vn"
         },
         {
-          "title": "‘Voltron’ Trailer: First Look at Live-Action Reboot of 1980s Series Starring Henry Cavill",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/voltron-movie-trailer-1236765666/",
-          "source": "The Hollywood Reporter"
+          "title": "Man Utd lún sâu hơn ở nhóm xuống hạng",
+          "url": "https://vnexpress.net/man-utd-lun-sau-hon-o-nhom-xuong-hang-5151670.html",
+          "source": "VnExpress"
         },
         {
-          "title": "Watch: Henry Cavill recruits pilots in live-action 'Voltron' teaser",
-          "url": "https://www.yahoo.com/entertainment/movies/trailers/articles/watch-henry-cavill-recruits-pilots-155714579.html",
-          "source": "Yahoo"
+          "title": "Kết quả - tỷ số Newcastle vs MU, 03h15 ngày 3/12: Cú sốc tiếp theo",
+          "url": "https://thethao247.vn/426-ket-qua-bong-da-newcastle-vs-mu-03h15-hom-nay-3-12-c2-d448945.html",
+          "source": "Thể Thao 247"
         }
       ],
       "source": "google_trends_rss"
     },
     {
-      "term": "youtube recap",
+      "term": "軍 公教",
+      "traffic_label": "2000+",
+      "published": "Wed, 2 Dec 2026 14:00:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "newcastle vs man utd",
       "traffic_label": "200+",
-      "published": "Tue, 1 Dec 2026 06:40:00 -0800",
+      "published": "Wed, 2 Dec 2026 13:50:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "YouTube launches year-end recaps for videos and music",
-          "url": "https://tech.yahoo.com/streaming/articles/youtube-launches-end-recaps-videos-140000731.html",
-          "source": "Yahoo Tech"
+          "title": "Newcastle 2-1 Man Utd (Dec 2, 2026) Game Analysis",
+          "url": "https://www.espn.com/soccer/report/_/gameId/401879217",
+          "source": "ESPN"
         },
         {
-          "title": "YouTube’s yearly video Recap lets you look all the way back to 2020",
-          "url": "https://www.theverge.com/streaming/1047902/youtube-video-recap-2026-features",
-          "source": "The Verge"
+          "title": "Barnes double piles on Manchester United misery for Pochettino in Newcastle win",
+          "url": "https://www.theguardian.com/football/2026/dec/02/newcastle-manchester-united-premier-league-match-report",
+          "source": "The Guardian"
         },
         {
-          "title": "Your YouTube Recap 2026 is here",
-          "url": "https://blog.youtube/news-and-events/youtube-recap-2026/",
-          "source": "YouTube Official Blog"
+          "title": "Newcastle vs Manchester United LIVE: Premier League",
+          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/2/newcastle-vs-manchester-united-live-premier-league",
+          "source": "Al Jazeera"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "barcelona vs atlético madrid",
+      "traffic_label": "200+",
+      "published": "Wed, 2 Dec 2026 13:50:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "Lamine Yamal, del baile de época a la alarma por lesión en el Barça-Atlético",
+          "url": "https://www.sport.es/es/noticias/barca/baile-bestial-lamine-yamal-atletico-137119222",
+          "source": "SPORT"
+        },
+        {
+          "title": "Raphinha recupera el trono de los once metros",
+          "url": "https://www.comuniate.com/noticias/39466/raphinha-recupera-el-trono-de-los-once-metros",
+          "source": "Comuniate"
+        },
+        {
+          "title": "LaLiga EA Sports",
+          "url": "https://www.eldiariomontanes.es/deportes/futbol/directos/liga-primera/2026-2027/fc-barcelona-atletico-de-madrid-238-236-0-23-sd.html",
+          "source": "El Diario Montañés"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "นิวคาสเซิล พบ แมนยู",
+      "traffic_label": "100+",
+      "published": "Wed, 2 Dec 2026 13:50:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "นิวคาสเซิล พบกับ แมนฯ ยูไนเต็ด: หวังว่าหลังฝนหยุดแล้ว แสงแดดจะส่องสว่าง",
+          "url": "https://www.vietnam.vn/th/newcastle-man-united-hy-vong-sau-con-mua-troi-se-sang",
+          "source": "Vietnam.vn"
+        },
+        {
+          "title": "LIVE ดูบอลสด นิวคาสเซิล พบ แมนยู บอลวันนี้ (3 ธ.ค. 69) 03.15 น. พรีเมียร์ลีก 2026-27",
+          "url": "https://www.thairath.co.th/sport/eurofootball/premierleague/2974816",
+          "source": "thairath.co.th"
+        },
+        {
+          "title": "\"ผีแดง\" ยังไม่ฟื้นบุกแพ้ \"สาลิกาดง\" ไม่ชนะ 11 เกมติด",
+          "url": "https://www.dailynews.co.th/news/6409553/",
+          "source": "เดลินิวส์"
         }
       ],
       "source": "google_trends_rss"
