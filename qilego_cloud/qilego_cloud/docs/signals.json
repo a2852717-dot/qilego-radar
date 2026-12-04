@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T22:43:06.607574+00:00",
+  "updated_at": "2026-12-04T01:58:59.146915+00:00",
   "source": {
     "name": "Google Trends 台灣每日熱門搜尋 RSS",
     "url": "https://trends.google.com/trending/rss?geo=TW",
@@ -13,193 +13,161 @@
   },
   "records": [
     {
-      "term": "台積電",
-      "traffic_label": "1000+",
-      "published": "Wed, 2 Dec 2026 14:30:00 -0800",
+      "term": "epic games",
+      "traffic_label": "100+",
+      "published": "Thu, 3 Dec 2026 17:30:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "Fortnite arrives on Linux in Beta but not for SteamOS yet",
+          "url": "https://www.gamingonlinux.com/2026/12/fortnite-arrives-on-linux-in-beta-but-not-for-steamos-yet/",
+          "source": "GamingOnLinux"
+        },
+        {
+          "title": "Epic Games Brings Fortnite to Linux with Easy Anti-Cheat via Proton",
+          "url": "https://9to5linux.com/epic-games-brings-fortnite-to-linux-with-easy-anti-cheat-via-proton",
+          "source": "9to5Linux"
+        },
+        {
+          "title": "Epic Games brings Fortnite to Linux with EAC v2, but Steam Deck and Steam Machine miss out — 'the ball is in Valve's court'",
+          "url": "https://www.tomshardware.com/video-games/pc-gaming/epic-games-brings-fortnite-to-linux-with-eac-v2-but-steam-deck-and-steam-machine-miss-out-the-ball-is-in-valves-court",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "昇達科",
+      "traffic_label": "200+",
+      "published": "Thu, 3 Dec 2026 17:20:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [],
       "source": "google_trends_rss"
     },
     {
-      "term": "費城半導體指數",
-      "traffic_label": "2000+",
-      "published": "Wed, 2 Dec 2026 14:20:00 -0800",
+      "term": "敬鵬股價",
+      "traffic_label": "500+",
+      "published": "Thu, 3 Dec 2026 17:20:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "聯茂",
+      "traffic_label": "200+",
+      "published": "Thu, 3 Dec 2026 17:10:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "AI股滿血復活！費半狂飆4.71% 台指期夜盤暴漲",
-          "url": "https://tw.stock.yahoo.com/news/ai%E8%82%A1%E6%BB%BF%E8%A1%80%E5%BE%A9%E6%B4%BB-%E8%B2%BB%E5%8D%8A%E7%8B%82%E9%A3%864-71-%E5%8F%B0%E6%8C%87%E6%9C%9F%E5%A4%9C%E7%9B%A4%E6%9A%B4%E6%BC%B2-224445350.html",
+          "title": "聯茂受惠衛星大單進補？今再飆漲停1.6萬張買單排隊 分析師這樣看",
+          "url": "https://tw.stock.yahoo.com/news/%E8%81%AF%E8%8C%82%E5%8F%97%E6%83%A0%E8%A1%9B%E6%98%9F%E5%A4%A7%E5%96%AE%E9%80%B2%E8%A3%9C%EF%BC%9F%E4%BB%8A%E5%86%8D%E9%A3%86%E6%BC%B2%E5%81%9C16%E8%90%AC%E5%BC%B5%E8%B2%B7%E5%96%AE%E6%8E%92%E9%9A%8A-%E5%88%86%E6%9E%90%E5%B8%AB%E9%80%99%E6%A8%A3%E7%9C%8B-032548277.html",
           "source": "Yahoo股市"
         },
         {
-          "title": "〈美股早盤〉AI買氣回來了！輝達跳漲助攻 主要指數開高",
-          "url": "https://m.cnyes.com/news/id/6677307",
-          "source": "鉅亨網"
+          "title": "焦點股》聯茂：低軌衛星題材發燒 拉出第2根漲停",
+          "url": "https://stock.ltn.com.tw/article/gtytyzybfjwj",
+          "source": "自由時報"
         },
         {
-          "title": "《美股》輝達、Anthropic等AI股衝 費半、那指嗨-新聞內容-基金",
-          "url": "https://www.moneydj.com/funddj/ya/yp050000.djhtm?a=9d120b1d-0ec2-4291-96c3-0cfc55bcb911",
-          "source": "MoneyDJ"
+          "title": "聯茂(6213) 高階CCL供需吃緊Q3 EPS 8.41元 M9明年上半年小量放量",
+          "url": "https://www.moneyweekly.com.tw/ArticleData/Info/Article/267207",
+          "source": "理財周刊"
         }
       ],
       "source": "google_trends_rss"
     },
     {
-      "term": "spacex 股價",
+      "term": "敬鵬",
       "traffic_label": "200+",
-      "published": "Wed, 2 Dec 2026 14:20:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "SpaceX部署100萬顆衛星 台廠10強股價旺",
-          "url": "https://tw.news.yahoo.com/spacex%E9%83%A8%E7%BD%B2100%E8%90%AC%E9%A1%86%E8%A1%9B%E6%98%9F-%E5%8F%B0%E5%BB%A010%E5%BC%B7%E8%82%A1%E5%83%B9%E6%97%BA-235000843.html",
-          "source": "Yahoo新聞"
-        },
-        {
-          "title": "太空AI資料中心帶旺「3族群」 法人點名華通、昇達科有望受惠",
-          "url": "https://fnc.ebc.net.tw/fncnews/business/223808",
-          "source": "東森電視"
-        },
-        {
-          "title": "SpaceX百萬顆Starmind衛星部署獲綠燈 太空算力供應鏈迎商機",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=776686",
-          "source": "DIGITIMES"
-        }
-      ],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "世界棒球12強賽",
-      "traffic_label": "100+",
-      "published": "Wed, 2 Dec 2026 14:20:00 -0800",
+      "published": "Thu, 3 Dec 2026 17:10:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [],
       "source": "google_trends_rss"
     },
     {
-      "term": "巴塞隆納 對 馬德里競技",
+      "term": "金寶",
       "traffic_label": "200+",
-      "published": "Wed, 2 Dec 2026 14:10:00 -0800",
+      "published": "Thu, 3 Dec 2026 16:50:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "足球運彩分析》12/3 馬德里競技客場復仇之戰 巴塞隆納主場嚴防備戰",
-          "url": "https://tw.sports.yahoo.com/news/%E8%B6%B3%E7%90%83%E9%81%8B%E5%BD%A9%E5%88%86%E6%9E%90%E3%80%8B123-%E9%A6%AC%E5%BE%B7%E9%87%8C%E7%AB%B6%E6%8A%80%E5%AE%A2%E5%A0%B4%E5%BE%A9%E4%BB%87%E4%B9%8B%E6%88%B0-%E5%B7%B4%E5%A1%9E%E9%9A%86%E7%B4%8D%E4%B8%BB%E5%A0%B4%E5%9A%B4%E9%98%B2%E5%82%99%E6%88%B0-080928166.html",
-          "source": "Yahoo運動"
+          "title": "金寶總座陳威昌宣示撕掉純代工標籤 轉攻高毛利ODM拚2027年新品放量",
+          "url": "https://tw.stock.yahoo.com/news/%E9%87%91%E5%AF%B6%E7%B8%BD%E5%BA%A7%E9%99%B3%E5%A8%81%E6%98%8C%E5%AE%A3%E7%A4%BA%E6%92%95%E6%8E%89%E7%B4%94%E4%BB%A3%E5%B7%A5%E6%A8%99%E7%B1%A4-%E8%BD%89%E6%94%BB%E9%AB%98%E6%AF%9B%E5%88%A9odm%E6%8B%9A2027%E5%B9%B4%E6%96%B0%E5%93%81%E6%94%BE%E9%87%8F-100400795.html",
+          "source": "Yahoo股市"
         },
         {
-          "title": "足球智庫／西甲龍頭矛盾大戰 巴薩火力強大看好擊退馬競 | Go Goal 勁球網",
-          "url": "https://today.line.me/tw/v3/article/DRqeNwo",
-          "source": "LINE TODAY"
+          "title": "金寶法說會／多元布局新產品 打造第二條成長曲線",
+          "url": "https://money.udn.com/money/story/5612/9918522",
+          "source": "經濟日報"
         },
         {
-          "title": "【西甲】最強之矛即將對決最佳之盾 馬德里競技成Flick戰術體系重要考驗｜西班牙足球甲級聯賽",
-          "url": "https://www.dazn.com/zh-TW/news/%E8%B6%B3%E7%90%83/%E8%A5%BF%E7%94%B2%E6%9C%80%E5%BC%B7%E4%B9%8B%E7%9F%9B%E5%8D%B3%E5%B0%87%E5%B0%8D%E6%B1%BA%E6%9C%80%E4%BD%B3%E4%B9%8B%E7%9B%BE%E9%A6%AC%E5%BE%B7%E9%87%8C%E7%AB%B6%E6%8A%80%E6%88%90flick%E6%88%B0%E8%A1%93%E9%AB%94%E7%B3%BB%E9%87%8D%E8%A6%81%E8%80%83%E9%A9%97%E8%A5%BF%E7%8F%AD%E7%89%99%E8%B6%B3%E7%90%83%E7%94%B2%E7%B4%9A%E8%81%AF%E8%B3%BD/1y0o7l41g5q7w18ob5ohs0yd1u",
-          "source": "DAZN"
+          "title": "金寶明年四大新品放量 全年毛利率恢復成長",
+          "url": "https://stock.ltn.com.tw/article/suthgk8cxb3d",
+          "source": "自由時報"
         }
       ],
       "source": "google_trends_rss"
     },
     {
-      "term": "newcastle đấu với man utd",
-      "traffic_label": "200+",
-      "published": "Wed, 2 Dec 2026 14:10:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "ΖΩΝΤΑΝΑ Νιούκαστλ εναντίον Μάντσεστερ Γιουνάιτεντ Ζωντανά: Ο αγώνας βρίσκεται σε εξέλιξη",
-          "url": "https://www.vietnam.vn/el/truc-tieptruc-tiep-newcastle-vs-manchester-united-tran-dau-dang-dien-ra",
-          "source": "Vietnam.vn"
-        },
-        {
-          "title": "Man Utd lún sâu hơn ở nhóm xuống hạng",
-          "url": "https://vnexpress.net/man-utd-lun-sau-hon-o-nhom-xuong-hang-5151670.html",
-          "source": "VnExpress"
-        },
-        {
-          "title": "Kết quả - tỷ số Newcastle vs MU, 03h15 ngày 3/12: Cú sốc tiếp theo",
-          "url": "https://thethao247.vn/426-ket-qua-bong-da-newcastle-vs-mu-03h15-hom-nay-3-12-c2-d448945.html",
-          "source": "Thể Thao 247"
-        }
-      ],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "軍 公教",
-      "traffic_label": "2000+",
-      "published": "Wed, 2 Dec 2026 14:00:00 -0800",
+      "term": "7765",
+      "traffic_label": "100+",
+      "published": "Thu, 3 Dec 2026 16:50:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [],
       "source": "google_trends_rss"
     },
     {
-      "term": "newcastle vs man utd",
+      "term": "riot",
       "traffic_label": "200+",
-      "published": "Wed, 2 Dec 2026 13:50:00 -0800",
+      "published": "Thu, 3 Dec 2026 16:30:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "Newcastle 2-1 Man Utd (Dec 2, 2026) Game Analysis",
-          "url": "https://www.espn.com/soccer/report/_/gameId/401879217",
-          "source": "ESPN"
+          "title": "Desoto county deputies say live cold war-era riot grenade found in foreclosed home",
+          "url": "https://www.mysuncoast.com/2026/12/03/desoto-county-deputies-say-live-cold-war-era-riot-grenade-found-foreclosed-home/",
+          "source": "ABC7 WWSB"
         },
         {
-          "title": "Barnes double piles on Manchester United misery for Pochettino in Newcastle win",
-          "url": "https://www.theguardian.com/football/2026/dec/02/newcastle-manchester-united-premier-league-match-report",
-          "source": "The Guardian"
+          "title": "Live Grenade Found in Foreclosed DeSoto Home",
+          "url": "https://wisevoter.com/world/us/fl/2026/12/03/live-grenade-found-foreclosed-desoto-home",
+          "source": "Wisevoter"
         },
         {
-          "title": "Newcastle vs Manchester United LIVE: Premier League",
-          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/2/newcastle-vs-manchester-united-live-premier-league",
-          "source": "Al Jazeera"
+          "title": "Riot Fest completes $800,000 restoration of Douglass Park after heavy rains left it a mud pit in September",
+          "url": "https://www.wbez.org/music/2026/12/02/riot-fest-completes-800-000-restoration-of-douglass-park-after-heavy-rains-left-it-a-mud-pit-in-september",
+          "source": "WBEZ Chicago"
         }
       ],
       "source": "google_trends_rss"
     },
     {
-      "term": "barcelona vs atlético madrid",
-      "traffic_label": "200+",
-      "published": "Wed, 2 Dec 2026 13:50:00 -0800",
+      "term": "公牛 對 騎士",
+      "traffic_label": "1000+",
+      "published": "Thu, 3 Dec 2026 16:20:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "Lamine Yamal, del baile de época a la alarma por lesión en el Barça-Atlético",
-          "url": "https://www.sport.es/es/noticias/barca/baile-bestial-lamine-yamal-atletico-137119222",
-          "source": "SPORT"
-        },
-        {
-          "title": "Raphinha recupera el trono de los once metros",
-          "url": "https://www.comuniate.com/noticias/39466/raphinha-recupera-el-trono-de-los-once-metros",
-          "source": "Comuniate"
-        },
-        {
-          "title": "LaLiga EA Sports",
-          "url": "https://www.eldiariomontanes.es/deportes/futbol/directos/liga-primera/2026-2027/fc-barcelona-atletico-de-madrid-238-236-0-23-sd.html",
-          "source": "El Diario Montañés"
-        }
-      ],
+      "related_news": [],
       "source": "google_trends_rss"
     },
     {
-      "term": "นิวคาสเซิล พบ แมนยู",
-      "traffic_label": "100+",
-      "published": "Wed, 2 Dec 2026 13:50:00 -0800",
+      "term": "pqc",
+      "traffic_label": "200+",
+      "published": "Thu, 3 Dec 2026 16:10:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "นิวคาสเซิล พบกับ แมนฯ ยูไนเต็ด: หวังว่าหลังฝนหยุดแล้ว แสงแดดจะส่องสว่าง",
-          "url": "https://www.vietnam.vn/th/newcastle-man-united-hy-vong-sau-con-mua-troi-se-sang",
-          "source": "Vietnam.vn"
+          "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+          "source": "National Security Agency (NSA) (.gov)"
         },
         {
-          "title": "LIVE ดูบอลสด นิวคาสเซิล พบ แมนยู บอลวันนี้ (3 ธ.ค. 69) 03.15 น. พรีเมียร์ลีก 2026-27",
-          "url": "https://www.thairath.co.th/sport/eurofootball/premierleague/2974816",
-          "source": "thairath.co.th"
+          "title": "Tech giants issue urgent cyber warning and push for encryption upgrades",
+          "url": "https://www.foxnews.com/video/6409240744112",
+          "source": "Fox News"
         },
         {
-          "title": "\"ผีแดง\" ยังไม่ฟื้นบุกแพ้ \"สาลิกาดง\" ไม่ชนะ 11 เกมติด",
-          "url": "https://www.dailynews.co.th/news/6409553/",
-          "source": "เดลินิวส์"
+          "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
+          "url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
+          "source": "The New York Times"
         }
       ],
       "source": "google_trends_rss"
