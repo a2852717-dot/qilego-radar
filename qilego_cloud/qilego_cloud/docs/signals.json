@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T01:58:59.146915+00:00",
+  "updated_at": "2026-12-05T09:01:18.928485+00:00",
   "source": {
     "name": "Google Trends 台灣每日熱門搜尋 RSS",
     "url": "https://trends.google.com/trending/rss?geo=TW",
@@ -13,161 +13,225 @@
   },
   "records": [
     {
-      "term": "epic games",
+      "term": "宋智孝",
       "traffic_label": "100+",
-      "published": "Thu, 3 Dec 2026 17:30:00 -0800",
+      "published": "Sat, 5 Dec 2026 00:40:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "Fortnite arrives on Linux in Beta but not for SteamOS yet",
-          "url": "https://www.gamingonlinux.com/2026/12/fortnite-arrives-on-linux-in-beta-but-not-for-steamos-yet/",
-          "source": "GamingOnLinux"
+          "title": "胡宇威宋智孝濟州島開民宿謝佳見千千體驗當海女| 娛樂",
+          "url": "https://www.cna.com.tw/news/amov/202612040197.aspx",
+          "source": "中央社 CNA"
         },
         {
-          "title": "Epic Games Brings Fortnite to Linux with Easy Anti-Cheat via Proton",
-          "url": "https://9to5linux.com/epic-games-brings-fortnite-to-linux-with-easy-anti-cheat-via-proton",
-          "source": "9to5Linux"
+          "title": "謝佳見來台16年！談選舉「珍惜台灣自由」：不要濫用",
+          "url": "https://ent.ltn.com.tw/news/breakingnews/5662993",
+          "source": "自由娛樂"
         },
         {
-          "title": "Epic Games brings Fortnite to Linux with EAC v2, but Steam Deck and Steam Machine miss out — 'the ball is in Valve's court'",
-          "url": "https://www.tomshardware.com/video-games/pc-gaming/epic-games-brings-fortnite-to-linux-with-eac-v2-but-steam-deck-and-steam-machine-miss-out-the-ball-is-in-valves-court",
-          "source": "Tom's Hardware"
+          "title": "47歲謝佳見盼在台置產落地生根 親揭買房夢碎原因 | CTWANT",
+          "url": "https://today.line.me/tw/v3/article/gzWMvyp",
+          "source": "LINE TODAY"
         }
       ],
       "source": "google_trends_rss"
     },
     {
-      "term": "昇達科",
+      "term": "陳亞蘭",
       "traffic_label": "200+",
-      "published": "Thu, 3 Dec 2026 17:20:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "敬鵬股價",
-      "traffic_label": "500+",
-      "published": "Thu, 3 Dec 2026 17:20:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "聯茂",
-      "traffic_label": "200+",
-      "published": "Thu, 3 Dec 2026 17:10:00 -0800",
+      "published": "Sat, 5 Dec 2026 00:00:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "聯茂受惠衛星大單進補？今再飆漲停1.6萬張買單排隊 分析師這樣看",
-          "url": "https://tw.stock.yahoo.com/news/%E8%81%AF%E8%8C%82%E5%8F%97%E6%83%A0%E8%A1%9B%E6%98%9F%E5%A4%A7%E5%96%AE%E9%80%B2%E8%A3%9C%EF%BC%9F%E4%BB%8A%E5%86%8D%E9%A3%86%E6%BC%B2%E5%81%9C16%E8%90%AC%E5%BC%B5%E8%B2%B7%E5%96%AE%E6%8E%92%E9%9A%8A-%E5%88%86%E6%9E%90%E5%B8%AB%E9%80%99%E6%A8%A3%E7%9C%8B-032548277.html",
-          "source": "Yahoo股市"
+          "title": "陳亞蘭罕見落淚向好友行大禮：接受我一拜！王彩樺嚇壞急攙扶",
+          "url": "https://tw.news.yahoo.com/%E9%99%B3%E4%BA%9E%E8%98%AD%E7%BD%95%E8%A6%8B%E8%90%BD%E6%B7%9A%E5%90%91%E5%A5%BD%E5%8F%8B%E8%A1%8C%E5%A4%A7%E7%A6%AE%EF%BC%9A%E6%8E%A5%E5%8F%97%E6%88%91%E4%B8%80%E6%8B%9C%EF%BC%81%E7%8E%8B%E5%BD%A9%E6%A8%BA%E5%9A%87%E5%A3%9E%E6%80%A5%E6%94%99%E6%89%B6-052806734.html",
+          "source": "Yahoo新聞"
         },
         {
-          "title": "焦點股》聯茂：低軌衛星題材發燒 拉出第2根漲停",
-          "url": "https://stock.ltn.com.tw/article/gtytyzybfjwj",
+          "title": "陳亞蘭落淚跪了！私下畫面曝光 王彩樺郭子乾嚇壞急攙扶",
+          "url": "https://ent.ltn.com.tw/news/breakingnews/5663795",
+          "source": "自由娛樂"
+        },
+        {
+          "title": "砸3千萬傳承歌仔戲！陳亞蘭演到一半突下跪哭了 「催淚內幕」曝光",
+          "url": "https://star.setn.com/news/1949929",
+          "source": "娛樂星聞"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "成韓彬",
+      "traffic_label": "200+",
+      "published": "Sat, 5 Dec 2026 00:00:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "子瑜今在台主持AAA！高鐵上「備戰畫面」流出 拿機密文件比噓手勢",
+          "url": "https://tw.news.yahoo.com/%E5%AD%90%E7%91%9C%E4%BB%8A%E5%9C%A8%E5%8F%B0%E4%B8%BB%E6%8C%81aaa-%E9%AB%98%E9%90%B5%E4%B8%8A-%E5%82%99%E6%88%B0%E7%95%AB%E9%9D%A2-%E6%B5%81%E5%87%BA-%E6%8B%BF%E6%A9%9F%E5%AF%86%E6%96%87%E4%BB%B6%E6%AF%94%E5%99%93%E6%89%8B%E5%8B%A2-071700446.html",
+          "source": "Yahoo新聞"
+        },
+        {
+          "title": "子瑜想家了！回台嗑滿桌「台式早餐」 穿成小辣妹咬燒餅蘿蔔糕",
+          "url": "https://istyle.ltn.com.tw/article/41804",
           "source": "自由時報"
         },
         {
-          "title": "聯茂(6213) 高階CCL供需吃緊Q3 EPS 8.41元 M9明年上半年小量放量",
-          "url": "https://www.moneyweekly.com.tw/ArticleData/Info/Article/267207",
-          "source": "理財周刊"
+          "title": "周子瑜美翻了！穿爆乳美人魚裝走AAA紅毯　牽手ZB1成韓彬當主持人",
+          "url": "https://www.nownews.com/news/6898459",
+          "source": "NOWnews今日新聞"
         }
       ],
       "source": "google_trends_rss"
     },
     {
-      "term": "敬鵬",
+      "term": "twitch",
       "traffic_label": "200+",
-      "published": "Thu, 3 Dec 2026 17:10:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "金寶",
-      "traffic_label": "200+",
-      "published": "Thu, 3 Dec 2026 16:50:00 -0800",
+      "published": "Fri, 4 Dec 2026 23:30:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "金寶總座陳威昌宣示撕掉純代工標籤 轉攻高毛利ODM拚2027年新品放量",
-          "url": "https://tw.stock.yahoo.com/news/%E9%87%91%E5%AF%B6%E7%B8%BD%E5%BA%A7%E9%99%B3%E5%A8%81%E6%98%8C%E5%AE%A3%E7%A4%BA%E6%92%95%E6%8E%89%E7%B4%94%E4%BB%A3%E5%B7%A5%E6%A8%99%E7%B1%A4-%E8%BD%89%E6%94%BB%E9%AB%98%E6%AF%9B%E5%88%A9odm%E6%8B%9A2027%E5%B9%B4%E6%96%B0%E5%93%81%E6%94%BE%E9%87%8F-100400795.html",
-          "source": "Yahoo股市"
+          "title": "Twitch's new CEO is chairman of the board at Discord and a former Google executive",
+          "url": "https://www.pcgamer.com/software/platforms/twitchs-new-ceo-is-chairman-of-the-board-at-discord-and-a-former-google-executive/",
+          "source": "PC Gamer"
         },
         {
-          "title": "金寶法說會／多元布局新產品 打造第二條成長曲線",
-          "url": "https://money.udn.com/money/story/5612/9918522",
-          "source": "經濟日報"
+          "title": "Amazon’s Twitch taps ex-Starbucks CIO and Google exec Stephen Gillett as CEO",
+          "url": "https://www.geekwire.com/2026/amazons-twitch-taps-ex-google-exec-and-discord-chair-stephen-gillett-as-ceo/",
+          "source": "GeekWire"
         },
         {
-          "title": "金寶明年四大新品放量 全年毛利率恢復成長",
-          "url": "https://stock.ltn.com.tw/article/suthgk8cxb3d",
-          "source": "自由時報"
+          "title": "Twitch's CEO Just Stepped Down With No Successor Named. The Creators Who Win Won't Even Notice",
+          "url": "https://www.inc.com/michael-tasner/twitch-ceo-dan-clancy-stepping-down-rented-audience-consistency/91446504",
+          "source": "Inc.com"
         }
       ],
       "source": "google_trends_rss"
     },
     {
-      "term": "7765",
-      "traffic_label": "100+",
-      "published": "Thu, 3 Dec 2026 16:50:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "riot",
-      "traffic_label": "200+",
-      "published": "Thu, 3 Dec 2026 16:30:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "Desoto county deputies say live cold war-era riot grenade found in foreclosed home",
-          "url": "https://www.mysuncoast.com/2026/12/03/desoto-county-deputies-say-live-cold-war-era-riot-grenade-found-foreclosed-home/",
-          "source": "ABC7 WWSB"
-        },
-        {
-          "title": "Live Grenade Found in Foreclosed DeSoto Home",
-          "url": "https://wisevoter.com/world/us/fl/2026/12/03/live-grenade-found-foreclosed-desoto-home",
-          "source": "Wisevoter"
-        },
-        {
-          "title": "Riot Fest completes $800,000 restoration of Douglass Park after heavy rains left it a mud pit in September",
-          "url": "https://www.wbez.org/music/2026/12/02/riot-fest-completes-800-000-restoration-of-douglass-park-after-heavy-rains-left-it-a-mud-pit-in-september",
-          "source": "WBEZ Chicago"
-        }
-      ],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "公牛 對 騎士",
+      "term": "安全島",
       "traffic_label": "1000+",
-      "published": "Thu, 3 Dec 2026 16:20:00 -0800",
+      "published": "Fri, 4 Dec 2026 23:20:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [],
       "source": "google_trends_rss"
     },
     {
-      "term": "pqc",
+      "term": "冬盟",
       "traffic_label": "200+",
-      "published": "Thu, 3 Dec 2026 16:10:00 -0800",
+      "published": "Fri, 4 Dec 2026 23:20:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems",
-          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-          "source": "National Security Agency (NSA) (.gov)"
+          "title": "冬季聯盟》石梓霖5局好投壓制日本社會人！ 台灣海洋前進冠軍賽",
+          "url": "https://tw.sports.yahoo.com/news/%E5%86%AC%E5%AD%A3%E8%81%AF%E7%9B%9F-%E7%9F%B3%E6%A2%93%E9%9C%965%E5%B1%80%E5%A5%BD%E6%8A%95%E5%A3%93%E5%88%B6%E6%97%A5%E6%9C%AC%E7%A4%BE%E6%9C%83%E4%BA%BA-%E5%8F%B0%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%89%8D%E9%80%B2%E5%86%A0%E8%BB%8D%E8%B3%BD-070117762.html",
+          "source": "Yahoo運動"
         },
         {
-          "title": "Tech giants issue urgent cyber warning and push for encryption upgrades",
-          "url": "https://www.foxnews.com/video/6409240744112",
-          "source": "Fox News"
+          "title": "兄弟日本投手先發力拚冠軍賽 今日賽事預告與轉播",
+          "url": "https://sports.ltn.com.tw/news/breakingnews/5663523",
+          "source": "自由體育"
         },
         {
-          "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
-          "url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
-          "source": "The New York Times"
+          "title": "冬盟／4強賽兩場台日交手明開打 海洋碰日本社會人、山林對決日職聯隊",
+          "url": "https://udn.com/news/story/7001/9920089",
+          "source": "UDN"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "短劇",
+      "traffic_label": "200+",
+      "published": "Fri, 4 Dec 2026 23:10:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "中国が短編映画を取り締まり強化：金儲けのための映画鑑賞も、横暴なCEOももうおしまい。",
+          "url": "https://www.vietnam.vn/ja/trung-quoc-manh-tay-xu-phim-ngan-khong-co-chuyen-xem-de-nhan-tien-bot-tong-tai-ba-dao",
+          "source": "Vietnam.vn"
+        },
+        {
+          "title": "90秒の縦型ドラマが半年で65億回──「マイクロドラマ経済」とYouTubeの計算",
+          "url": "https://forbesjapan.com/articles/detail/109354",
+          "source": "Forbes JAPAN"
+        },
+        {
+          "title": "鏡職人(Mirror Maker)の話｜てけしゅん",
+          "url": "https://note.com/tekeshun/n/n00d6c5707224",
+          "source": "note"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "交通部觀光署",
+      "traffic_label": "2000+",
+      "published": "Fri, 4 Dec 2026 23:00:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "觀光署辦人才培育成果發表會 今年培訓逾1,000人次",
+          "url": "https://n.yam.com/Article/20261205309792",
+          "source": "蕃新聞"
+        },
+        {
+          "title": "觀光署關鍵人才培訓：AI時代服務設計、觀光產業主管跨業實戰預見需求創造感動- 瘋台灣",
+          "url": "https://truemii.chinatimes.com/content/20261127000003-265001",
+          "source": "觸mii"
+        },
+        {
+          "title": "用悠遊付搭乘雙北捷運公車 滿30趟最高送$100",
+          "url": "https://www.easycard.com.tw/offer?cls=1506473503,1508721884,1506473490,&id=1795661375",
+          "source": "悠遊卡股份有限公司"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "2026 aaa",
+      "traffic_label": "200+",
+      "published": "Fri, 4 Dec 2026 22:10:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "[Photo] \"A Pleasant Outing!\" Bae Jong-ok",
+          "url": "https://www.starnewskorea.com/en/music/2026/12/05/2026120517073017122",
+          "source": "스타뉴스"
+        },
+        {
+          "title": "Kaohsiung Closes Roads for Asia Artist Awards Dec. 5 to 6",
+          "url": "https://deeparrival.com/news/kaohsiung-asia-artist-awards-stadium-road-closures-december-5-6-2026/",
+          "source": "https://deeparrival.com/"
+        },
+        {
+          "title": "AAA Kaohsiung City Star Hunt: Even a 'Wild Idol' Map Emerges… Overnight Fan Lines at the Airport",
+          "url": "https://www.starnewskorea.com/en/music/2026/12/04/2026120417322528996",
+          "source": "스타뉴스"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "見臻科技",
+      "traffic_label": "100+",
+      "published": "Fri, 4 Dec 2026 22:10:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "護國群山加大全球布局 台積電、緯穎領軍對外投資逾23億美元",
+          "url": "https://tw.stock.yahoo.com/news/%E8%AD%B7%E5%9C%8B%E7%BE%A4%E5%B1%B1%E5%8A%A0%E5%A4%A7%E5%85%A8%E7%90%83%E5%B8%83%E5%B1%80-%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E7%B7%AF%E7%A9%8E%E9%A0%98%E8%BB%8D%E5%B0%8D%E5%A4%96%E6%8A%95%E8%B3%87%E9%80%BE23%E5%84%84%E7%BE%8E%E5%85%83-115309084.html",
+          "source": "Yahoo股市"
+        },
+        {
+          "title": "早安世界》台積電獲准赴日投資18.8億美元與Sony合攻影像感測器| 生活",
+          "url": "https://www.cna.com.tw/news/ahel/202612055001.aspx",
+          "source": "中央社 CNA"
+        },
+        {
+          "title": "高通25.74億元全數收購見臻科技！將與這家台大教授創辦的眼動追蹤新創佈局眼動追蹤與XR應用",
+          "url": "https://meet.bnext.com.tw/articles/view/53703",
+          "source": "Meet創業小聚"
         }
       ],
       "source": "google_trends_rss"
