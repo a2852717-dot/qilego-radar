@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T08:51:16.113147+00:00",
+  "updated_at": "2026-12-07T09:49:28.233378+00:00",
   "source": {
     "name": "Google Trends 台灣每日熱門搜尋 RSS",
     "url": "https://trends.google.com/trending/rss?geo=TW",
@@ -13,177 +13,145 @@
   },
   "records": [
     {
-      "term": "邱垂正",
-      "traffic_label": "200+",
-      "published": "Sun, 6 Dec 2026 00:30:00 -0800",
+      "term": "庫藏股",
+      "traffic_label": "100+",
+      "published": "Mon, 7 Dec 2026 01:30:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "雙城論壇將舉行 邱垂正：參考過去兩岸情勢作為審查依據",
-          "url": "https://www.rti.org.tw/news?uid=3&pid=1055836",
-          "source": "Rti 中央廣播電臺"
+          "title": "榮成掌握市場回穩契機，提升營運效益及本業獲利 | MoneyDJ理財網",
+          "url": "https://today.line.me/tw/v3/article/1DzwZkz",
+          "source": "LINE TODAY"
         },
         {
-          "title": "雙城論壇周一送件 官員透露許可「上海團」來台規模將比照2024年",
-          "url": "https://udn.com/news/story/7331/9922458",
+          "title": "榮成營收／11月受歲修影響 前11月稅前獲利轉盈達6.07億元",
+          "url": "https://udn.com/news/story/7252/9924843",
           "source": "UDN"
         },
         {
-          "title": "雙城論壇官員能否來台陸委會：周二審查- 政治新聞",
-          "url": "https://news.pchome.com.tw/politics/awakening/20261206/index-17965391539731843001.html",
-          "source": "PChome Online 新聞"
+          "title": "【10:30 即時新聞】榮成(1909)盤中小漲，庫藏股題材仍是焦點",
+          "url": "https://cmnews.com.tw/article/cmoneyairesearcher-3db2104b-f1e6-11f1-bab9-37a0b2c7c265",
+          "source": "CMoney投資網誌"
         }
       ],
       "source": "google_trends_rss"
     },
     {
-      "term": "李豪宰",
-      "traffic_label": "100+",
-      "published": "Sun, 6 Dec 2026 00:10:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "「金宣虎爺爺」離世！資深演員李豪宰享壽85歲 辭世前一天仍登台演出",
-          "url": "https://tw.news.yahoo.com/%E9%87%91%E5%AE%A3%E8%99%8E%E7%88%BA%E7%88%BA-%E9%9B%A2%E4%B8%96-%E8%B3%87%E6%B7%B1%E6%BC%94%E5%93%A1%E6%9D%8E%E8%B1%AA%E5%AE%B0%E4%BA%AB%E5%A3%BD85%E6%AD%B2-%E8%BE%AD%E4%B8%96%E5%89%8D-%E5%A4%A9%E4%BB%8D%E7%99%BB%E5%8F%B0%E6%BC%94%E5%87%BA-074223435.html",
-          "source": "Yahoo新聞"
-        },
-        {
-          "title": "南韓又一巨星隕落！「金宣虎爺爺」李豪宰驟逝 享壽85歲",
-          "url": "https://ent.ltn.com.tw/news/breakingnews/5664621",
-          "source": "自由娛樂"
-        },
-        {
-          "title": "離世前1天仍敬業登台！韓劇「國民爺爺」病逝 享壽85歲",
-          "url": "https://ent.ebc.net.tw/jp-kr/504484",
-          "source": "東森電視"
-        }
-      ],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "新北老翁手機遭駭百萬存款被盜空的詳細事件經過與手法是什麼",
-      "traffic_label": "500+",
-      "published": "Sun, 6 Dec 2026 00:00:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "劉 宸 希",
-      "traffic_label": "500+",
-      "published": "Sun, 6 Dec 2026 00:00:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "三立主播才走2個！劉宸希班表消失1個月疑離職 她本人說明",
-          "url": "https://tw.news.yahoo.com/%E4%B8%89%E7%AB%8B%E4%B8%BB%E6%92%AD%E6%89%8D%E8%B5%B02%E5%80%8B-%E5%8A%89%E5%AE%B8%E5%B8%8C%E7%8F%AD%E8%A1%A8%E6%B6%88%E5%A4%B11%E5%80%8B%E6%9C%88%E7%96%91%E9%9B%A2%E8%81%B7-%E5%A5%B9%E6%9C%AC%E4%BA%BA%E8%AA%AA%E6%98%8E-032121626.html",
-          "source": "Yahoo新聞"
-        },
-        {
-          "title": "黃倩萍被離職 主播晨間新聞遇暴雨搶救器材最經典",
-          "url": "https://ent.ltn.com.tw/news/breakingnews/5662487",
-          "source": "自由娛樂"
-        },
-        {
-          "title": "美女主播拋震撼彈宣布離職！黃倩萍結束23年主播生涯 鬆口下一步計畫",
-          "url": "https://www.mirrormedia.mg/external/mirrordaily_101931",
-          "source": "鏡週刊Mirror Media"
-        }
-      ],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "persebaya vs persib bandung",
+      "term": "8299",
       "traffic_label": "200+",
-      "published": "Sun, 6 Dec 2026 00:00:00 -0800",
+      "published": "Mon, 7 Dec 2026 01:20:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "Bobotoh Gelar Nobar PERSIB di 10 Lokasi Bandung",
-          "url": "https://twaslnews1.twaslnews.com/8947582/",
-          "source": "شبكة تواصل الإخبارية"
-        },
-        {
-          "title": "Marc Klok Bidik Tiga Poin, Persib Siap Taklukkan Persebaya di GBT",
-          "url": "https://cianjurpedia.pikiran-rakyat.com/sport/pr-10310597871/marc-klok-bidik-tiga-poin-persib-siap-taklukkan-persebaya-di-gbt",
-          "source": "Cianjurpedia"
-        },
-        {
-          "title": "Persebaya Turunkan Sananta dan Lagoa Hadapi Persib Bandung",
-          "url": "https://cwibc.co.id/persebaya-turunkan-sananta-lagoa-persib",
-          "source": "cwibc.co.id"
-        }
-      ],
+      "related_news": [],
       "source": "google_trends_rss"
     },
     {
-      "term": "台灣人壽",
-      "traffic_label": "200+",
-      "published": "Sat, 5 Dec 2026 23:40:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "台灣人壽爆資安事件！假日急發重訊：行動投保系統遭未授權查詢",
-          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%A3%BD%E7%88%86%E8%B3%87%E5%AE%89%E4%BA%8B%E4%BB%B6-%E5%81%87%E6%97%A5%E6%80%A5%E7%99%BC%E9%87%8D%E8%A8%8A-%E8%A1%8C%E5%8B%95%E6%8A%95%E4%BF%9D%E7%B3%BB%E7%B5%B1%E9%81%AD%E6%9C%AA%E6%8E%88%E6%AC%8A%E6%9F%A5%E8%A9%A2-064456411.html",
-          "source": "Yahoo新聞"
-        },
-        {
-          "title": "台灣人壽出事了！重訊曝資安事件籲民眾留意冒名聯繫或詐騙- 金融",
-          "url": "https://www.ctee.com.tw/news/20261206700555-430305",
-          "source": "工商時報"
-        },
-        {
-          "title": "台灣人壽保戶4類個資外洩！姓名、身分證字號全中　示警防詐",
-          "url": "https://finance.ettoday.net/news/3284326",
-          "source": "ETtoday財經雲"
-        }
-      ],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "成功市場",
+      "term": "王天傑",
       "traffic_label": "100+",
-      "published": "Sat, 5 Dec 2026 23:20:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "勞動部",
-      "traffic_label": "1000+",
-      "published": "Sat, 5 Dec 2026 23:00:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "林淑容",
-      "traffic_label": "1000+",
-      "published": "Sat, 5 Dec 2026 23:00:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "爵士 對 公鹿",
-      "traffic_label": "1000+",
-      "published": "Sat, 5 Dec 2026 22:20:00 -0800",
+      "published": "Mon, 7 Dec 2026 01:10:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "Bucks seek fourth straight win as they visit Jazz",
-          "url": "https://www.cbssports.com/nba/news/bucks-seek-fourth-straight-win-as-they-visit-jazz/",
-          "source": "CBS Sports"
+          "title": "型男機師詹姆士涉恐嚇否認犯罪 前女友批不認錯：不要再有受害者",
+          "url": "https://udn.com/news/story/7321/9925220",
+          "source": "UDN"
         },
         {
-          "title": "Bucks vs. Jazz Injury Report: 5 Players Ruled Out",
-          "url": "https://sports.yahoo.com/nba/articles/bucks-vs-jazz-injury-report-000928993.html",
-          "source": "Yahoo Sports"
+          "title": "「想變行李箱？」網紅機師遭起訴 前女友怒控恐嚇求重判 | CTWANT",
+          "url": "https://today.line.me/tw/v3/article/peMLja9",
+          "source": "LINE TODAY"
         },
         {
-          "title": "Utah Jazz vs Milwaukee Bucks: Preview, start time, how to watch",
-          "url": "https://www.slcdunk.com/utah-jazz-game-coverage/71021/utah-jazz-vs-milwaukee-bucks-preview-start-time-how-to-watch-injury-report",
-          "source": "SLC Dunk"
+          "title": "型男機師被控恐嚇開庭 前女友批不認錯！籲粉絲別信片面之詞",
+          "url": "https://tw.news.yahoo.com/%E5%9E%8B%E7%94%B7%E6%A9%9F%E5%B8%AB%E8%A2%AB%E6%8E%A7%E6%80%A7%E4%BE%B5%E9%96%8B%E5%BA%AD-%E5%89%8D%E5%A5%B3%E5%8F%8B%E6%89%B9%E4%B8%8D%E8%AA%8D%E9%8C%AF-%E7%B1%B2%E7%B2%89%E7%B5%B2%E5%88%A5%E4%BF%A1%E7%89%87%E9%9D%A2%E4%B9%8B%E8%A9%9E-072000279.html",
+          "source": "Yahoo新聞"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "台 燿",
+      "traffic_label": "500+",
+      "published": "Mon, 7 Dec 2026 00:40:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "高雄火災",
+      "traffic_label": "200+",
+      "published": "Mon, 7 Dec 2026 00:40:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "非農就業人口",
+      "traffic_label": "1000+",
+      "published": "Mon, 7 Dec 2026 00:10:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "非农就业人口",
+      "traffic_label": "500+",
+      "published": "Sun, 6 Dec 2026 23:50:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "美国11月非农“爆冷”重塑加息预期，金价一度突破3800美元，黄金ETF博时跟踪指数涨超3%",
+          "url": "https://finance.eastmoney.com/a/202612073948711895.html",
+          "source": "东方财富网"
+        },
+        {
+          "title": "加息预期并未消散，金价反弹或是紧缩定价临近尾声信号_外汇动态报道",
+          "url": "https://www.fx678.com/202612071650189096.shtml",
+          "source": "汇通财经"
+        },
+        {
+          "title": "美國11月工作崗位減少6000個 遠低於預期",
+          "url": "https://www.epochtimes.com/gb/26/12/5/n14901797.htm",
+          "source": "大紀元"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "書記官",
+      "traffic_label": "500+",
+      "published": "Sun, 6 Dec 2026 23:40:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "劉金峯",
+      "traffic_label": "200+",
+      "published": "Sun, 6 Dec 2026 23:30:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "钜亨网",
+      "traffic_label": "200+",
+      "published": "Sun, 6 Dec 2026 23:30:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "營收速報 - 安克(4188)11月營收266萬元年增率高達103.29％",
+          "url": "https://m.cnyes.com/news/id/6682641",
+          "source": "鉅亨網"
+        },
+        {
+          "title": "營收：安克(4188)11月營收265萬元，月增率25.53%，年增率103.29%",
+          "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=2453752002&PU=1002",
+          "source": "富聯網"
+        },
+        {
+          "title": "4188 安克- 安克115年11月營收266萬、年增103.29% - 股市爆料同學會",
+          "url": "https://www.cmoney.tw/forum/article/190626305",
+          "source": "CMoney"
         }
       ],
       "source": "google_trends_rss"
