@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T12:45:23.914949+00:00",
+  "updated_at": "2026-12-10T15:22:10.902398+00:00",
   "source": {
     "name": "Google Trends 台灣每日熱門搜尋 RSS",
     "url": "https://trends.google.com/trending/rss?geo=TW",
@@ -13,195 +13,211 @@
   },
   "records": [
     {
-      "term": "thời tiết ngày mai",
-      "traffic_label": "2000+",
-      "published": "Wed, 9 Dec 2026 04:30:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "Biển động mạnh, sóng cao tới 5m do ảnh hưởng của không khí lạnh",
-          "url": "https://voh.com.vn/fast/685292.html",
-          "source": "VOH"
-        },
-        {
-          "title": "Bắc bộ chuyển rét từ ngày mai (10-12), nhiệt độ có nơi dưới 15 độ C",
-          "url": "https://www.sggp.org.vn/bac-bo-chuyen-ret-tu-ngay-mai-10-12-nhiet-do-co-noi-duoi-15-do-c-post885992.html",
-          "source": "BÁO SÀI GÒN GIẢI PHÓNG"
-        },
-        {
-          "title": "Lai Châu chủ động ứng phó với không khí lạnh, lốc, sét, mưa đá và gió giật mạnh",
-          "url": "https://baolaichau.vn/xa-hoi/lai-chau-chu-dong-ung-pho-voi-khong-khi-lanh-loc-set-mua-da-va-gio-giat-manh-643976",
-          "source": "Báo Lai Châu điện tử"
-        }
-      ],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "persebaya vs dewa united",
+      "term": "駐立陶宛台灣代表處",
       "traffic_label": "200+",
-      "published": "Wed, 9 Dec 2026 04:30:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "龔明鑫",
-      "traffic_label": "100+",
-      "published": "Wed, 9 Dec 2026 04:30:00 -0800",
+      "published": "Thu, 10 Dec 2026 07:10:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "侯友宜談核電重啟2前提核安、核廢料須先解決| 政治",
-          "url": "https://www.cna.com.tw/news/aipl/202612090260.aspx",
-          "source": "中央社 CNA"
+          "title": "立陶宛經濟部長：設台灣代表處犯嚴重錯誤",
+          "url": "https://tw.news.yahoo.com/%E7%AB%8B%E9%99%B6%E5%AE%9B%E7%B6%93%E6%BF%9F%E9%83%A8%E9%95%B7-%E8%A8%AD%E5%8F%B0%E7%81%A3%E4%BB%A3%E8%A1%A8%E8%99%95%E7%8A%AF%E5%9A%B4%E9%87%8D%E9%8C%AF%E8%AA%A4-130512708.html",
+          "source": "Yahoo新聞"
         },
         {
-          "title": "工商界喊話核能快恢復經長：如重啟將調整能源配比| 政治",
-          "url": "https://newtalk.tw/news/view/2026-12-09/1076020",
-          "source": "Newtalk新聞"
+          "title": "中國施壓駐外館處改名撤館 林佳龍：南太非洲也有",
+          "url": "https://n.yam.com/Article/20261209993197",
+          "source": "蕃新聞"
         },
         {
-          "title": "AI與半導體需要什麼電力？公投非核退場後，政府該交出的十年能源路線圖",
-          "url": "https://www.thenewslens.com/article/271598",
-          "source": "TNL The News Lens 關鍵評論網"
+          "title": "沈伯洋質詢林佳龍：別讓立陶宛少數政治人物的聲音，擋住台灣進軍歐洲！林佳龍：台歐關係是外交的第二支柱",
+          "url": "https://www.fountmedia.io/article/452784",
+          "source": "放言Fount Media"
         }
       ],
       "source": "google_trends_rss"
     },
     {
-      "term": "邱垂正",
+      "term": "5566 演唱會",
       "traffic_label": "100+",
-      "published": "Wed, 9 Dec 2026 04:20:00 -0800",
+      "published": "Thu, 10 Dec 2026 07:00:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "邱垂正指陸推「未統先治」改變台海現狀 國台辦：對台方針一貫",
-          "url": "https://udn.com/news/story/7331/9929298",
-          "source": "UDN"
+          "title": "5566.巫啟賢登花蓮跨年演唱 馬傑森.阿布絲攜手開唱",
+          "url": "https://tw.news.yahoo.com/5566-%E5%B7%AB%E5%95%9F%E8%B3%A2%E7%99%BB%E8%8A%B1%E8%93%AE%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1-%E9%A6%AC%E5%82%91%E6%A3%AE-%E9%98%BF%E5%B8%83%E7%B5%B2%E6%94%9C%E6%89%8B%E9%96%8B%E5%94%B1-082131443.html",
+          "source": "Yahoo新聞"
         },
         {
-          "title": "2026/12/07 Rti精選新聞 | 中央廣播電臺",
-          "url": "https://today.line.me/tw/v3/article/3NXkkLP",
-          "source": "LINE TODAY"
+          "title": "迎接2027！ 馬傑森將出席跨年演唱會合體阿布絲",
+          "url": "https://news.ebc.net.tw/news/living/584843",
+          "source": "東森新聞"
         },
         {
-          "title": "習近平第4任期對台採「未統先治」 陸委會示警：挑釁、侵略加劇",
-          "url": "https://news.ttv.com.tw/news/11512070014200N",
-          "source": "台視新聞網"
+          "title": "花蓮跨年，把舞台交給誰？｜神奇的傑克 - 方格子",
+          "url": "https://vocus.cc/article/6b127caefd89780001d68132",
+          "source": "vocus.cc"
         }
       ],
       "source": "google_trends_rss"
     },
     {
-      "term": "林昀儒",
-      "traffic_label": "100+",
-      "published": "Wed, 9 Dec 2026 04:00:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "WTT香港總決賽今日開賽 具體賽程→",
-          "url": "https://www.wenweipo.com/a/202612/09/AP6b189116e4b028ec019755cf.html",
-          "source": "香港文匯報"
-        },
-        {
-          "title": "桌球》WTT年終賽大爆冷！世界第一林鐘勳/申裕斌衛冕失利、林詩棟一輪遊",
-          "url": "https://sports.ltn.com.tw/news/breakingnews/5667876",
-          "source": "自由體育"
-        },
-        {
-          "title": "戶上隼輔年終賽淘汰林詩棟！日本球迷嗨喊：這只是我們的第3高手",
-          "url": "https://www.nownews.com/news/6899469",
-          "source": "NOWnews今日新聞"
-        }
-      ],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "張延廷",
-      "traffic_label": "500+",
-      "published": "Wed, 9 Dec 2026 03:50:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "cfo",
-      "traffic_label": "100+",
-      "published": "Wed, 9 Dec 2026 03:50:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "The CFO Beyond the Numbers: Humanising Finance in Luxury Hospitality",
-          "url": "https://www.hospitalitynet.org/opinion/4135941/the-cfo-beyond-the-numbers-humanising-finance-in-luxury-hospitality",
-          "source": "Hospitality Net"
-        },
-        {
-          "title": "Navan stock price target raised to $42 by Citizens on strong F3Q27 results",
-          "url": "https://www.investing.com/news/analyst-ratings/navan-stock-price-target-raised-to-42-by-citizens-on-strong-f3q27-results-93CH-5076049",
-          "source": "Investing.com"
-        },
-        {
-          "title": "NAVN: Revenue grew 40%, GAAP operating income turned positive, and FY27 guidance rose",
-          "url": "https://www.tradingview.com/news/urn:summary_document_report:quartr.com:4137998:0-navn-revenue-grew-40-gaap-operating-income-turned-positive-and-fy27-guidance-rose/",
-          "source": "TradingView"
-        }
-      ],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "套牢股票",
+      "term": "范雲",
       "traffic_label": "200+",
-      "published": "Wed, 9 Dec 2026 03:40:00 -0800",
+      "published": "Thu, 10 Dec 2026 06:40:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "現在還有人抄底？ 網嘆「360度策略」全套牢 法人說話了",
-          "url": "https://tw.stock.yahoo.com/news/%E7%8F%BE%E5%9C%A8%E9%82%84%E6%9C%89%E4%BA%BA%E6%8A%84%E5%BA%95-%E7%B6%B2%E5%98%86-360%E5%BA%A6%E7%AD%96%E7%95%A5-%E5%85%A8%E5%A5%97%E7%89%A2-%E6%B3%95%E4%BA%BA%E8%AA%AA%E8%A9%B1%E4%BA%86-094900700.html",
+          "title": "鄭麗文訪中申請補助 王義川提凍結民主基金會預算",
+          "url": "https://news.pts.org.tw/article/839428",
+          "source": "公視新聞"
+        },
+        {
+          "title": "鄭麗文赴中見習近平，國民黨申請302萬元補助！王義川提案全凍外交部給台灣民主基金會的近2.5億元，要求3個月內交報告",
+          "url": "https://www.fountmedia.io/article/452779",
+          "source": "放言Fount Media"
+        },
+        {
+          "title": "鄭麗文申請302萬見習近平 范雲：快撤案",
+          "url": "https://www.mirrormedia.mg/external/setn_1952702",
+          "source": "鏡週刊Mirror Media"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "梁文傑",
+      "traffic_label": "200+",
+      "published": "Thu, 10 Dec 2026 06:20:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "網紅秀台灣、中國雙證件 內政部研判非台灣人且無法入境",
+          "url": "https://www.rti.org.tw/news?uid=3&pid=1056780",
+          "source": "Rti 中央廣播電臺"
+        },
+        {
+          "title": "網紅八炯控台灣、中國仲介聯手 誘國人赴中辦身分證",
+          "url": "https://news.pts.org.tw/article/839524",
+          "source": "公視新聞"
+        },
+        {
+          "title": "館長昔與沈伯洋合體「揭中共收買內幕」！網嘆：還是跪了",
+          "url": "https://tw.news.yahoo.com/%E9%A4%A8%E9%95%B7%E6%98%94%E8%88%87%E6%B2%88%E4%BC%AF%E6%B4%8B%E5%90%88%E9%AB%94-%E6%8F%AD%E4%B8%AD%E5%85%B1%E6%94%B6%E8%B2%B7%E5%85%A7%E5%B9%95-%E7%B6%B2%E5%98%86-%E9%82%84%E6%98%AF%E8%B7%AA%E4%BA%86-121945406.html",
+          "source": "Yahoo新聞"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "美國cpi數據",
+      "traffic_label": "100+",
+      "published": "Thu, 10 Dec 2026 06:20:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "日圓貶值不只是利差 日本議員點出經濟結構五大痛點",
+          "url": "https://tw.stock.yahoo.com/news/%E6%97%A5%E5%9C%93%E8%B2%B6%E5%80%BC%E4%B8%8D%E5%8F%AA%E6%98%AF%E5%88%A9%E5%B7%AE-%E6%97%A5%E6%9C%AC%E8%AD%B0%E5%93%A1%E9%BB%9E%E5%87%BA%E7%B6%93%E6%BF%9F%E7%B5%90%E6%A7%8B%E4%BA%94%E5%A4%A7%E7%97%9B%E9%BB%9E-134405706.html",
           "source": "Yahoo股市"
         },
         {
-          "title": "台股崩跌！他手上「握2檔ETF」超安心：一點都不怕看盤",
-          "url": "https://finance.ettoday.net/news/3285258",
-          "source": "ETtoday財經雲"
+          "title": "MoneyDJ新聞 2026-12-10 13:23:59 蔡承啟 發佈",
+          "url": "https://www.moneydj.com/Japan/news.djhtm?a=58a70797-59eb-49cc-b29c-9e0b23092b3f",
+          "source": "MoneyDJ"
         },
         {
-          "title": "009826抗單一市場風險非保本！囊括近40國逾千檔股票三大優勢與兩大限制| 存股族愛ETF | 股市",
-          "url": "https://udn.com/news/story/123006/9929218",
-          "source": "UDN"
+          "title": "聯準會鷹派升息美元指數再踩105 日圓徘徊161干預警戒線- 國際",
+          "url": "https://www.ctee.com.tw/news/20261210701136-430702",
+          "source": "工商時報"
         }
       ],
       "source": "google_trends_rss"
     },
     {
-      "term": "nasa",
+      "term": "買一送一",
       "traffic_label": "200+",
-      "published": "Wed, 9 Dec 2026 03:30:00 -0800",
+      "published": "Thu, 10 Dec 2026 06:00:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "驗 票 結果",
+      "traffic_label": "2000+",
+      "published": "Thu, 10 Dec 2026 05:50:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "後來的我們",
+      "traffic_label": "200+",
+      "published": "Thu, 10 Dec 2026 05:50:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-          "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
-          "source": "NASA (.gov)"
+          "title": "A-Lin重新詮釋五月天〈後來的我們〉 與《陽光女子》破億班底打造全新結局",
+          "url": "https://www.hitoradio.com/newweb/84266hitonews",
+          "source": "Hitoradio.com"
         },
         {
-          "title": "NASA releases ‘magical’ space images",
-          "url": "https://www.taipeitimes.com/News/world/archives/2026/12/09/2003869158",
-          "source": "Taipei Times"
+          "title": "A-Lin重唱〈後來的我們〉 聯手林孝謙拍MV新結局",
+          "url": "https://www.cdns.com.tw/articles/1503604",
+          "source": "中華新聞雲／中華日報"
         },
         {
-          "title": "First photos of space from Nasa's Nancy Grace Roman telescope",
-          "url": "https://www.bbc.com/news/articles/cq782zn2p104o",
-          "source": "BBC"
+          "title": "影／《陽光女子合唱團》後續故事曝光 A-Lin翻唱〈後來的我們〉淚灑片場",
+          "url": "https://tw.news.yahoo.com/%E5%BD%B1-%E9%99%BD%E5%85%89%E5%A5%B3%E5%AD%90%E5%90%88%E5%94%B1%E5%9C%98-%E5%BE%8C%E7%BA%8C%E6%95%85%E4%BA%8B%E6%9B%9D%E5%85%89-lin%E7%BF%BB%E5%94%B1-%E5%BE%8C%E4%BE%86%E7%9A%84%E6%88%91%E5%80%91-080400439.html",
+          "source": "Yahoo新聞"
         }
       ],
       "source": "google_trends_rss"
     },
     {
-      "term": "運動幣",
-      "traffic_label": "500+",
-      "published": "Wed, 9 Dec 2026 03:10:00 -0800",
+      "term": "汽車",
+      "traffic_label": "2000+",
+      "published": "Thu, 10 Dec 2026 05:40:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
+      "related_news": [
+        {
+          "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+          "url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
+          "source": "CNBC"
+        },
+        {
+          "title": "Congress is set to move today on banning Chinese cars until at least 2042",
+          "url": "https://finance.yahoo.com/markets/article/house-passes-a-bill-to-ban-chinese-cars-until-at-least-2042-223657436.html",
+          "source": "Yahoo Finance"
+        },
+        {
+          "title": "US House approves Chinese car ban bill but fate is uncertain in Senate",
+          "url": "https://www.reuters.com/world/us-house-approves-chinese-car-ban-bill-fate-is-uncertain-senate-2026-12-09/",
+          "source": "Reuters"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "回扣",
+      "traffic_label": "500+",
+      "published": "Thu, 10 Dec 2026 05:40:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "辦房貸竟收代書回扣！中信、國泰世華銀、北富銀15家銀行合計遭重罰3800萬",
+          "url": "https://tw.stock.yahoo.com/news/%E8%BE%A6%E6%88%BF%E8%B2%B8%E7%AB%9F%E6%94%B6%E4%BB%A3%E6%9B%B8%E5%9B%9E%E6%89%A3%EF%BC%81%E4%B8%AD%E4%BF%A1%E3%80%81%E5%9C%8B%E6%B3%B0%E4%B8%96%E8%8F%AF%E9%8A%80%E3%80%81%E5%8C%97%E5%AF%8C%E9%8A%8015%E5%AE%B6%E9%8A%80%E8%A1%8C%E5%90%88%E8%A8%88%E9%81%AD%E9%87%8D%E7%BD%B03800%E8%90%AC-113746166.html",
+          "source": "Yahoo股市"
+        },
+        {
+          "title": "快訊／15家銀行共挨罰3800萬　65名行員勾結地政士案情曝光",
+          "url": "https://finance.ettoday.net/news/3286707",
+          "source": "ETtoday財經雲"
+        },
+        {
+          "title": "新光銀行主管涉助詐團核貸 金管會重罰1000萬",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5669108",
+          "source": "自由財經"
+        }
+      ],
       "source": "google_trends_rss"
     }
   ],

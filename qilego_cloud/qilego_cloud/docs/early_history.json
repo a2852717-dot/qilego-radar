@@ -210,6 +210,11 @@
       "source": "Google Trends TW trending RSS",
       "observations": [],
       "raw_trending_terms": 10
+    },
+    "2026-12-10": {
+      "source": "Google Trends TW trending RSS",
+      "observations": [],
+      "raw_trending_terms": 10
     }
   }
 }
