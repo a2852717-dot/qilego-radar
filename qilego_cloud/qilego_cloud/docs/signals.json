@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T16:23:13.327518+00:00",
+  "updated_at": "2026-12-12T15:35:25.493314+00:00",
   "source": {
     "name": "Google Trends 台灣每日熱門搜尋 RSS",
     "url": "https://trends.google.com/trending/rss?geo=TW",
@@ -13,145 +13,215 @@
   },
   "records": [
     {
-      "term": "超車道",
-      "traffic_label": "100+",
-      "published": "Fri, 11 Dec 2026 07:40:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "章若楠",
-      "traffic_label": "100+",
-      "published": "Fri, 11 Dec 2026 07:20:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "tomorrowland",
-      "traffic_label": "100+",
-      "published": "Fri, 11 Dec 2026 07:00:00 -0800",
+      "term": "klasemen persija jakarta vs bali united",
+      "traffic_label": "500+",
+      "published": "Sat, 12 Dec 2026 06:50:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "Tomorrowland in Thailand: hoe het festival ook België economisch op de kaart zet",
-          "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/hoe-tomorrowland-met-editie-in-thailand-zijn-status-als-belgisch/",
-          "source": "VRT"
-        },
-        {
-          "title": "Pompen in Pattaya",
-          "url": "https://www.tijd.be/ondernemen/entertainment/pompen-in-pattaya/10709003.html",
-          "source": "De Tijd"
-        },
-        {
-          "title": "Anker Tomorrowland Thailand accessoires: oordopjes en accu",
-          "url": "https://techfi.nl/headsets-en-hoofdtelefoons/anker-tomorrowland-thailand-accessoires",
-          "source": "TechFi"
+          "title": "Susunan Pemain Persija vs Bali United, Amat dan Mamut Jadi Starter",
+          "url": "https://www.beritasatu.com/sport/3047821/susunan-pemain-persija-vs-bali-united-amat-dan-mamut-jadi-starter",
+          "source": "BeritaSatu.com"
         }
       ],
       "source": "google_trends_rss"
     },
     {
-      "term": "颱風",
-      "traffic_label": "200+",
-      "published": "Fri, 11 Dec 2026 06:40:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "畢書盡",
-      "traffic_label": "500+",
-      "published": "Fri, 11 Dec 2026 06:30:00 -0800",
+      "term": "揮 汗 有 禮 抽獎",
+      "traffic_label": "100+",
+      "published": "Sat, 12 Dec 2026 06:50:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "畢書盡開撕老東家李亞明！提前解約跳槽索尼 法院判賠3378萬元",
-          "url": "https://tw.news.yahoo.com/%E7%95%A2%E6%9B%B8%E7%9B%A1%E9%96%8B%E6%92%95%E8%80%81%E6%9D%B1%E5%AE%B6%E6%9D%8E%E4%BA%9E%E6%98%8E-%E6%8F%90%E5%89%8D%E8%A7%A3%E7%B4%84%E8%B7%B3%E6%A7%BD%E7%B4%A2%E5%B0%BC-%E6%B3%95%E9%99%A2%E5%88%A4%E8%B3%A03378%E8%90%AC%E5%85%83-134826432.html",
-          "source": "Yahoo新聞"
-        },
-        {
-          "title": "畢書盡取消演唱會又與前東家提前解約　一審被判賠共3378萬",
-          "url": "https://www.ettoday.net/news/20261211/3287386.htm",
-          "source": "ETtoday新聞雲"
-        },
-        {
-          "title": "畢書盡與老東家提前解約撕破臉 法院判他應支付3378萬元",
-          "url": "https://ent.ltn.com.tw/news/breakingnews/5670337",
-          "source": "自由娛樂"
-        }
-      ],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "賴浩俊",
-      "traffic_label": "500+",
-      "published": "Fri, 11 Dec 2026 06:20:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "超越李宗偉！36歲又337天「一哥」周天成登賽史最年長年終賽四強",
-          "url": "https://tw.sports.yahoo.com/news/%E8%B6%85%E8%B6%8A%E6%9D%8E%E5%AE%97%E5%81%89-36%E6%AD%B2%E5%8F%88337%E5%A4%A9-%E5%93%A5-%E5%91%A8%E5%A4%A9%E6%88%90%E7%99%BB%E8%B3%BD%E5%8F%B2%E6%9C%80%E5%B9%B4%E9%95%B7%E5%B9%B4%E7%B5%82%E8%B3%BD%E5%9B%9B%E5%BC%B7-133144031.html",
-          "source": "Yahoo運動"
-        },
-        {
-          "title": "BWF年終總決賽 周天成勝賴浩俊晉4強創賽史男單最年長",
-          "url": "https://www.rti.org.tw/news?uid=3&pid=1057045",
-          "source": "Rti 中央廣播電臺"
-        },
-        {
-          "title": "羽球年終賽／不敵印尼21歲新星 周天成吞首敗晉級沒絕望",
-          "url": "https://udn.com/news/story/7005/9932229",
-          "source": "UDN"
-        }
-      ],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "全家 五 六 日 買 一 送 一",
-      "traffic_label": "500+",
-      "published": "Fri, 11 Dec 2026 06:00:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "復仇者聯盟5",
-      "traffic_label": "200+",
-      "published": "Fri, 11 Dec 2026 06:00:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "台 燿",
-      "traffic_label": "500+",
-      "published": "Fri, 11 Dec 2026 05:40:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "大考中心",
-      "traffic_label": "500+",
-      "published": "Fri, 11 Dec 2026 05:10:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "社群傳招募學測試務人員索個資 大考中心澄清：不實訊息",
-          "url": "https://udn.com/news/story/6925/9934742",
+          "title": "500元運動幣5萬份要抽了！「揮汗有禮」12月22日開抽網見方式傻眼| 綜合 | 運動",
+          "url": "https://udn.com/news/story/7005/9935943",
           "source": "UDN"
         },
         {
-          "title": "學測考場人員招募是假的！大考中心遭冒名已報警：勿填個資",
-          "url": "https://tw.news.yahoo.com/%E5%AD%B8%E6%B8%AC%E8%80%83%E5%A0%B4%E4%BA%BA%E5%93%A1%E6%8B%9B%E5%8B%9F%E6%98%AF%E5%81%87%E7%9A%84-%E5%A4%A7%E8%80%83%E4%B8%AD%E5%BF%83%E9%81%AD%E5%86%92%E5%90%8D%E5%B7%B2%E5%A0%B1%E8%AD%A6-%E5%8B%BF%E5%A1%AB%E5%80%8B%E8%B3%87-094745627.html",
+          "title": "500元運動幣12/22開抽！抽身分證尾數惹議 網喊：不公平",
+          "url": "https://news.tvbs.com.tw/sports/4064297",
+          "source": "TVBS新聞"
+        },
+        {
+          "title": "揮汗有禮500元12/22抽籤！運動部怎麼抽一次看　規則遭罵：不公平",
+          "url": "https://www.nownews.com/news/6900223",
+          "source": "NOWnews今日新聞"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "利物浦 對 里茲聯",
+      "traffic_label": "500+",
+      "published": "Sat, 12 Dec 2026 06:40:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "Premier League: Newcastle 3-0 up at sorry Ipswich, Brentford winning, Liverpool 0-0 Leeds",
+          "url": "https://www.bbc.com/sport/football/live/crx20pngwyd5t",
+          "source": "BBC"
+        },
+        {
+          "title": "'Enjoy the pressure and give it everything' - Virgil van Dijk's programme notes",
+          "url": "https://www.liverpoolfc.com/news/virgil-van-dijk-programme-notes-liverpool-leeds-anfield",
+          "source": "Liverpool FC"
+        },
+        {
+          "title": "Andoni Iraola orders Liverpool to channel Champions League frustration into 'new momentum' against high-flying Leeds United",
+          "url": "https://twaslnews1.twaslnews.com/9392887/",
+          "source": "شبكة تواصل الإخبارية"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "空槍",
+      "traffic_label": "500+",
+      "published": "Sat, 12 Dec 2026 06:40:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "德雷蒙德·格林",
+      "traffic_label": "200+",
+      "published": "Sat, 12 Dec 2026 06:20:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "[流言板]Slater：德雷蒙德-格林今晚因颈部问题在赛前临时决定缺阵",
+          "url": "https://bbs.hupu.com/644554824.html",
+          "source": "虎扑"
+        },
+        {
+          "title": "库里：并非刻意在末节接管比赛 我很清楚对手的防守策略",
+          "url": "https://news.qq.com/rain/a/20261211A0FFP200",
+          "source": "腾讯新闻"
+        },
+        {
+          "title": "勇士明日客战骑士 追梦格林颈部伤势出战成疑",
+          "url": "https://lq.7m.com.cn/news/20261212/285204.shtml",
+          "source": "7M体育"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "娜然",
+      "traffic_label": "500+",
+      "published": "Sat, 12 Dec 2026 05:50:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "「最美妲己」嫁入豪門！世紀婚禮排場曝光 香港特首也來了",
+          "url": "https://tw.news.yahoo.com/%E6%9C%80%E7%BE%8E%E5%A6%B2%E5%B7%B1-%E5%AB%81%E5%85%A5%E8%B1%AA%E9%96%80-%E4%B8%96%E7%B4%80%E5%A9%9A%E7%A6%AE%E6%8E%92%E5%A0%B4%E6%9B%9D%E5%85%89-%E9%A6%99%E6%B8%AF%E7%89%B9%E9%A6%96%E4%B9%9F%E4%BE%86%E4%BA%86-125129235.html",
           "source": "Yahoo新聞"
         },
         {
-          "title": "坊間冒名招聘學測試務人員大考中心提醒提高警覺慎防受騙- 生活新聞",
-          "url": "https://news.pchome.com.tw/living/1111news/20261211/index-79698147111795358009.html",
-          "source": "PChome Online 新聞"
+          "title": "與李嘉欣世紀同場！甘比被工作人員攔截被迫讓路 表現大方",
+          "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60421234/%E8%88%87%E6%9D%8E%E5%98%89%E6%AC%A3%E4%B8%96%E7%B4%80%E5%90%8C%E5%A0%B4-%E7%94%98%E6%AF%94%E8%A2%AB%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%93%A1%E6%94%94%E6%88%AA%E8%A2%AB%E8%BF%AB%E8%AE%93%E8%B7%AF-%E8%A1%A8%E7%8F%BE%E5%A4%A7%E6%96%B9",
+          "source": "香港01"
+        },
+        {
+          "title": "霍啟山娜然百億豪門世紀婚禮政商界猛人雲集 朱玲玲墨綠晚禮服配翡翠盡顯典雅高貴氣場",
+          "url": "https://www.stheadline.com/film-drama/3647282/%E9%9C%8D%E5%95%9F%E5%B1%B1%E5%A8%9C%E7%84%B6%E7%99%BE%E5%84%84%E8%B1%AA%E9%96%80%E4%B8%96%E7%B4%80%E5%A9%9A%E7%A6%AE%E6%94%BF%E5%95%86%E7%95%8C%E7%8C%9B%E4%BA%BA%E9%9B%B2%E9%9B%86-%E6%9C%B1%E7%8E%B2%E7%8E%B2%E5%A2%A8%E7%B6%A0%E6%99%9A%E7%A6%AE%E6%9C%8D%E9%85%8D%E7%BF%A1%E7%BF%A0%E7%9B%A1%E9%A1%AF%E5%85%B8%E9%9B%85%E9%AB%98%E8%B2%B4%E6%B0%A3%E5%A0%B4",
+          "source": "星島頭條"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "anxiety",
+      "traffic_label": "500+",
+      "published": "Sat, 12 Dec 2026 05:40:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+          "url": "https://www.bbc.com/news/articles/cm4gnkrgk4p0o",
+          "source": "BBC"
+        },
+        {
+          "title": "Gotye Sues Doechii in Bombshell Lawsuit Over ‘Somebody That I Used to Know’ Sample in ‘Anxiety’",
+          "url": "https://www.billboard.com/pro/gotye-sues-doechii-over-anxiety-sample-from-somebody/",
+          "source": "Billboard"
+        },
+        {
+          "title": "Singer Gotye sues rapper Doechii, UMG over hit 'Anxiety'",
+          "url": "https://www.reuters.com/legal/legalindustry/singer-gotye-sues-rapper-doechii-umg-over-hit-anxiety-2026-12-11/",
+          "source": "Reuters"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "徐乃麟",
+      "traffic_label": "200+",
+      "published": "Sat, 12 Dec 2026 05:40:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "一手抱孫女、一手牽孫子！67歲徐乃麟曬幸福日常 背影竟像父子",
+          "url": "https://tw.news.yahoo.com/%E6%89%8B%E6%8A%B1%E5%AD%AB%E5%A5%B3-%E6%89%8B%E7%89%BD%E5%AD%AB%E5%AD%90-67%E6%AD%B2%E5%BE%90%E4%B9%83%E9%BA%9F%E6%9B%AC%E5%B9%B8%E7%A6%8F%E6%97%A5%E5%B8%B8-%E8%83%8C%E5%BD%B1%E7%AB%9F%E5%83%8F%E7%88%B6%E5%AD%90-104007838.html",
+          "source": "Yahoo新聞"
+        },
+        {
+          "title": "67歲徐乃麟「再當阿公」！喜迎外孫女「湊好字」甜蜜樣萌翻網 | 民視新聞網",
+          "url": "https://today.line.me/tw/v3/article/yzOZDgE",
+          "source": "LINE TODAY"
+        },
+        {
+          "title": "徐乃麟樂當二寶阿公曝溫馨祖孫日常！背影照讓大家看傻：這67歲？",
+          "url": "https://www.nownews.com/news/6900301",
+          "source": "NOWnews今日新聞"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "hacks",
+      "traffic_label": "200+",
+      "published": "Sat, 12 Dec 2026 05:30:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "Seattle’s Jean Smart earns Golden Globe nomination for ‘Hacks’ after historic Emmy win",
+          "url": "https://mynorthwest.com/entertainment-news/seattles-jean-smart/4309622",
+          "source": "MyNorthwest.com"
+        },
+        {
+          "title": "Raspberry Pi Zero W Now Speaks ESPNow",
+          "url": "https://hackaday.com/2026/12/12/raspberry-pi-zero-w-now-speaks-espnow/",
+          "source": "Hackaday"
+        },
+        {
+          "title": "Passport details of Harry and Meghan, Sam Altman and other leading figures posted online in hack",
+          "url": "https://www.cnn.com/2026/12/11/world/harry-meghan-passports-cyber-security-intl-hnk",
+          "source": "CNN"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "六合彩",
+      "traffic_label": "1000+",
+      "published": "Sat, 12 Dec 2026 05:30:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "六合彩 12月12日攪珠：5個「幸運號碼」 一個盲門「冧把」連續17期無出現",
+          "url": "https://www.businesstimes.com.hk/articles/363698/%E5%85%AD%E5%90%88%E5%BD%A9-12%E6%9C%8812%E6%97%A5-%E6%94%AA%E7%8F%A0-%E5%B9%B8%E9%81%8B%E8%99%9F%E7%A2%BC-%E4%B8%80%E5%80%8B%E7%9B%B2%E9%96%80%E5%86%A7%E6%8A%8A/",
+          "source": "香港財經時報HKBT"
+        },
+        {
+          "title": "六合彩號碼 攪出次數排行榜｜2002年至今：30號最多！19號最少｜完整名單一文看清",
+          "url": "https://www.businesstimes.com.hk/articles/362331/%E5%85%AD%E5%90%88%E5%BD%A9%E8%99%9F%E7%A2%BC-%E6%94%AA%E5%87%BA%E6%AC%A1%E6%95%B8%E6%8E%92%E8%A1%8C%E6%A6%9C-2002%E5%B9%B4%E8%87%B3%E4%BB%8A030%E8%99%9F%E6%9C%80%E5%A4%9A/",
+          "source": "香港財經時報HKBT"
+        },
+        {
+          "title": "六合彩12.15頭獎1300萬攪珠前攻略！6個最旺號碼+2招增中獎機會",
+          "url": "https://www.hk01.com/%E7%86%B1%E7%88%86%E8%A9%B1%E9%A1%8C/60421235/%E5%85%AD%E5%90%88%E5%BD%A912-15%E9%A0%AD%E7%8D%8E1300%E8%90%AC%E6%94%AA%E7%8F%A0%E5%89%8D%E6%94%BB%E7%95%A5-6%E5%80%8B%E6%9C%80%E6%97%BA%E8%99%9F%E7%A2%BC-2%E6%8B%9B%E5%A2%9E%E4%B8%AD%E7%8D%8E%E6%A9%9F%E6%9C%83",
+          "source": "香港01"
         }
       ],
       "source": "google_trends_rss"
