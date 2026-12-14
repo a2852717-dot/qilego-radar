@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T14:26:00.766932+00:00",
+  "updated_at": "2026-12-14T15:38:12.313757+00:00",
   "source": {
     "name": "Google Trends 台灣每日熱門搜尋 RSS",
     "url": "https://trends.google.com/trending/rss?geo=TW",
@@ -13,209 +13,161 @@
   },
   "records": [
     {
-      "term": "流星",
-      "traffic_label": "500+",
-      "published": "Sun, 13 Dec 2026 06:10:00 -0800",
+      "term": "klasemen persib bandung vs pss sleman",
+      "traffic_label": "1000+",
+      "published": "Mon, 14 Dec 2026 06:40:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "雙子座流星雨12／14晚間迎極大期 氣象署揭最佳觀賞地點",
-          "url": "https://tw.news.yahoo.com/%E9%9B%99%E5%AD%90%E5%BA%A7%E6%B5%81%E6%98%9F%E9%9B%A812-14%E6%99%9A%E9%96%93%E8%BF%8E%E6%A5%B5%E5%A4%A7%E6%9C%9F-%E6%B0%A3%E8%B1%A1%E7%BD%B2%E6%8F%AD%E6%9C%80%E4%BD%B3%E8%A7%80%E8%B3%9E%E5%9C%B0%E9%BB%9E-143017208.html",
-          "source": "Yahoo新聞"
+          "title": "Persib",
+          "url": "https://persib.co.id/article-details/review-tekuk-pss-sleman-4-2-persib-menapak-ke-4-besar",
+          "source": "Persib.co.id"
         },
         {
-          "title": "最新消息-小行星碎屑化身歲末火流星！雙子座流星雨周一深夜達極大",
-          "url": "https://tam.gov.taipei/News_Content.aspx?n=49854D6439EC40C0&sms=72544237BBE4C5F6&s=A98D6B58D10A92BC",
-          "source": "臺北市立天文科學教育館"
+          "title": "Permainan Berubah setelah Kena Kartu Merah, Kalah Lagi PSS Sleman Tak Beranjak dari Zona Degradasi",
+          "url": "https://radarjogja.jawapos.com/mainbola/2612140051/permainan-berubah-setelah-kena-kartu-merah-kalah-lagi-pss-sleman-tak-beranjak-dari-zona-degradasi",
+          "source": "Radar Jogja"
         },
         {
-          "title": "2026雙子座流星雨12/14直播線上看！每小時150顆劃破天際超浪漫，台灣最佳觀賞時間地點公開",
-          "url": "https://www.marieclaire.com.tw/lifestyle/news/97638",
-          "source": "Marie Claire 美麗佳人"
+          "title": "Klasemen Super League - Persib Merangkak ke-4 Besar, PSIM Tinggalkan Zona Degradasi",
+          "url": "https://www.bolasport.com/read/314440206/klasemen-super-league-persib-merangkak-ke-4-besar-psim-tinggalkan-zona-degradasi",
+          "source": "Bolasport.com"
         }
       ],
       "source": "google_trends_rss"
     },
     {
-      "term": "兵工廠 對 伯恩茅斯",
-      "traffic_label": "500+",
-      "published": "Sun, 13 Dec 2026 05:30:00 -0800",
+      "term": "全家 咖啡",
+      "traffic_label": "200+",
+      "published": "Mon, 14 Dec 2026 06:20:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "Arsenal vs Bournemouth: Premier League preview, team news, stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/cwdd1pm2359jt",
-          "source": "BBC"
+          "title": "星巴克買一送一「限時1天」！太妃核果那堤、棉花糖燕麥摩卡、香烤蘋果那堤都有？加碼第2杯半價連3天",
+          "url": "https://www.businesstoday.com.tw/article/category/183030/post/202612140016/",
+          "source": "今周刊"
         },
         {
-          "title": "Licensable picture: Premier League - Arsenal v AFC Bournemouth",
-          "url": "https://www.reutersconnect.com/item/premier-league-arsenal-v-afc-bournemouth/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0QwWjQxNjg",
-          "source": "Reuters Connect"
+          "title": "萊爾富特大杯美式 第二杯只要10元",
+          "url": "https://www.cardu.com.tw/epoint/detail.php?67194",
+          "source": "卡優新聞網"
         },
         {
-          "title": "Arsenal v Bournemouth: Premier League – live",
-          "url": "https://www.theguardian.com/football/live/2026/dec/13/arsenal-v-bournemouth-premier-league-live",
-          "source": "The Guardian"
+          "title": "星巴克買一送一！超商咖啡買12送6、抹茶拿鐵也有優惠",
+          "url": "https://cava.tw/lifestyle/travel-food/268889",
+          "source": "造咖"
         }
       ],
       "source": "google_trends_rss"
     },
     {
-      "term": "馬德里競技 對 瓦倫西亞",
+      "term": "沙丘3",
+      "traffic_label": "500+",
+      "published": "Mon, 14 Dec 2026 06:10:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "安雅泰勒喬伊金屬圓盤遮胸辣翻 千黛亞披暗黑鎧甲迎戰",
+          "url": "https://fashion.ettoday.net/news/3288363",
+          "source": "ETtoday新聞雲"
+        },
+        {
+          "title": "比演「沙丘」的劇照還更科幻！Zendaya跑宣傳驚人造型一套接一套",
+          "url": "https://udn.com/news/story/7270/9937308",
+          "source": "udn"
+        },
+        {
+          "title": "《沙丘3》不怕看不懂：Ghola「傑森摩莫亞」為何重要、「利桑亞拉黑」是什麼⋯⋯ 快速掌握的5 大關鍵！",
+          "url": "https://www.gq.com.tw/article/%E9%9B%BB%E5%BD%B1-%E6%B2%99%E4%B8%983-%E7%AC%AC%E4%B8%89%E9%83%A8-%E7%B5%90%E5%B1%80-%E6%BC%94%E5%93%A1-%E5%8A%87%E6%83%85-%E7%A7%91%E5%B9%BB%E7%89%87-%E5%AE%89%E9%9B%85%E6%B3%B0%E5%8B%92%E5%96%AC%E4%BC%8A-%E5%82%91%E6%A3%AE%E6%91%A9%E8%8E%AB%E4%BA%9E",
+          "source": "GQ Taiwan"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "山難",
+      "traffic_label": "1000+",
+      "published": "Mon, 14 Dec 2026 06:00:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "支付",
+      "traffic_label": "500+",
+      "published": "Mon, 14 Dec 2026 05:40:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "彰化抽驗手搖飲半糖超標以及衛生局開罰的最新進展",
+      "traffic_label": "200+",
+      "published": "Mon, 14 Dec 2026 05:40:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "甲骨文",
+      "traffic_label": "500+",
+      "published": "Mon, 14 Dec 2026 05:20:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "甲骨文、美光本周財報接力登場 美光營收推估年增354％",
+          "url": "https://www.ctee.com.tw/news/20261214702001-430704",
+          "source": "工商時報"
+        },
+        {
+          "title": "美股迎關鍵考驗 美光與甲骨文財報及通膨數據本週登場",
+          "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E8%BF%8E%E9%97%9C%E9%8D%B5%E8%80%83%E9%A9%97-%E7%BE%8E%E5%85%89%E8%88%87%E7%94%B2%E9%AA%A8%E6%96%87%E8%B2%A1%E5%A0%B1%E5%8F%8A%E9%80%9A%E8%86%A8%E6%95%B8%E6%93%9A%E6%9C%AC%E9%80%B1%E7%99%BB%E5%A0%B4-235800419.html",
+          "source": "Yahoo股市"
+        },
+        {
+          "title": "本周開盤前五件國際事不可不知| 全球財經| 全球",
+          "url": "https://udn.com/news/story/6811/9938171",
+          "source": "UDN"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "陳美鳳",
+      "traffic_label": "200+",
+      "published": "Mon, 14 Dec 2026 05:20:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "今彩539開獎",
       "traffic_label": "100+",
-      "published": "Sun, 13 Dec 2026 05:30:00 -0800",
+      "published": "Mon, 14 Dec 2026 05:20:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "半场：马竞2-2瓦伦西亚，李刚仁造乌龙，格里马尔多任意球破门",
-          "url": "https://m.dongqiudi.com/article/6754653.html",
-          "source": "懂球帝"
-        },
-        {
-          "title": "马竞开放训练吸引5315名球迷，在大都会球场备战瓦伦西亚",
-          "url": "https://m.dongqiudi.com/article/6751450.html",
-          "source": "懂球帝"
-        },
-        {
-          "title": "格列兹曼重返马德里，观战马竞对瓦伦西亚_足球新闻",
-          "url": "https://m.dongqiudi.com/xinwen/414976",
-          "source": "懂球帝"
-        }
-      ],
+      "related_news": [],
       "source": "google_trends_rss"
     },
     {
-      "term": "911",
-      "traffic_label": "500+",
-      "published": "Sun, 13 Dec 2026 05:20:00 -0800",
+      "term": "宏鑫廣場",
+      "traffic_label": "100+",
+      "published": "Mon, 14 Dec 2026 05:10:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "Swindon’s 11,000-RPM Crate Engine for Classic Porsche 911s Costs $187,000, and Only 100 Will Be Built",
-          "url": "https://autos.yahoo.com/classic-and-collector/articles/swindon-11-000-rpm-crate-134500516.html",
-          "source": "Yahoo Autos"
-        },
-        {
-          "title": "Swindon Powertrain S24R: the naturally aspirated 406 hp flat-six arriving in 2027",
-          "url": "https://foro3d.com/en/2026/diciembre/swindon-powertrain-s24r-el-boxer-atmosferico-de-406-cv-que-llega-en-20.html",
-          "source": "Foro3D"
-        },
-        {
-          "title": "This Porsche 911 Crate Engine Makes The Corvette Z06's Redline Look Conservative",
-          "url": "https://www.hotcars.com/porsche-911-crate-engine-swindon-powertrain/",
-          "source": "HotCars"
-        }
-      ],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "玖壹壹",
-      "traffic_label": "2000+",
-      "published": "Sun, 13 Dec 2026 05:20:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "新北耶誕城演唱會第2天逾4萬人擠爆市民廣場| 地方",
-          "url": "https://www.cna.com.tw/news/aloc/202612130159.aspx",
-          "source": "中央社 CNA"
-        },
-        {
-          "title": "耶誕演唱會 玖壹壹掀最高潮",
-          "url": "https://www.cdns.com.tw/articles/1505009",
-          "source": "中華新聞雲／中華日報"
-        },
-        {
-          "title": "曾沛慈隔7年重返耶誕城！缺席星光幫聚會鬆口吐主因",
-          "url": "https://ent.ltn.com.tw/news/breakingnews/5671151",
-          "source": "自由娛樂"
-        }
-      ],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "加藤成亮",
-      "traffic_label": "500+",
-      "published": "Sun, 13 Dec 2026 05:10:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "大咖男團成員突宣布暫停演藝活動！原因曝光 跨年演唱會出席成謎",
-          "url": "https://tw.news.yahoo.com/%E5%A4%A7%E5%92%96%E7%94%B7%E5%9C%98%E6%88%90%E5%93%A1%E7%AA%81%E5%AE%A3%E5%B8%83%E6%9A%AB%E5%81%9C%E6%BC%94%E8%97%9D%E6%B4%BB%E5%8B%95-%E5%8E%9F%E5%9B%A0%E6%9B%9D%E5%85%89-%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E6%9C%83%E5%87%BA%E5%B8%AD%E6%88%90%E8%AC%8E-082400882.html",
-          "source": "Yahoo新聞"
-        },
-        {
-          "title": "才宣布當爸！NEWS加藤成亮突停工 醫師要求專心治療 | ETtoday星光雲",
-          "url": "https://today.line.me/tw/v3/article/zNmKkLW",
+          "title": "斥資10億 新莊宏鑫廣場啟用 | 中華日報",
+          "url": "https://today.line.me/tw/v3/article/Op31r1D",
           "source": "LINE TODAY"
         },
         {
-          "title": "「NEWS」加藤成亮健康拉警報！全面暫停演藝工作",
-          "url": "https://news.nextapple.com/entertainment/20261211/D740D8508E19591B9852C1EE00D9E7A0",
-          "source": "壹蘋新聞網"
-        }
-      ],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "新聞",
-      "traffic_label": "2000+",
-      "published": "Sun, 13 Dec 2026 05:00:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "つくば、土浦で最後の訴え 県議選 あす投開票",
-          "url": "https://newstsukuba.jp/63499/12/12/",
-          "source": "NEWSつくば"
+          "title": "投入近70億改造傳統市場新北市完成16座 推動10座市場新建",
+          "url": "https://udn.com/news/story/7323/9939189",
+          "source": "UDN"
         },
         {
-          "title": "茨城県議選で自民１０人落選",
-          "url": "https://www.okinawatimes.co.jp/articles/-/1987735",
-          "source": "沖縄タイムス社"
-        },
-        {
-          "title": "候補者紹介サイト「オシセン！」 高校生が開設 茨城県議選",
-          "url": "https://mainichi.jp/articles/20261211/k00/00m/310/285000c",
-          "source": "毎日新聞"
-        }
-      ],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "中和火災",
-      "traffic_label": "200+",
-      "published": "Sun, 13 Dec 2026 04:50:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "館長",
-      "traffic_label": "100+",
-      "published": "Sun, 13 Dec 2026 04:50:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "thời tiết ngày mai",
-      "traffic_label": "1000+",
-      "published": "Sun, 13 Dec 2026 04:40:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "Không khí lạnh tăng cường, vùng núi cao Lào Cai rét hại, nhiệt độ thấp nhất 8°C",
-          "url": "https://twaslnews1.twaslnews.com/9430921/",
-          "source": "شبكة تواصل الإخبارية"
-        },
-        {
-          "title": "Bắc Bộ chuyển rét, chú trọng bảo vệ sức khỏe người cao tuổi, trẻ nhỏ",
-          "url": "https://htv.vn/bac-bo-chuyen-ret-chu-trong-bao-ve-suc-khoe-nguoi-cao-tuoi-tre-nho-222261213160225363.htm",
-          "source": "HTV"
-        },
-        {
-          "title": "Dự báo thời tiết đêm 13 và ngày 14/12",
-          "url": "https://baolaocai.vn/du-bao-thoi-tiet-dem-13-va-ngay-1412-post917023.html",
-          "source": "Báo Lào Cai điện tử"
+          "title": "宏鑫廣場啟用暨傳統市場競賽評核頒獎典禮 侯友宜：8年改造16座市場 | 鄧亦涵 | 地方新聞",
+          "url": "https://www.storm.mg/article/11190799",
+          "source": "風傳媒"
         }
       ],
       "source": "google_trends_rss"
