@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T20:19:03.724800+00:00",
+  "updated_at": "2026-12-16T12:22:14.421163+00:00",
   "source": {
     "name": "Google Trends 台灣每日熱門搜尋 RSS",
     "url": "https://trends.google.com/trending/rss?geo=TW",
@@ -13,243 +13,163 @@
   },
   "records": [
     {
-      "term": "末日博士",
+      "term": "亞利桑那",
       "traffic_label": "200+",
-      "published": "Tue, 15 Dec 2026 11:30:00 -0800",
+      "published": "Wed, 16 Dec 2026 04:10:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "漫威迷快衝！7-ELEVEN推「MARVEL快閃購」逾30款限量周邊 還有麻將組",
-          "url": "https://udn.com/news/story/7270/9942133",
-          "source": "UDN"
+          "title": "魏哲家宣布台積電落腳德州經長：最先進製程一定留台灣| 產經",
+          "url": "https://www.cna.com.tw/news/afe/202612160051.aspx",
+          "source": "中央社 CNA"
         },
         {
-          "title": "索爾跟洛基重逢了？！ 《復仇者聯盟：末日崛起》洛杉磯世界首映",
-          "url": "https://tw.news.yahoo.com/%E7%B4%A2%E7%88%BE%E8%B7%9F%E6%B4%9B%E5%9F%BA%E9%87%8D%E9%80%A2%E4%BA%86-%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F-%E6%9C%AB%E6%97%A5%E5%B4%9B%E8%B5%B7-%E6%B4%9B%E6%9D%89%E7%A3%AF%E4%B8%96%E7%95%8C%E9%A6%96%E6%98%A0-075900369.html",
-          "source": "Yahoo新聞"
+          "title": "拍板了！台積電重大宣布",
+          "url": "https://news.ebc.net.tw/news/business/585788",
+          "source": "東森新聞"
         },
         {
-          "title": "「我們早就知道哪些地方會引發爭議！」羅素兄弟證實《復仇者聯盟：末日崛起》觀眾評價將不會影響《秘密戰爭》劇情",
-          "url": "https://www.cool-style.com.tw/wd2/archives/1374892-%E7%BE%85%E7%B4%A0%E5%85%84%E5%BC%9F%E8%AD%89%E5%AF%A6%E3%80%8A%E6%9C%AB%E6%97%A5%E5%B4%9B%E8%B5%B7%E3%80%8B%E8%A7%80%E7%9C%BE%E8%A9%95%E5%83%B9%E5%B0%87%E4%B8%8D%E6%9C%83%E5%BD%B1%E9%9F%BF%E3%80%8A",
-          "source": "COOL-STYLE 潮流生活網"
-        }
-      ],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "威秀",
-      "traffic_label": "100+",
-      "published": "Tue, 15 Dec 2026 11:10:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "超過50款全新周邊 動漫迷年末收藏再更新 北中南威秀《宅一番》快閃店12/22推出",
-          "url": "https://news.pchome.com.tw/society/news586/20261215/index-79733305190525290002.html",
-          "source": "PChome Online 新聞"
-        },
-        {
-          "title": "《藥師少女的獨語》上映前必收周邊！快閃店12/22攻佔北中南威秀",
-          "url": "https://www.nownews.com/news/6900958",
-          "source": "NOWnews今日新聞"
-        },
-        {
-          "title": "動漫人氣IP周邊 瞄準粉絲荷包",
-          "url": "https://www.chinatimes.com/realtimenews/20261216000707-263302",
-          "source": "中時新聞網"
-        }
-      ],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "大樂透頭獎1.54億開出2注的最新新聞與中獎地點詳細資訊",
-      "traffic_label": "5000+",
-      "published": "Tue, 15 Dec 2026 09:00:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "大樂透1.54億元獎落雙北！頭獎店家驚訝：曾在斑馬線上救斑鳩",
-          "url": "https://tw.stock.yahoo.com/news/%E5%A4%A7%E6%A8%82%E9%80%8F154%E5%84%84%E5%85%83%E7%8D%8E%E8%90%BD%E9%9B%99%E5%8C%97%EF%BC%81%E9%A0%AD%E7%8D%8E%E5%BA%97%E5%AE%B6%E9%A9%9A%E8%A8%9D%EF%BC%9A%E6%9B%BE%E5%9C%A8%E6%96%91%E9%A6%AC%E7%B7%9A%E4%B8%8A%E6%95%91%E6%96%91%E9%B3%A9-135958318.html",
-          "source": "Yahoo股市"
-        },
-        {
-          "title": "財神爺來敲門了！大樂透1.54億頭獎「2注中獎」 獎落2縣市",
-          "url": "https://udn.com/news/story/7266/9942241",
-          "source": "UDN"
-        },
-        {
-          "title": "是你嗎？大樂透頭獎2注各得0.77億 獎落這2個縣市",
-          "url": "https://stock.ltn.com.tw/article/y9qyubtq4hvt",
-          "source": "自由時報"
-        }
-      ],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "秀泰影城",
-      "traffic_label": "100+",
-      "published": "Tue, 15 Dec 2026 08:50:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "末日博士攻佔台北！《復仇者聯盟5》2大快閃展　全台唯一王座必拍",
-          "url": "https://www.nownews.com/news/6900935",
-          "source": "NOWnews今日新聞"
-        },
-        {
-          "title": "野獸國年度展攜手HOT TOYS 登陸三創！1:1 末日博士雕像、《復仇者聯盟：末日崛起》收藏人偶全台首曝",
-          "url": "https://www.techbang.com/posts/135645-beast-kingdom-hot-toys-doctor-doom-avengers-exhibition",
-          "source": "T客邦"
-        },
-        {
-          "title": "末日博士攻佔台北！《復仇者聯盟：末日崛起》2大快閃店，限定公仔、電影票根好禮一次看",
-          "url": "https://woman.udn.com/woman/story/123162/9939306",
-          "source": "udn 女子漾"
-        }
-      ],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "doomsday",
-      "traffic_label": "100+",
-      "published": "Tue, 15 Dec 2026 08:00:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "Why Ian McKellen will skip ‘Avengers: Doomsday’ London premiere",
-          "url": "https://ew.com/why-ian-mckellen-will-skip-avengers-doomsday-london-premiere-12382311",
-          "source": "Entertainment Weekly"
-        },
-        {
-          "title": "Channing Tatum and Simu Liu reveal Ian McKellen's funny confusion on Marvel set",
-          "url": "https://www.yahoo.com/entertainment/movies/articles/channing-tatum-simu-liu-reveal-154757072.html",
-          "source": "Yahoo"
-        },
-        {
-          "title": "Sir Ian McKellen, Reprising His Role as Magneto, Says He's Got No Idea What's Going on in \"Avengers: Doomsday\" And Won't Find Out Soon",
-          "url": "https://www.showbiz411.com/2026/12/15/sir-ian-mckellen-reprising-his-role-as-magneto-says-hes-got-no-idea-whats-going-on-in-avengers-doomsday-and-wont-find-out-soon",
-          "source": "Showbiz411"
-        }
-      ],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "美股最新走勢與ai網攻風險對道瓊費半的影響",
-      "traffic_label": "5000+",
-      "published": "Tue, 15 Dec 2026 07:40:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "科技、金融股成重災區！美股週一全面下挫 台積電ADR跌逾2％",
-          "url": "https://tw.stock.yahoo.com/news/%E7%A7%91%E6%8A%80-%E9%87%91%E8%9E%8D%E8%82%A1%E6%88%90%E9%87%8D%E7%81%BD%E5%8D%80-%E7%BE%8E%E8%82%A1%E9%80%B1-%E5%85%A8%E9%9D%A2%E4%B8%8B%E6%8C%AB-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E8%B7%8C%E9%80%BE2-221531979.html",
-          "source": "Yahoo股市"
-        },
-        {
-          "title": "【美股夜盤】美股重摔收黑 夜盤小幅回穩",
-          "url": "https://inews.setn.com/news/1955904",
+          "title": "快訊／股市再崩千點信心全失？　龔明鑫說話了",
+          "url": "https://www.setn.com/news/1956403",
           "source": "三立新聞"
-        },
-        {
-          "title": "美股早盤反彈翻黑收跌逾1% AI基建融資疑慮引爆賣壓",
-          "url": "https://n.yam.com/Article/20261215215873",
-          "source": "蕃新聞"
         }
       ],
       "source": "google_trends_rss"
     },
     {
-      "term": "高雄",
-      "traffic_label": "1000+",
-      "published": "Tue, 15 Dec 2026 07:30:00 -0800",
+      "term": "plg",
+      "traffic_label": "100+",
+      "published": "Wed, 16 Dec 2026 04:10:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "最後一次囉唆！陳其邁卸任前錄垃圾車廣播 3小時「邁式碎念」曝光",
-          "url": "https://tw.news.yahoo.com/%E6%9C%80%E5%BE%8C-%E6%AC%A1%E5%9B%89%E5%94%86-%E9%99%B3%E5%85%B6%E9%82%81%E5%8D%B8%E4%BB%BB%E5%89%8D%E9%8C%84%E5%9E%83%E5%9C%BE%E8%BB%8A%E5%BB%A3%E6%92%AD-3%E5%B0%8F%E6%99%82-%E9%82%81%E5%BC%8F%E7%A2%8E%E5%BF%B5-115445973.html",
-          "source": "Yahoo新聞"
-        },
-        {
-          "title": "陳其邁即將卸任透過垃圾車廣播感謝高雄市民6年支持| 地方",
-          "url": "https://www.cna.com.tw/news/aloc/202612150144.aspx",
-          "source": "中央社 CNA"
-        },
-        {
-          "title": "台積電、輕軌成圓、演唱會經濟 高雄蛻變關鍵",
-          "url": "https://fnc.ebc.net.tw/fncnews/headline/224769",
-          "source": "東森電視"
-        }
-      ],
+      "related_news": [],
       "source": "google_trends_rss"
     },
     {
-      "term": "指數型基金",
+      "term": "新聊齋",
+      "traffic_label": "100+",
+      "published": "Wed, 16 Dec 2026 03:40:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "請告訴我經濟部決定民生與工業電價全面凍漲,以及立法院通過711億元預算撥補台電的最新消息",
       "traffic_label": "200+",
-      "published": "Tue, 15 Dec 2026 07:30:00 -0800",
+      "published": "Wed, 16 Dec 2026 03:40:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "股神巴菲特遺囑曝光！助理獲300萬美元 連CNBC主播、鄰居也有份",
-          "url": "https://tw.stock.yahoo.com/news/%E8%82%A1%E7%A5%9E%E5%B7%B4%E8%8F%B2%E7%89%B9%E9%81%BA%E5%9B%91%E6%9B%9D%E5%85%89-%E5%8A%A9%E7%90%86%E7%8D%B2300%E8%90%AC%E7%BE%8E%E5%85%83-%E9%80%A3cnbc%E4%B8%BB%E6%92%AD-%E9%84%B0%E5%B1%85%E4%B9%9F%E6%9C%89%E4%BB%BD-001700653.html",
+          "title": "好消息！經部允諾明年95汽油天花板價就是33.9元",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5674936",
+          "source": "自由財經"
+        },
+        {
+          "title": "電價全面凍漲確定了！經濟部曝：台電今年有望不虧損",
+          "url": "https://tw.stock.yahoo.com/news/%E9%9B%BB%E5%83%B9%E5%85%A8%E9%9D%A2%E5%87%8D%E6%BC%B2%E7%A2%BA%E5%AE%9A%E4%BA%86%EF%BC%81%E7%B6%93%E6%BF%9F%E9%83%A8%E6%9B%9D%EF%BC%9A%E5%8F%B0%E9%9B%BB%E4%BB%8A%E5%B9%B4%E6%9C%89%E6%9C%9B%E4%B8%8D%E8%99%A7%E6%90%8D-085443044.html",
           "source": "Yahoo股市"
         },
         {
-          "title": "巴菲特遺囑曝光 從員工到鄰居都分到遺產",
-          "url": "https://www.cna.com.tw/video/news/4357886",
+          "title": "民生電價明年續凍？ 經部：會支持立院主決議",
+          "url": "https://www.rti.org.tw/news?uid=3&pid=1057914",
+          "source": "Rti 中央廣播電臺"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "夏于喬",
+      "traffic_label": "100+",
+      "published": "Wed, 16 Dec 2026 03:30:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "不避諱和老婆在外放閃李國毅：我嚮往的生活方式| 娛樂",
+          "url": "https://www.cna.com.tw/news/amov/202612160305.aspx",
           "source": "中央社 CNA"
         },
         {
-          "title": "巴菲特遺囑分配全公開！妻子獲1億美元 身邊「這群人」也都有份",
-          "url": "https://stock.ltn.com.tw/article/kz8zlcla18ra",
-          "source": "自由時報"
+          "title": "「愛的流動總是容易阻塞」ft. 《小孩才做選擇》禾浩辰、玨君、余杰恩",
+          "url": "https://www.rti.org.tw/programnews?uid=4&pid=120603",
+          "source": "Rti 中央廣播電臺"
+        },
+        {
+          "title": "新婚人夫甜度破表！禾浩辰認熱戀期「看老婆滿眼愛心」 見夏于喬懷孕激動噴淚遭虧：爸爸不是你",
+          "url": "https://ent.ltn.com.tw/news/breakingnews/5674646",
+          "source": "自由娛樂"
         }
       ],
       "source": "google_trends_rss"
     },
     {
-      "term": "dune 3",
-      "traffic_label": "100+",
-      "published": "Tue, 15 Dec 2026 07:20:00 -0800",
+      "term": "飲食",
+      "traffic_label": "200+",
+      "published": "Wed, 16 Dec 2026 03:20:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "On the Red Carpet: 'Dune: Part Three'",
-          "url": "https://www.imdb.com/imdbpicks/dune-three-red-carpet/rg3149502464/mediaviewer/rm2233921026/",
-          "source": "IMDb"
+          "title": "小売り各社 食料品減税へ準備加速",
+          "url": "https://news.yahoo.co.jp/pickup/6606418",
+          "source": "Yahoo!ニュース"
         },
         {
-          "title": "Zendaya Brings McQueen’s Legendary Armadillo Boots Out of the Archive",
-          "url": "https://www.vogue.com/article/zendaya-alexander-mcqueen-armadillo-boots-dune-part-3-2026-12-09",
-          "source": "Vogue"
+          "title": "消費税減税で“外食離れ”懸念 政府の“クーポン支援”に飲食店は…不安の声も（2026年12月16日掲載）",
+          "url": "https://news.ntv.co.jp/category/economy/d037d9217cde461e8918c88004126366",
+          "source": "日テレNEWS NNN"
         },
         {
-          "title": "Zendaya and Timothée Chalamet Coordinate in Edgy Leather Looks for the Dune: Part Three Press Tour",
-          "url": "https://www.elle.com/culture/celebrities/a74684175/zendaya-timothee-chalamet-leather-outfits-london-dune-photos/",
-          "source": "ELLE"
+          "title": "ひろゆき氏、食品の消費税率引き下げで「3000円くらい増えても外食しません」という人に私見",
+          "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/16/kiji/20261216s00041000285000c.html",
+          "source": "スポニチ Sponichi Annex"
         }
       ],
       "source": "google_trends_rss"
     },
     {
-      "term": "五月天演唱會",
-      "traffic_label": "100+",
-      "published": "Tue, 15 Dec 2026 07:20:00 -0800",
+      "term": "楠梓車禍",
+      "traffic_label": "500+",
+      "published": "Wed, 16 Dec 2026 03:20:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "《五月天5525昨日重現》大巨蛋登場！入場攻略＋取票提醒，進場就送大禮包！免費接駁車、捷運補貼",
-          "url": "https://www.cosmopolitan.com/tw/entertainment/celebrity-gossip/a74691341/mayday-encore-of-yesterday/",
-          "source": "Cosmopolitan"
+          "title": "快訊／高雄驚悚車禍！女騎士遭校車輾爆頭　倒地慘死",
+          "url": "https://www.ettoday.net/news/20261216/3289939.htm",
+          "source": "ETtoday新聞雲"
         },
         {
-          "title": "五月天沉浸式演唱會影片《MAYDAY: Between Us — The Front Row》在 Apple Vision Pro 首映- SayDigi",
-          "url": "https://www.saydigi.com/2026/12/1456631.html",
-          "source": "SayDigi | 點子生活"
+          "title": "高雄楠梓死亡車禍！巴士擦撞機車、63歲女騎士遭輾「頭部重創」身亡",
+          "url": "https://tw.news.yahoo.com/%E9%AB%98%E9%9B%84%E6%A5%A0%E6%A2%93%E6%AD%BB%E4%BA%A1%E8%BB%8A%E7%A6%8D-%E5%B7%B4%E5%A3%AB%E6%93%A6%E6%92%9E%E6%A9%9F%E8%BB%8A-63%E6%AD%B2%E5%A5%B3%E9%A8%8E%E5%A3%AB%E9%81%AD%E8%BC%BE-%E9%A0%AD%E9%83%A8%E9%87%8D%E5%89%B5-%E8%BA%AB%E4%BA%A1-114300106.html",
+          "source": "Yahoo新聞"
         },
         {
-          "title": "五月天《昨日重現》12/15大巨蛋放映 75.5公尺巨幕、映後4人開唱40分鐘",
-          "url": "https://pinnews.com.tw/archives/161367",
-          "source": "品傳媒"
+          "title": "高雄楠梓死亡車禍！女騎士遭巴士輾壓身亡",
+          "url": "https://www.mirrormedia.mg/external/setn_1956846",
+          "source": "鏡週刊Mirror Media"
         }
       ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "謝典霖",
+      "traffic_label": "100+",
+      "published": "Wed, 16 Dec 2026 03:10:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "請告訴我00919規模超越00878以及今日除息表現的最新消息",
+      "traffic_label": "500+",
+      "published": "Wed, 16 Dec 2026 03:00:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "韓亞航空",
+      "traffic_label": "200+",
+      "published": "Wed, 16 Dec 2026 03:00:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [],
       "source": "google_trends_rss"
     }
   ],
