@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T12:22:14.421163+00:00",
+  "updated_at": "2026-12-17T07:17:14.233206+00:00",
   "source": {
     "name": "Google Trends 台灣每日熱門搜尋 RSS",
     "url": "https://trends.google.com/trending/rss?geo=TW",
@@ -13,161 +13,129 @@
   },
   "records": [
     {
-      "term": "亞利桑那",
-      "traffic_label": "200+",
-      "published": "Wed, 16 Dec 2026 04:10:00 -0800",
+      "term": "美光科技",
+      "traffic_label": "1000+",
+      "published": "Wed, 16 Dec 2026 22:50:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "魏哲家宣布台積電落腳德州經長：最先進製程一定留台灣| 產經",
-          "url": "https://www.cna.com.tw/news/afe/202612160051.aspx",
-          "source": "中央社 CNA"
-        },
-        {
-          "title": "拍板了！台積電重大宣布",
-          "url": "https://news.ebc.net.tw/news/business/585788",
-          "source": "東森新聞"
-        },
-        {
-          "title": "快訊／股市再崩千點信心全失？　龔明鑫說話了",
-          "url": "https://www.setn.com/news/1956403",
-          "source": "三立新聞"
-        }
-      ],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "plg",
-      "traffic_label": "100+",
-      "published": "Wed, 16 Dec 2026 04:10:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "新聊齋",
-      "traffic_label": "100+",
-      "published": "Wed, 16 Dec 2026 03:40:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "請告訴我經濟部決定民生與工業電價全面凍漲,以及立法院通過711億元預算撥補台電的最新消息",
-      "traffic_label": "200+",
-      "published": "Wed, 16 Dec 2026 03:40:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "好消息！經部允諾明年95汽油天花板價就是33.9元",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5674936",
-          "source": "自由財經"
-        },
-        {
-          "title": "電價全面凍漲確定了！經濟部曝：台電今年有望不虧損",
-          "url": "https://tw.stock.yahoo.com/news/%E9%9B%BB%E5%83%B9%E5%85%A8%E9%9D%A2%E5%87%8D%E6%BC%B2%E7%A2%BA%E5%AE%9A%E4%BA%86%EF%BC%81%E7%B6%93%E6%BF%9F%E9%83%A8%E6%9B%9D%EF%BC%9A%E5%8F%B0%E9%9B%BB%E4%BB%8A%E5%B9%B4%E6%9C%89%E6%9C%9B%E4%B8%8D%E8%99%A7%E6%90%8D-085443044.html",
+          "title": "美光飆升7.8%與蘋果擴大合作 市場高度期待最新財報",
+          "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%85%89%E9%A3%86%E5%8D%877-8-%E8%88%87%E8%98%8B%E6%9E%9C%E6%93%B4%E5%A4%A7%E5%90%88%E4%BD%9C-%E5%B8%82%E5%A0%B4%E9%AB%98%E5%BA%A6%E6%9C%9F%E5%BE%85%E6%9C%80%E6%96%B0%E8%B2%A1%E5%A0%B1-221050733.html",
           "source": "Yahoo股市"
         },
         {
-          "title": "民生電價明年續凍？ 經部：會支持立院主決議",
-          "url": "https://www.rti.org.tw/news?uid=3&pid=1057914",
-          "source": "Rti 中央廣播電臺"
+          "title": "美光攜手蘋果簽85億美元協議 擴產搶攻LPDDR5X商機",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5675687",
+          "source": "自由財經"
+        },
+        {
+          "title": "蘋果美國製造投資再加碼 攜手美光打造5G晶片記憶體供應鏈",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778484_VHQ354FY9FJM5M3V7283G",
+          "source": "DIGITIMES"
         }
       ],
       "source": "google_trends_rss"
     },
     {
-      "term": "夏于喬",
-      "traffic_label": "100+",
-      "published": "Wed, 16 Dec 2026 03:30:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "不避諱和老婆在外放閃李國毅：我嚮往的生活方式| 娛樂",
-          "url": "https://www.cna.com.tw/news/amov/202612160305.aspx",
-          "source": "中央社 CNA"
-        },
-        {
-          "title": "「愛的流動總是容易阻塞」ft. 《小孩才做選擇》禾浩辰、玨君、余杰恩",
-          "url": "https://www.rti.org.tw/programnews?uid=4&pid=120603",
-          "source": "Rti 中央廣播電臺"
-        },
-        {
-          "title": "新婚人夫甜度破表！禾浩辰認熱戀期「看老婆滿眼愛心」 見夏于喬懷孕激動噴淚遭虧：爸爸不是你",
-          "url": "https://ent.ltn.com.tw/news/breakingnews/5674646",
-          "source": "自由娛樂"
-        }
-      ],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "飲食",
+      "term": "3653",
       "traffic_label": "200+",
-      "published": "Wed, 16 Dec 2026 03:20:00 -0800",
+      "published": "Wed, 16 Dec 2026 22:40:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "小売り各社 食料品減税へ準備加速",
-          "url": "https://news.yahoo.co.jp/pickup/6606418",
-          "source": "Yahoo!ニュース"
-        },
-        {
-          "title": "消費税減税で“外食離れ”懸念 政府の“クーポン支援”に飲食店は…不安の声も（2026年12月16日掲載）",
-          "url": "https://news.ntv.co.jp/category/economy/d037d9217cde461e8918c88004126366",
-          "source": "日テレNEWS NNN"
-        },
-        {
-          "title": "ひろゆき氏、食品の消費税率引き下げで「3000円くらい増えても外食しません」という人に私見",
-          "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/16/kiji/20261216s00041000285000c.html",
-          "source": "スポニチ Sponichi Annex"
-        }
-      ],
+      "related_news": [],
       "source": "google_trends_rss"
     },
     {
-      "term": "楠梓車禍",
-      "traffic_label": "500+",
-      "published": "Wed, 16 Dec 2026 03:20:00 -0800",
+      "term": "2368",
+      "traffic_label": "100+",
+      "published": "Wed, 16 Dec 2026 22:40:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "1519",
+      "traffic_label": "100+",
+      "published": "Wed, 16 Dec 2026 22:40:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "茲卡病毒",
+      "traffic_label": "1000+",
+      "published": "Wed, 16 Dec 2026 22:30:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "快訊／高雄驚悚車禍！女騎士遭校車輾爆頭　倒地慘死",
-          "url": "https://www.ettoday.net/news/20261216/3289939.htm",
-          "source": "ETtoday新聞雲"
-        },
-        {
-          "title": "高雄楠梓死亡車禍！巴士擦撞機車、63歲女騎士遭輾「頭部重創」身亡",
-          "url": "https://tw.news.yahoo.com/%E9%AB%98%E9%9B%84%E6%A5%A0%E6%A2%93%E6%AD%BB%E4%BA%A1%E8%BB%8A%E7%A6%8D-%E5%B7%B4%E5%A3%AB%E6%93%A6%E6%92%9E%E6%A9%9F%E8%BB%8A-63%E6%AD%B2%E5%A5%B3%E9%A8%8E%E5%A3%AB%E9%81%AD%E8%BC%BE-%E9%A0%AD%E9%83%A8%E9%87%8D%E5%89%B5-%E8%BA%AB%E4%BA%A1-114300106.html",
+          "title": "史上首例！台中出現「本土茲卡病毒」 咬人狗坑步道列風險區",
+          "url": "https://tw.news.yahoo.com/%E5%8F%B2%E4%B8%8A%E9%A6%96%E4%BE%8B-%E5%8F%B0%E4%B8%AD%E5%87%BA%E7%8F%BE-%E6%9C%AC%E5%9C%9F%E8%8C%B2%E5%8D%A1%E7%97%85%E6%AF%92-%E5%92%AC%E4%BA%BA%E7%8B%97%E5%9D%91%E6%AD%A5%E9%81%93%E5%88%97%E9%A2%A8%E9%9A%AA%E5%8D%80-062210712.html",
           "source": "Yahoo新聞"
         },
         {
-          "title": "高雄楠梓死亡車禍！女騎士遭巴士輾壓身亡",
-          "url": "https://www.mirrormedia.mg/external/setn_1956846",
-          "source": "鏡週刊Mirror Media"
+          "title": "台灣史上首例本土茲卡 疾管署：8成感染無症狀、孕婦染疫恐畸胎",
+          "url": "https://www.peoplenews.tw/articles/healthcare/73856",
+          "source": "民報"
+        },
+        {
+          "title": "什麼是「茲卡病毒」？症狀有哪些 一圖看懂",
+          "url": "https://news.pchome.com.tw/living/nownews/20261217/index-79749034784970207009.html",
+          "source": "PChome Online 新聞"
         }
       ],
       "source": "google_trends_rss"
     },
     {
-      "term": "謝典霖",
-      "traffic_label": "100+",
-      "published": "Wed, 16 Dec 2026 03:10:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "請告訴我00919規模超越00878以及今日除息表現的最新消息",
-      "traffic_label": "500+",
-      "published": "Wed, 16 Dec 2026 03:00:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "韓亞航空",
+      "term": "3026",
       "traffic_label": "200+",
-      "published": "Wed, 16 Dec 2026 03:00:00 -0800",
+      "published": "Wed, 16 Dec 2026 22:20:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "2449",
+      "traffic_label": "200+",
+      "published": "Wed, 16 Dec 2026 22:20:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "豬哥亮",
+      "traffic_label": "100+",
+      "published": "Wed, 16 Dec 2026 22:20:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "豬哥亮過世9年「復活了」！突驚喜現身康康節目 震撼畫面全流出",
+          "url": "https://tw.news.yahoo.com/%E8%B1%AC%E5%93%A5%E4%BA%AE%E9%81%8E%E4%B8%969%E5%B9%B4-%E5%BE%A9%E6%B4%BB%E4%BA%86-%E7%AA%81%E9%A9%9A%E5%96%9C%E7%8F%BE%E8%BA%AB%E5%BA%B7%E5%BA%B7%E7%AF%80%E7%9B%AE-%E9%9C%87%E6%92%BC%E7%95%AB%E9%9D%A2%E5%85%A8%E6%B5%81%E5%87%BA-040200625.html",
+          "source": "Yahoo新聞"
+        },
+        {
+          "title": "翁立友「豬哥亮上身」！招牌口頭禪釣出康康神模仿",
+          "url": "https://ent.ltn.com.tw/news/breakingnews/5675700",
+          "source": "自由娛樂"
+        },
+        {
+          "title": "翁立友登《一級棒》開唱模仿樣樣來！康康笑虧：不好賺",
+          "url": "https://www.chinatimes.com/realtimenews/20261217003090-260404",
+          "source": "中時新聞網"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "2301",
+      "traffic_label": "100+",
+      "published": "Wed, 16 Dec 2026 22:20:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "3189",
+      "traffic_label": "200+",
+      "published": "Wed, 16 Dec 2026 22:10:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [],
       "source": "google_trends_rss"
