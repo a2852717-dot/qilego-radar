@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T07:17:14.233206+00:00",
+  "updated_at": "2026-12-18T06:33:30.829249+00:00",
   "source": {
     "name": "Google Trends 台灣每日熱門搜尋 RSS",
     "url": "https://trends.google.com/trending/rss?geo=TW",
@@ -13,129 +13,145 @@
   },
   "records": [
     {
-      "term": "美光科技",
-      "traffic_label": "1000+",
-      "published": "Wed, 16 Dec 2026 22:50:00 -0800",
+      "term": "2317",
+      "traffic_label": "200+",
+      "published": "Thu, 17 Dec 2026 22:20:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "高盛",
+      "traffic_label": "200+",
+      "published": "Thu, 17 Dec 2026 22:20:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "美光飆升7.8%與蘋果擴大合作 市場高度期待最新財報",
-          "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%85%89%E9%A3%86%E5%8D%877-8-%E8%88%87%E8%98%8B%E6%9E%9C%E6%93%B4%E5%A4%A7%E5%90%88%E4%BD%9C-%E5%B8%82%E5%A0%B4%E9%AB%98%E5%BA%A6%E6%9C%9F%E5%BE%85%E6%9C%80%E6%96%B0%E8%B2%A1%E5%A0%B1-221050733.html",
+          "title": "「聯準會看跌選擇權」不靈了！高盛警告：通膨未明顯降溫前 Fed難降息撐美股",
+          "url": "https://tw.stock.yahoo.com/news/%E8%81%AF%E6%BA%96%E6%9C%83%E7%9C%8B%E8%B7%8C%E9%81%B8%E6%93%87%E6%AC%8A-%E4%B8%8D%E9%9D%88%E4%BA%86-%E9%AB%98%E7%9B%9B%E8%AD%A6%E5%91%8A-%E9%80%9A%E8%86%A8%E6%9C%AA%E6%98%8E%E9%A1%AF%E9%99%8D%E6%BA%AB%E5%89%8D-fed%E9%9B%A3%E9%99%8D%E6%81%AF%E6%92%90%E7%BE%8E%E8%82%A1-032004750.html",
           "source": "Yahoo股市"
         },
         {
-          "title": "美光攜手蘋果簽85億美元協議 擴產搶攻LPDDR5X商機",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5675687",
-          "source": "自由財經"
-        },
-        {
-          "title": "蘋果美國製造投資再加碼 攜手美光打造5G晶片記憶體供應鏈",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778484_VHQ354FY9FJM5M3V7283G",
-          "source": "DIGITIMES"
-        }
-      ],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "3653",
-      "traffic_label": "200+",
-      "published": "Wed, 16 Dec 2026 22:40:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "2368",
-      "traffic_label": "100+",
-      "published": "Wed, 16 Dec 2026 22:40:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "1519",
-      "traffic_label": "100+",
-      "published": "Wed, 16 Dec 2026 22:40:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "茲卡病毒",
-      "traffic_label": "1000+",
-      "published": "Wed, 16 Dec 2026 22:30:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "史上首例！台中出現「本土茲卡病毒」 咬人狗坑步道列風險區",
-          "url": "https://tw.news.yahoo.com/%E5%8F%B2%E4%B8%8A%E9%A6%96%E4%BE%8B-%E5%8F%B0%E4%B8%AD%E5%87%BA%E7%8F%BE-%E6%9C%AC%E5%9C%9F%E8%8C%B2%E5%8D%A1%E7%97%85%E6%AF%92-%E5%92%AC%E4%BA%BA%E7%8B%97%E5%9D%91%E6%AD%A5%E9%81%93%E5%88%97%E9%A2%A8%E9%9A%AA%E5%8D%80-062210712.html",
-          "source": "Yahoo新聞"
-        },
-        {
-          "title": "台灣史上首例本土茲卡 疾管署：8成感染無症狀、孕婦染疫恐畸胎",
-          "url": "https://www.peoplenews.tw/articles/healthcare/73856",
-          "source": "民報"
-        },
-        {
-          "title": "什麼是「茲卡病毒」？症狀有哪些 一圖看懂",
-          "url": "https://news.pchome.com.tw/living/nownews/20261217/index-79749034784970207009.html",
+          "title": "聯準會主席表態不在意股市華爾街「聯準會賣權」預期破滅- 財經新聞",
+          "url": "https://news.pchome.com.tw/finance/sunmedia/20261217/index-79747782486774329003.html",
           "source": "PChome Online 新聞"
+        },
+        {
+          "title": "聯準會還會托底嗎？歷史給了兩個答案：2027年看四個信號",
+          "url": "https://news.cnyes.com/news/id/6695878",
+          "source": "鉅亨網"
         }
       ],
       "source": "google_trends_rss"
     },
     {
-      "term": "3026",
-      "traffic_label": "200+",
-      "published": "Wed, 16 Dec 2026 22:20:00 -0800",
+      "term": "2408",
+      "traffic_label": "1000+",
+      "published": "Thu, 17 Dec 2026 22:00:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [],
       "source": "google_trends_rss"
     },
     {
-      "term": "2449",
-      "traffic_label": "200+",
-      "published": "Wed, 16 Dec 2026 22:20:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "豬哥亮",
+      "term": "iu 演唱 會",
       "traffic_label": "100+",
-      "published": "Wed, 16 Dec 2026 22:20:00 -0800",
+      "published": "Thu, 17 Dec 2026 22:00:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "豬哥亮過世9年「復活了」！突驚喜現身康康節目 震撼畫面全流出",
-          "url": "https://tw.news.yahoo.com/%E8%B1%AC%E5%93%A5%E4%BA%AE%E9%81%8E%E4%B8%969%E5%B9%B4-%E5%BE%A9%E6%B4%BB%E4%BA%86-%E7%AA%81%E9%A9%9A%E5%96%9C%E7%8F%BE%E8%BA%AB%E5%BA%B7%E5%BA%B7%E7%AF%80%E7%9B%AE-%E9%9C%87%E6%92%BC%E7%95%AB%E9%9D%A2%E5%85%A8%E6%B5%81%E5%87%BA-040200625.html",
-          "source": "Yahoo新聞"
+          "title": "2027 IU高雄世運演唱會12/25開賣！拓元售票時間、票價、座位圖一次看－活動旅遊全攻略",
+          "url": "https://www.businessweekly.com.tw/style/blog/3023763",
+          "source": "商業周刊"
         },
         {
-          "title": "翁立友「豬哥亮上身」！招牌口頭禪釣出康康神模仿",
-          "url": "https://ent.ltn.com.tw/news/breakingnews/5675700",
+          "title": "UAENA第9期",
+          "url": "https://maygoddejia.com.tw/tag/uaena%E7%AC%AC9%E6%9C%9F/",
+          "source": "maygoddejia.com.tw"
+        },
+        {
+          "title": "IU高雄世運2場12/26全面開賣！TXT、泰民搶票時間也接連開跑！",
+          "url": "https://www.juksy.com/article/158699",
+          "source": "JUKSY 街星"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "2344",
+      "traffic_label": "2000+",
+      "published": "Thu, 17 Dec 2026 21:50:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "謝金河",
+      "traffic_label": "2000+",
+      "published": "Thu, 17 Dec 2026 21:40:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "大錢入港",
+      "traffic_label": "2000+",
+      "published": "Thu, 17 Dec 2026 21:40:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "謝新達沒死！豬哥亮賀歲片暌違10年回來了：ㄟ唉就不會死",
+          "url": "https://ent.ltn.com.tw/news/breakingnews/5676693",
           "source": "自由娛樂"
         },
         {
-          "title": "翁立友登《一級棒》開唱模仿樣樣來！康康笑虧：不好賺",
-          "url": "https://www.chinatimes.com/realtimenews/20261217003090-260404",
+          "title": "豬哥亮沒有死！賀歲片復活 王陽明學罵恁娘卡好",
+          "url": "https://tw.news.yahoo.com/%E8%B1%AC%E5%93%A5%E4%BA%AE%E6%B2%92%E6%9C%89%E6%AD%BB-%E8%B3%80%E6%AD%B2%E7%89%87%E5%BE%A9%E6%B4%BB-%E7%8E%8B%E9%99%BD%E6%98%8E%E5%AD%B8%E7%BD%B5%E6%81%81%E5%A8%98%E5%8D%A1%E5%A5%BD-044308332.html",
+          "source": "Yahoo新聞"
+        },
+        {
+          "title": "豬哥亮證實復活重回賀歲檔！《大錢入港》大玩諧音哏 吐槽王陽明「這句林北有版權」",
+          "url": "https://news.tvbs.com.tw/entertainment/movies/4067101",
+          "source": "TVBS新聞"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "周幼婷",
+      "traffic_label": "100+",
+      "published": "Thu, 17 Dec 2026 21:40:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "與藍正龍離婚後罕見露面！周幼婷親賣手做包網驚呆：職人等級",
+          "url": "https://tw.news.yahoo.com/%E8%88%87%E8%97%8D%E6%AD%A3%E9%BE%8D%E9%9B%A2%E5%A9%9A%E5%BE%8C%E7%BD%95%E8%A6%8B%E9%9C%B2%E9%9D%A2-%E5%91%A8%E5%B9%BC%E5%A9%B7%E8%A6%AA%E8%B3%A3%E6%89%8B%E5%81%9A%E5%8C%85%E7%B6%B2%E9%A9%9A%E5%91%86-%E8%81%B7%E4%BA%BA%E7%AD%89%E7%B4%9A-054357893.html",
+          "source": "Yahoo新聞"
+        },
+        {
+          "title": "周幼婷離婚後罕見露面！偕張翰松菸擺攤賣鉤織包 網狂讚：職人水準",
+          "url": "https://stars.udn.com/star/story/10089/9948222",
+          "source": "噓！星聞"
+        },
+        {
+          "title": "周幼婷擺攤賣手作包 被誇「根本職人水準」",
+          "url": "https://www.chinatimes.com/realtimenews/20261218002283-260404",
           "source": "中時新聞網"
         }
       ],
       "source": "google_trends_rss"
     },
     {
-      "term": "2301",
-      "traffic_label": "100+",
-      "published": "Wed, 16 Dec 2026 22:20:00 -0800",
+      "term": "華南銀行",
+      "traffic_label": "200+",
+      "published": "Thu, 17 Dec 2026 21:40:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [],
       "source": "google_trends_rss"
     },
     {
-      "term": "3189",
+      "term": "雙屍案",
       "traffic_label": "200+",
-      "published": "Wed, 16 Dec 2026 22:10:00 -0800",
+      "published": "Thu, 17 Dec 2026 21:30:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [],
       "source": "google_trends_rss"
