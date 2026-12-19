@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T06:33:30.829249+00:00",
+  "updated_at": "2026-12-19T06:10:48.775517+00:00",
   "source": {
     "name": "Google Trends 台灣每日熱門搜尋 RSS",
     "url": "https://trends.google.com/trending/rss?geo=TW",
@@ -13,60 +13,100 @@
   },
   "records": [
     {
-      "term": "2317",
-      "traffic_label": "200+",
-      "published": "Thu, 17 Dec 2026 22:20:00 -0800",
+      "term": "雷達",
+      "traffic_label": "100+",
+      "published": "Fri, 18 Dec 2026 21:50:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [],
       "source": "google_trends_rss"
     },
     {
-      "term": "高盛",
+      "term": "底特律老虎",
       "traffic_label": "200+",
-      "published": "Thu, 17 Dec 2026 22:20:00 -0800",
+      "published": "Fri, 18 Dec 2026 21:30:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "「聯準會看跌選擇權」不靈了！高盛警告：通膨未明顯降溫前 Fed難降息撐美股",
-          "url": "https://tw.stock.yahoo.com/news/%E8%81%AF%E6%BA%96%E6%9C%83%E7%9C%8B%E8%B7%8C%E9%81%B8%E6%93%87%E6%AC%8A-%E4%B8%8D%E9%9D%88%E4%BA%86-%E9%AB%98%E7%9B%9B%E8%AD%A6%E5%91%8A-%E9%80%9A%E8%86%A8%E6%9C%AA%E6%98%8E%E9%A1%AF%E9%99%8D%E6%BA%AB%E5%89%8D-fed%E9%9B%A3%E9%99%8D%E6%81%AF%E6%92%90%E7%BE%8E%E8%82%A1-032004750.html",
-          "source": "Yahoo股市"
+          "title": "季後模擬交易老虎「1換3」找來強打 台灣比特犬怪李灝宇成籌碼",
+          "url": "https://tw.sports.yahoo.com/news/%E5%AD%A3%E5%BE%8C%E6%A8%A1%E6%93%AC%E4%BA%A4%E6%98%93%E8%80%81%E8%99%8E-1%E6%8F%9B3-%E6%89%BE%E4%BE%86%E5%BC%B7%E6%89%93-%E5%8F%B0%E7%81%A3%E6%AF%94%E7%89%B9%E7%8A%AC%E6%80%AA%E6%9D%8E%E7%81%9D%E5%AE%87%E6%88%90%E7%B1%8C%E7%A2%BC-024113663.html",
+          "source": "Yahoo運動"
         },
         {
-          "title": "聯準會主席表態不在意股市華爾街「聯準會賣權」預期破滅- 財經新聞",
-          "url": "https://news.pchome.com.tw/finance/sunmedia/20261217/index-79747782486774329003.html",
-          "source": "PChome Online 新聞"
+          "title": "季後模擬交易老虎「1換3」找來強打 台灣比特犬怪李灝宇成籌碼 | 太報",
+          "url": "https://today.line.me/tw/v3/article/WBOgnoR",
+          "source": "LINE TODAY"
         },
         {
-          "title": "聯準會還會托底嗎？歷史給了兩個答案：2027年看四個信號",
-          "url": "https://news.cnyes.com/news/id/6695878",
-          "source": "鉅亨網"
+          "title": "季後模擬交易老虎「1換3」找來強打台灣比特犬怪李灝宇成籌碼| 棒球",
+          "url": "https://www.taisounds.com/news/content/102/316152",
+          "source": "太報 TaiSounds"
         }
       ],
       "source": "google_trends_rss"
     },
     {
-      "term": "2408",
-      "traffic_label": "1000+",
-      "published": "Thu, 17 Dec 2026 22:00:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "iu 演唱 會",
+      "term": "芒果",
       "traffic_label": "100+",
-      "published": "Thu, 17 Dec 2026 22:00:00 -0800",
+      "published": "Fri, 18 Dec 2026 21:30:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "2027 IU高雄世運演唱會12/25開賣！拓元售票時間、票價、座位圖一次看－活動旅遊全攻略",
-          "url": "https://www.businessweekly.com.tw/style/blog/3023763",
-          "source": "商業周刊"
+          "title": "How Mango Trees Shaped the Layout of This Family Retreat",
+          "url": "https://design-milk.com/friday-five-manga-mane-create-studio/",
+          "source": "Design Milk"
         },
         {
-          "title": "UAENA第9期",
-          "url": "https://maygoddejia.com.tw/tag/uaena%E7%AC%AC9%E6%9C%9F/",
-          "source": "maygoddejia.com.tw"
+          "title": "Mango Orchard Family Retreat Designed By Create Studio",
+          "url": "https://freeyork.org/architecture/mango-orchard-family-retreat/",
+          "source": "freeyork"
+        },
+        {
+          "title": "Ugly Sweaters, Mango Treats and Twin Trivia Kick Off the Weekend on Hashtag Holiday Calendar",
+          "url": "https://www.nbcpalmsprings.com/hashtag-trivia/2026/12/18/ugly-sweaters-mango-treats-and-twin-trivia-kick-off-the-weekend-on-hashtag-holiday-calendar",
+          "source": "NBC Palm Springs"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "高雄巨蛋",
+      "traffic_label": "100+",
+      "published": "Fri, 18 Dec 2026 21:30:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "TPBL》揮別鼻傷重返高雄主場 邱子軒耶誕主題週充滿期待",
+          "url": "https://sports.ltn.com.tw/news/breakingnews/5676984",
+          "source": "自由體育"
+        },
+        {
+          "title": "TPBL》全家都海神主題周！27日全隊簽名會等你搶號碼牌",
+          "url": "https://www.chinatimes.com/realtimenews/20261218002299-260403",
+          "source": "中時新聞網"
+        },
+        {
+          "title": "賀丹廣告初體驗 攜手胡瓏貿、蘇文儒入鏡",
+          "url": "https://www.mirrormedia.mg/external/setn_1953151",
+          "source": "鏡週刊Mirror Media"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "拓元",
+      "traffic_label": "5000+",
+      "published": "Fri, 18 Dec 2026 20:50:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "2027 IU演唱會12/25拓元開搶！臺北大巨蛋、高雄世運開唱時間、票價座位、會員優先購、拓元售票資訊一次看",
+          "url": "https://www.businesstoday.com.tw/article/category/183030/post/202612160079/",
+          "source": "今周刊"
+        },
+        {
+          "title": "IU高雄世運演唱會2/13開唱 UAENA會員12/25優先購、12/26拓元全面開賣",
+          "url": "https://n.yam.com/Article/20261218275010",
+          "source": "蕃新聞"
         },
         {
           "title": "IU高雄世運2場12/26全面開賣！TXT、泰民搶票時間也接連開跑！",
@@ -77,83 +117,75 @@
       "source": "google_trends_rss"
     },
     {
-      "term": "2344",
-      "traffic_label": "2000+",
-      "published": "Thu, 17 Dec 2026 21:50:00 -0800",
+      "term": "許富凱",
+      "traffic_label": "200+",
+      "published": "Fri, 18 Dec 2026 20:50:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [],
       "source": "google_trends_rss"
     },
     {
-      "term": "謝金河",
-      "traffic_label": "2000+",
-      "published": "Thu, 17 Dec 2026 21:40:00 -0800",
+      "term": "txt 演唱會",
+      "traffic_label": "500+",
+      "published": "Fri, 18 Dec 2026 20:50:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [],
       "source": "google_trends_rss"
     },
     {
-      "term": "大錢入港",
-      "traffic_label": "2000+",
-      "published": "Thu, 17 Dec 2026 21:40:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "謝新達沒死！豬哥亮賀歲片暌違10年回來了：ㄟ唉就不會死",
-          "url": "https://ent.ltn.com.tw/news/breakingnews/5676693",
-          "source": "自由娛樂"
-        },
-        {
-          "title": "豬哥亮沒有死！賀歲片復活 王陽明學罵恁娘卡好",
-          "url": "https://tw.news.yahoo.com/%E8%B1%AC%E5%93%A5%E4%BA%AE%E6%B2%92%E6%9C%89%E6%AD%BB-%E8%B3%80%E6%AD%B2%E7%89%87%E5%BE%A9%E6%B4%BB-%E7%8E%8B%E9%99%BD%E6%98%8E%E5%AD%B8%E7%BD%B5%E6%81%81%E5%A8%98%E5%8D%A1%E5%A5%BD-044308332.html",
-          "source": "Yahoo新聞"
-        },
-        {
-          "title": "豬哥亮證實復活重回賀歲檔！《大錢入港》大玩諧音哏 吐槽王陽明「這句林北有版權」",
-          "url": "https://news.tvbs.com.tw/entertainment/movies/4067101",
-          "source": "TVBS新聞"
-        }
-      ],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "周幼婷",
+      "term": "mers",
       "traffic_label": "100+",
-      "published": "Thu, 17 Dec 2026 21:40:00 -0800",
+      "published": "Fri, 18 Dec 2026 20:50:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "與藍正龍離婚後罕見露面！周幼婷親賣手做包網驚呆：職人等級",
-          "url": "https://tw.news.yahoo.com/%E8%88%87%E8%97%8D%E6%AD%A3%E9%BE%8D%E9%9B%A2%E5%A9%9A%E5%BE%8C%E7%BD%95%E8%A6%8B%E9%9C%B2%E9%9D%A2-%E5%91%A8%E5%B9%BC%E5%A9%B7%E8%A6%AA%E8%B3%A3%E6%89%8B%E5%81%9A%E5%8C%85%E7%B6%B2%E9%A9%9A%E5%91%86-%E8%81%B7%E4%BA%BA%E7%AD%89%E7%B4%9A-054357893.html",
-          "source": "Yahoo新聞"
+          "title": "China confirms 3 MERS cases, 1 death in Xinjiang",
+          "url": "https://breakingthenews.net/Article/China-confirms-3-MERS-cases-1-death-in-Xinjiang/67807636",
+          "source": "Breakingthenews.net"
         },
         {
-          "title": "周幼婷離婚後罕見露面！偕張翰松菸擺攤賣鉤織包 網狂讚：職人水準",
-          "url": "https://stars.udn.com/star/story/10089/9948222",
-          "source": "噓！星聞"
+          "title": "‘Camel flu’ warning as coronavirus with 1-in-3 kill rate leaves one dead & two hospitalised in China",
+          "url": "https://www.thesun.co.uk/health/41434445/camel-flu-warning-china-death/",
+          "source": "The Sun"
         },
         {
-          "title": "周幼婷擺攤賣手作包 被誇「根本職人水準」",
-          "url": "https://www.chinatimes.com/realtimenews/20261218002283-260404",
-          "source": "中時新聞網"
+          "title": "Three MERS cases confirmed in Urumqi, leaving one dead",
+          "url": "https://www.thestandard.com.hk/china/article/351803/Three-MERS-cases-confirmed-in-Urumqi-leaving-one-dead",
+          "source": "The Standard (HK)"
         }
       ],
       "source": "google_trends_rss"
     },
     {
-      "term": "華南銀行",
+      "term": "告訴我男星田家達在廈門創業開沉香館的最新消息",
       "traffic_label": "200+",
-      "published": "Thu, 17 Dec 2026 21:40:00 -0800",
+      "published": "Fri, 18 Dec 2026 20:40:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [],
       "source": "google_trends_rss"
     },
     {
-      "term": "雙屍案",
-      "traffic_label": "200+",
-      "published": "Thu, 17 Dec 2026 21:30:00 -0800",
+      "term": "諾曼·鮑威爾",
+      "traffic_label": "100+",
+      "published": "Fri, 18 Dec 2026 20:40:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
+      "related_news": [
+        {
+          "title": "Bulls 111-107 Spurs (Dec 18, 2026) Game Recap",
+          "url": "https://www.espn.com/nba/recap/_/gameId/401910144",
+          "source": "ESPN"
+        },
+        {
+          "title": "Chicago Bulls vs San Antonio Spurs Prediction, Picks & Odds | NBA Friday",
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/chicago-bulls-vs-san-antonio-spurs-prediction-odds-6019945/",
+          "source": "Sportsgambler"
+        },
+        {
+          "title": "Josh Giddey records triple-double vs. San Antonio",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-19/josh-giddey-records-triple-double-vs-san-antonio",
+          "source": "NBC Sports"
+        }
+      ],
       "source": "google_trends_rss"
     }
   ],
