@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T06:10:48.775517+00:00",
+  "updated_at": "2026-12-20T06:17:00.010034+00:00",
   "source": {
     "name": "Google Trends 台灣每日熱門搜尋 RSS",
     "url": "https://trends.google.com/trending/rss?geo=TW",
@@ -13,177 +13,241 @@
   },
   "records": [
     {
-      "term": "雷達",
-      "traffic_label": "100+",
-      "published": "Fri, 18 Dec 2026 21:50:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "底特律老虎",
+      "term": "休假",
       "traffic_label": "200+",
-      "published": "Fri, 18 Dec 2026 21:30:00 -0800",
+      "published": "Sat, 19 Dec 2026 22:00:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "季後模擬交易老虎「1換3」找來強打 台灣比特犬怪李灝宇成籌碼",
-          "url": "https://tw.sports.yahoo.com/news/%E5%AD%A3%E5%BE%8C%E6%A8%A1%E6%93%AC%E4%BA%A4%E6%98%93%E8%80%81%E8%99%8E-1%E6%8F%9B3-%E6%89%BE%E4%BE%86%E5%BC%B7%E6%89%93-%E5%8F%B0%E7%81%A3%E6%AF%94%E7%89%B9%E7%8A%AC%E6%80%AA%E6%9D%8E%E7%81%9D%E5%AE%87%E6%88%90%E7%B1%8C%E7%A2%BC-024113663.html",
-          "source": "Yahoo運動"
+          "title": "移工訴求合理薪資休假 雇主團體批移工聘僱制度失衡 提5訴求籲解決照護問題",
+          "url": "https://tw.news.yahoo.com/%E7%A7%BB%E5%B7%A5%E8%A8%B4%E6%B1%82%E5%90%88%E7%90%86%E8%96%AA%E8%B3%87%E4%BC%91%E5%81%87-%E9%9B%87%E4%B8%BB%E5%9C%98%E9%AB%94%E6%89%B9%E7%A7%BB%E5%B7%A5%E8%81%98%E5%83%B1%E5%88%B6%E5%BA%A6%E5%A4%B1%E8%A1%A1-%E6%8F%905%E8%A8%B4%E6%B1%82%E7%B1%B2%E8%A7%A3%E6%B1%BA%E7%85%A7%E8%AD%B7%E5%95%8F%E9%A1%8C-041302925.html",
+          "source": "Yahoo新聞"
         },
         {
-          "title": "季後模擬交易老虎「1換3」找來強打 台灣比特犬怪李灝宇成籌碼 | 太報",
-          "url": "https://today.line.me/tw/v3/article/WBOgnoR",
-          "source": "LINE TODAY"
+          "title": "印尼看護工今上街爭加薪休假 SBIPT理事長：我們不是要對抗台灣人",
+          "url": "https://udn.com/news/story/125096/9950995",
+          "source": "udn"
         },
         {
-          "title": "季後模擬交易老虎「1換3」找來強打台灣比特犬怪李灝宇成籌碼| 棒球",
-          "url": "https://www.taisounds.com/news/content/102/316152",
-          "source": "太報 TaiSounds"
+          "title": "移工12/20北車抗議！為什麼要上街頭抗議？2大訴求、勞動部回應、亞洲薪資比較一次看",
+          "url": "https://www.gvm.com.tw/article/135462",
+          "source": "遠見雜誌"
         }
       ],
       "source": "google_trends_rss"
     },
     {
-      "term": "芒果",
-      "traffic_label": "100+",
-      "published": "Fri, 18 Dec 2026 21:30:00 -0800",
+      "term": "請告訴我冷氣團南下造成台北氣溫驟降及氣象署發布低溫特報的最新天氣資訊",
+      "traffic_label": "100000+",
+      "published": "Sat, 19 Dec 2026 21:40:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "How Mango Trees Shaped the Layout of This Family Retreat",
-          "url": "https://design-milk.com/friday-five-manga-mane-create-studio/",
-          "source": "Design Milk"
+          "title": "先雨後冷急凍11度！下週天氣曝：「這天」最冷 聖誕節「這2地」再轉雨",
+          "url": "https://tw.news.yahoo.com/%E5%85%88%E9%9B%A8%E5%BE%8C%E5%86%B7%E6%80%A5%E5%87%8D11%E5%BA%A6-%E4%B8%8B%E9%80%B1%E5%A4%A9%E6%B0%A3%E6%9B%9D-%E9%80%99%E5%A4%A9-%E6%9C%80%E5%86%B7-%E8%81%96%E8%AA%95%E7%AF%80-034400682.html",
+          "source": "Yahoo新聞"
         },
         {
-          "title": "Mango Orchard Family Retreat Designed By Create Studio",
-          "url": "https://freeyork.org/architecture/mango-orchard-family-retreat/",
-          "source": "freeyork"
+          "title": "全台一夜急凍！專家直呼「降溫速度罕見」 5縣市恐跌到10度",
+          "url": "https://www.ctee.com.tw/news/20261220700457-431401",
+          "source": "工商時報"
         },
         {
-          "title": "Ugly Sweaters, Mango Treats and Twin Trivia Kick Off the Weekend on Hashtag Holiday Calendar",
-          "url": "https://www.nbcpalmsprings.com/hashtag-trivia/2026/12/18/ugly-sweaters-mango-treats-and-twin-trivia-kick-off-the-weekend-on-hashtag-holiday-calendar",
-          "source": "NBC Palm Springs"
+          "title": "今凌晨台北降溫「溜滑梯」 鄭明典：沒見過這麼快速降溫！",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5678233",
+          "source": "自由時報"
         }
       ],
       "source": "google_trends_rss"
     },
     {
-      "term": "高雄巨蛋",
+      "term": "孫易磊",
       "traffic_label": "100+",
-      "published": "Fri, 18 Dec 2026 21:30:00 -0800",
+      "published": "Sat, 19 Dec 2026 21:40:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "TPBL》揮別鼻傷重返高雄主場 邱子軒耶誕主題週充滿期待",
-          "url": "https://sports.ltn.com.tw/news/breakingnews/5676984",
+          "title": "日職》火腿新星孫易磊年薪暴漲3倍！加薪幅度全隊最高",
+          "url": "https://sports.ltn.com.tw/news/breakingnews/5678357",
           "source": "自由體育"
         },
         {
-          "title": "TPBL》全家都海神主題周！27日全隊簽名會等你搶號碼牌",
-          "url": "https://www.chinatimes.com/realtimenews/20261218002299-260403",
+          "title": "棒球／孫易磊年薪估升至2000萬日圓 加薪增幅暫居火腿全隊第一",
+          "url": "https://tw.sports.yahoo.com/news/%E6%A3%92%E7%90%83-%E5%AD%AB%E6%98%93%E7%A3%8A%E5%B9%B4%E8%96%AA%E4%BC%B0%E5%8D%87%E8%87%B32000%E8%90%AC%E6%97%A5%E5%9C%93-%E5%8A%A0%E8%96%AA%E5%A2%9E%E5%B9%85%E6%9A%AB%E5%B1%85%E7%81%AB%E8%85%BF%E5%85%A8%E9%9A%8A%E7%AC%AC-005228665.html",
+          "source": "Yahoo運動"
+        },
+        {
+          "title": "日職》火腿新星孫易磊年薪暴漲3倍！加薪幅度全隊最高 | 自由電子報",
+          "url": "https://today.line.me/tw/v3/article/XYmWY0e",
+          "source": "LINE TODAY"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "傑克·拉拉維亞",
+      "traffic_label": "100+",
+      "published": "Sat, 19 Dec 2026 21:20:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "JJ Redick knows how valuable Walker Kessler's rim protection is to Lakers",
+          "url": "https://lakersnation.com/lakers-news-jj-redick-praises-walker-kessler-rim-protection/",
+          "source": "Lakers Nation"
+        },
+        {
+          "title": "The Lakers praised Jake LaRavia’s ability to make ‘winning plays’ after clutch performance vs. Pelicans",
+          "url": "https://www.silverscreenandroll.com/lakers-news/130188/lakers-news-jake-laravia-pelicans",
+          "source": "Silver Screen and Roll"
+        },
+        {
+          "title": "Lakers have looming Jake LaRavia problem that forced playoff benching",
+          "url": "https://lakeshowlife.com/los-angeles-lakers-have-looming-jake-laravia-problem-forced-playoff-benching",
+          "source": "Lake Show Life"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "黃安",
+      "traffic_label": "500+",
+      "published": "Sat, 19 Dec 2026 21:10:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "吳宗憲爆黃安「下場很辛苦」 劉樂妍曬合照反擊：在中國住豪宅",
+          "url": "https://tw.news.yahoo.com/%E5%90%B3%E5%AE%97%E6%86%B2%E7%88%86%E9%BB%83%E5%AE%89-%E4%B8%8B%E5%A0%B4%E5%BE%88%E8%BE%9B%E8%8B%A6-%E5%8A%89%E6%A8%82%E5%A6%8D%E6%9B%AC%E5%90%88%E7%85%A7%E5%8F%8D%E6%93%8A-%E5%9C%A8%E4%B8%AD%E5%9C%8B%E4%BD%8F%E8%B1%AA%E5%AE%85-022200436.html",
+          "source": "Yahoo新聞"
+        },
+        {
+          "title": "吳宗憲爆「黃安在大陸很慘」 劉樂妍幫澄清：他小日子過很爽- 娛樂",
+          "url": "https://www.chinatimes.com/realtimenews/20261219001681-260404",
           "source": "中時新聞網"
         },
         {
-          "title": "賀丹廣告初體驗 攜手胡瓏貿、蘇文儒入鏡",
-          "url": "https://www.mirrormedia.mg/external/setn_1953151",
+          "title": "吳宗憲談兩岸「點名黃安下場多辛苦」 他自稱修口業、不惡評他人",
+          "url": "https://www.mirrormedia.mg/external/mnews_20261215nm033",
           "source": "鏡週刊Mirror Media"
         }
       ],
       "source": "google_trends_rss"
     },
     {
-      "term": "拓元",
+      "term": "中國信託金融控股",
+      "traffic_label": "200+",
+      "published": "Sat, 19 Dec 2026 21:10:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "銀行龍頭為何購併末段班？拆解中信金310億買安泰銀的盤算",
+          "url": "https://www.businessweekly.com.tw/Archive/Digital?StrId=4003952",
+          "source": "商業周刊"
+        },
+        {
+          "title": "拍板了！1集團確定退出台灣",
+          "url": "https://news.ebc.net.tw/news/business/586589",
+          "source": "東森新聞"
+        },
+        {
+          "title": "中信金310億併安泰銀！分行躍居全台第二、資產逾8兆",
+          "url": "https://tw.news.yahoo.com/%E4%B8%AD%E4%BF%A1%E9%87%91310%E5%84%84%E4%BD%B5%E5%AE%89%E6%B3%B0%E9%8A%80-%E5%88%86%E8%A1%8C%E8%BA%8D%E5%B1%85%E5%85%A8%E5%8F%B0%E7%AC%AC%E4%BA%8C-%E8%B3%87%E7%94%A2%E9%80%BE8%E5%85%86-143800767.html",
+          "source": "Yahoo新聞"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "國泰世華銀行遭外部攻擊與存戶收到異常動態密碼簡訊的最新處理進度",
       "traffic_label": "5000+",
-      "published": "Fri, 18 Dec 2026 20:50:00 -0800",
+      "published": "Sat, 19 Dec 2026 21:00:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "2027 IU演唱會12/25拓元開搶！臺北大巨蛋、高雄世運開唱時間、票價座位、會員優先購、拓元售票資訊一次看",
-          "url": "https://www.businesstoday.com.tw/article/category/183030/post/202612160079/",
-          "source": "今周刊"
+          "title": "沒刷卡卻收到OTP！多名用戶急問客服打不通 智能助理阿發突停服 國泰世華銀回應了",
+          "url": "https://tw.news.yahoo.com/%E6%B2%92%E5%88%B7%E5%8D%A1%E5%8D%BB%E6%94%B6%E5%88%B0otp-%E5%A4%9A%E5%90%8D%E7%94%A8%E6%88%B6%E6%80%A5%E5%95%8F%E5%AE%A2%E6%9C%8D%E6%89%93%E4%B8%8D%E9%80%9A-%E6%99%BA%E8%83%BD%E5%8A%A9%E7%90%86%E9%98%BF%E7%99%BC%E7%AA%81%E5%81%9C%E6%9C%8D-%E5%9C%8B%E6%B3%B0%E4%B8%96%E8%8F%AF%E9%8A%80%E5%9B%9E%E6%87%89%E4%BA%86-040300833.html",
+          "source": "Yahoo新聞"
         },
         {
-          "title": "IU高雄世運演唱會2/13開唱 UAENA會員12/25優先購、12/26拓元全面開賣",
-          "url": "https://n.yam.com/Article/20261218275010",
-          "source": "蕃新聞"
+          "title": "國泰世華銀行驚傳異常身份驗證簡訊、境外異常登入公司回應了- 金融",
+          "url": "https://www.ctee.com.tw/news/20261220700415-430304",
+          "source": "工商時報"
         },
         {
-          "title": "IU高雄世運2場12/26全面開賣！TXT、泰民搶票時間也接連開跑！",
-          "url": "https://www.juksy.com/article/158699",
-          "source": "JUKSY 街星"
+          "title": "國泰世華銀遭外部攻擊 宣布啟動安全應變機制",
+          "url": "https://udn.com/news/story/7239/9951305",
+          "source": "udn"
         }
       ],
       "source": "google_trends_rss"
     },
     {
-      "term": "許富凱",
-      "traffic_label": "200+",
-      "published": "Fri, 18 Dec 2026 20:50:00 -0800",
+      "term": "吳克群",
+      "traffic_label": "1000+",
+      "published": "Sat, 19 Dec 2026 21:00:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
+      "related_news": [
+        {
+          "title": "吳克群跪了！與高雄里長現身中國武漢機場 做這1事再登熱搜",
+          "url": "https://tw.news.yahoo.com/%E5%90%B3%E5%85%8B%E7%BE%A4%E8%B7%AA%E4%BA%86-%E8%88%87%E9%AB%98%E9%9B%84%E9%87%8C%E9%95%B7%E7%8F%BE%E8%BA%AB%E4%B8%AD%E5%9C%8B%E6%AD%A6%E6%BC%A2%E6%A9%9F%E5%A0%B4-%E5%81%9A%E9%80%991%E4%BA%8B%E5%86%8D%E7%99%BB%E7%86%B1%E6%90%9C-033628967.html",
+          "source": "Yahoo新聞"
+        },
+        {
+          "title": "吳克群赴中任代表早有警訊！沈伯洋3年前就揭統戰名單有他",
+          "url": "https://ent.ltn.com.tw/news/breakingnews/5678301",
+          "source": "自由娛樂"
+        },
+        {
+          "title": "明道長居上海當文聯會代表「掛工作證」現身北京　爽吃2000元烤鴨",
+          "url": "https://star.ettoday.net/news/3291897",
+          "source": "ETtoday星光雲"
+        }
+      ],
       "source": "google_trends_rss"
     },
     {
-      "term": "txt 演唱會",
+      "term": "熊家婕",
       "traffic_label": "500+",
-      "published": "Fri, 18 Dec 2026 20:50:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "mers",
-      "traffic_label": "100+",
-      "published": "Fri, 18 Dec 2026 20:50:00 -0800",
+      "published": "Sat, 19 Dec 2026 21:00:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "China confirms 3 MERS cases, 1 death in Xinjiang",
-          "url": "https://breakingthenews.net/Article/China-confirms-3-MERS-cases-1-death-in-Xinjiang/67807636",
-          "source": "Breakingthenews.net"
+          "title": "李㼈高帥兒子罕見露面！網讚顏值媲美謝霆鋒 熊家婕：有眼光",
+          "url": "https://tw.news.yahoo.com/%E6%9D%8E%E3%BC%88%E9%AB%98%E5%B8%A5%E5%85%92%E5%AD%90%E7%BD%95%E8%A6%8B%E9%9C%B2%E9%9D%A2-%E7%B6%B2%E8%AE%9A%E9%A1%8F%E5%80%BC%E5%AA%B2%E7%BE%8E%E8%AC%9D%E9%9C%86%E9%8B%92-%E7%86%8A%E5%AE%B6%E5%A9%95-%E6%9C%89%E7%9C%BC%E5%85%89-030500613.html",
+          "source": "Yahoo新聞"
         },
         {
-          "title": "‘Camel flu’ warning as coronavirus with 1-in-3 kill rate leaves one dead & two hospitalised in China",
-          "url": "https://www.thesun.co.uk/health/41434445/camel-flu-warning-china-death/",
-          "source": "The Sun"
+          "title": "李㼈全家同框高帥兒「撞臉謝霆鋒」 熊家婕樂翻認證：有眼光",
+          "url": "https://ent.ltn.com.tw/news/breakingnews/5678419",
+          "source": "自由娛樂"
         },
         {
-          "title": "Three MERS cases confirmed in Urumqi, leaving one dead",
-          "url": "https://www.thestandard.com.hk/china/article/351803/Three-MERS-cases-confirmed-in-Urumqi-leaving-one-dead",
-          "source": "The Standard (HK)"
+          "title": "李㼈帥兒罕見露面「撞臉謝霆鋒」高顏值被狂讚　一家四口久違同框",
+          "url": "https://star.ettoday.net/news/3291862",
+          "source": "ETtoday星光雲"
         }
       ],
       "source": "google_trends_rss"
     },
     {
-      "term": "告訴我男星田家達在廈門創業開沉香館的最新消息",
-      "traffic_label": "200+",
-      "published": "Fri, 18 Dec 2026 20:40:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "諾曼·鮑威爾",
-      "traffic_label": "100+",
-      "published": "Fri, 18 Dec 2026 20:40:00 -0800",
+      "term": "普發一萬",
+      "traffic_label": "1000+",
+      "published": "Sat, 19 Dec 2026 21:00:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "Bulls 111-107 Spurs (Dec 18, 2026) Game Recap",
-          "url": "https://www.espn.com/nba/recap/_/gameId/401910144",
-          "source": "ESPN"
+          "title": "普發1萬預算動支過關 最快1/26春節前入帳",
+          "url": "https://www.cardu.com.tw/news/detail.php?67327",
+          "source": "卡優新聞網"
         },
         {
-          "title": "Chicago Bulls vs San Antonio Spurs Prediction, Picks & Odds | NBA Friday",
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/chicago-bulls-vs-san-antonio-spurs-prediction-odds-6019945/",
-          "source": "Sportsgambler"
+          "title": "選前提花蓮縣民普發2萬 游淑貞：最快明年3月發放",
+          "url": "https://news.pts.org.tw/article/840780",
+          "source": "公視新聞"
         },
         {
-          "title": "Josh Giddey records triple-double vs. San Antonio",
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-19/josh-giddey-records-triple-double-vs-san-antonio",
-          "source": "NBC Sports"
+          "title": "選前承諾花蓮普發2萬元 游淑貞拚3月發放、至少一半在地消費",
+          "url": "https://udn.com/news/story/7328/9950368",
+          "source": "udn"
         }
       ],
       "source": "google_trends_rss"
