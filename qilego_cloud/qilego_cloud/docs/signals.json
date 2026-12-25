@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T07:25:46.990639+00:00",
+  "updated_at": "2026-12-25T07:39:22.030191+00:00",
   "source": {
     "name": "Google Trends 台灣每日熱門搜尋 RSS",
     "url": "https://trends.google.com/trending/rss?geo=TW",
@@ -13,145 +13,177 @@
   },
   "records": [
     {
-      "term": "3443",
-      "traffic_label": "100+",
-      "published": "Wed, 23 Dec 2026 22:50:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "2464",
-      "traffic_label": "100+",
-      "published": "Wed, 23 Dec 2026 22:30:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "3702",
-      "traffic_label": "100+",
-      "published": "Wed, 23 Dec 2026 22:30:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "焦點股》大聯大：納00919成分股投信大買 大漲超過6.5％",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5682306",
-          "source": "自由財經"
-        },
-        {
-          "title": "3706 神達- 神達真的滿衰的強勢的時候大盤跌根本漲不動，大盤漲時就很弱勢- 股市爆料同學會",
-          "url": "https://www.cmoney.tw/forum/article/192268390",
-          "source": "CMoney"
-        },
-        {
-          "title": "【10:57 即時新聞】大聯大(3702)勁揚8%守強勢區，投信與主動式買盤成焦點",
-          "url": "https://cmnews.com.tw/article/cmoneyairesearcher-cc73ee6a-ff45-11f1-974c-3dcc974fde9c",
-          "source": "CMoney投資網誌"
-        }
-      ],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "紫色大麗花",
-      "traffic_label": "500+",
-      "published": "Wed, 23 Dec 2026 22:30:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "這才是我要看的姊弟戀！賈靜雯《紫色大麗花》失控愛上「小26歲陳靖可」親密戲尺度大開性張力爆棚",
-          "url": "https://style.udn.com/style/story/121034/9957784",
-          "source": "udnSTYLE"
-        },
-        {
-          "title": "新戲揭女人慾望 賈靜雯：女性不應被外在標籤定義",
-          "url": "https://ent.ltn.com.tw/news/breakingnews/5681854",
-          "source": "自由娛樂"
-        },
-        {
-          "title": "賈靜雯新劇《紫色大麗花》空降Netflix！跨坐小23歲男星纏綿激吻 | 戲劇 | 娛樂",
-          "url": "https://www.nownews.com/news/6903176",
-          "source": "NOWnews今日新聞"
-        }
-      ],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "teepr 亮新聞",
+      "term": "秀泰影城",
       "traffic_label": "200+",
-      "published": "Wed, 23 Dec 2026 22:30:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "1101",
-      "traffic_label": "2000+",
-      "published": "Wed, 23 Dec 2026 22:20:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "2301",
-      "traffic_label": "200+",
-      "published": "Wed, 23 Dec 2026 22:20:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "3017",
-      "traffic_label": "500+",
-      "published": "Wed, 23 Dec 2026 22:10:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "徐熙媛",
-      "traffic_label": "1000+",
-      "published": "Wed, 23 Dec 2026 22:00:00 -0800",
+      "published": "Thu, 24 Dec 2026 23:20:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "獨家》大S信義計畫區豪宅賣掉了！最終賠售近2000萬",
-          "url": "https://tw.news.yahoo.com/%E7%8D%A8%E5%AE%B6-%E5%A4%A7s%E4%BF%A1%E7%BE%A9%E8%A8%88%E7%95%AB%E5%8D%80%E8%B1%AA%E5%AE%85%E8%B3%A3%E6%8E%89%E4%BA%86-%E6%9C%80%E7%B5%82%E8%B3%A0%E5%94%AE%E8%BF%912%E5%8D%83%E8%90%AC-032713435.html",
-          "source": "Yahoo新聞"
-        },
-        {
-          "title": "大S生前豪宅賣出！10年轉手3.41億成交賠售2千萬12月正式過戶| 房產新訊",
-          "url": "https://house.udn.com/house/story/123589/9959989",
-          "source": "udn房地產"
-        },
-        {
-          "title": "大S、具俊曄「台北信義」愛巢賣掉了！比10年前入手價還虧2000萬 | 綜藝 | 娛樂",
-          "url": "https://www.nownews.com/news/6903350",
-          "source": "NOWnews今日新聞"
-        }
-      ],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "曾溫泉",
-      "traffic_label": "100+",
-      "published": "Wed, 23 Dec 2026 22:00:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "國民黨彰化縣議長人選跌破眼鏡 謝系曾温泉出線",
-          "url": "https://tw.news.yahoo.com/%E5%9C%8B%E6%B0%91%E9%BB%A8%E5%BD%B0%E5%8C%96%E7%B8%A3%E8%AD%B0%E9%95%B7%E4%BA%BA%E9%81%B8%E8%B7%8C%E7%A0%B4%E7%9C%BC%E9%8F%A1-%E8%AC%9D%E7%B3%BB%E6%9B%BE%E6%B8%A9%E6%B3%89%E5%87%BA%E7%B7%9A-054639543.html",
-          "source": "Yahoo新聞"
-        },
-        {
-          "title": "謝典霖家族「代理人」贏假投票 國民黨團提名曾温泉參選彰化議長",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5682522",
-          "source": "自由時報"
-        },
-        {
-          "title": "明就要宣誓就職縣議員彰議長謝典霖家屬今再發聲對司法裁判感到遺憾| 2026九合一選舉",
-          "url": "https://udn.com/vote2026/story/125082/9959608",
+          "title": "南港新百貨2028年完工！「3.1萬坪商場」引進秀泰影城 美食市集、戶外綠平台搶先看",
+          "url": "https://travel.udn.com/travel/story/7160/9954507",
           "source": "UDN"
+        },
+        {
+          "title": "台灣又有新百貨公司！「大規模3.1萬坪商場、捷運出站就到」停車逛街都方便， 開幕地點時間一次看",
+          "url": "https://www.storm.mg/lifestyle/11192638",
+          "source": "風傳媒"
+        },
+        {
+          "title": "南港又多一間全新商場！占地3.1萬坪「約微風信義３倍」，預計這時完工",
+          "url": "https://supertaste.tvbs.com.tw/hot/363023",
+          "source": "食尚玩家"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "日經平均指數",
+      "traffic_label": "100+",
+      "published": "Thu, 24 Dec 2026 23:20:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "《日股早盤》半導體揚 日經漲320點；日產飆逾11% - 國際股市 - 新聞",
+          "url": "https://m.moneydj.com/news/internationalStock/01c1330a-44d8-46eb-a194-668213e51f55",
+          "source": "MoneyDJ理財網"
+        },
+        {
+          "title": "日股開盤／日經早盤漲429點美股晶片股反彈、日銀升息壓力仍在| 優分析",
+          "url": "https://today.line.me/tw/v3/article/zNm6mv6",
+          "source": "LINE TODAY"
+        },
+        {
+          "title": "《日股》風險偏好回升惟追價力道不強，日經收漲0.70%",
+          "url": "https://www.ttv.com.tw/finance/view/1220262416142FB939BE0BAD47EF87166E73A559028FFC12/587",
+          "source": "台視全球資訊網"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "華爾街對2027年美股與標普500指數的最新預測及分歧原因為何",
+      "traffic_label": "200+",
+      "published": "Thu, 24 Dec 2026 23:00:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "威秀影城",
+      "traffic_label": "200+",
+      "published": "Thu, 24 Dec 2026 23:00:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "爭鮮聖誕盲盒",
+      "traffic_label": "200+",
+      "published": "Thu, 24 Dec 2026 22:30:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "爭鮮30元抽聖誕盲盒！鮭魚、玉子燒襪超萌，藏壽司「這方法」提高扭蛋中獎率",
+          "url": "https://supertaste.tvbs.com.tw/food/363016",
+          "source": "食尚玩家"
+        },
+        {
+          "title": "壽司郎鮭魚20元！新北首家DIGIRO開幕優惠 帝王蟹、松葉蟹全台吃 | 美食旅遊 | 生活",
+          "url": "https://www.nownews.com/news/6903113",
+          "source": "NOWnews今日新聞"
+        },
+        {
+          "title": "壽司郎「多蟹款待」50 元起開吃！鮭魚聖誕樹限賣 7 天、《進擊的巨人》聯名周邊再加碼",
+          "url": "https://www.upmedia.mg/tw/lifestyle/food/277633",
+          "source": "上報Up Media"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "台股暴跌1,396點失守38,000點,外資逆勢買超金融股與內資結帳的最新籌碼分析",
+      "traffic_label": "1000+",
+      "published": "Thu, 24 Dec 2026 22:10:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "sbs 歌謠大戰",
+      "traffic_label": "200+",
+      "published": "Thu, 24 Dec 2026 22:10:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "SBS歌謠大戰Day2今13:30~19:50直播 免費看連結、23組藝人出席表 | 日韓 | 娛樂",
+          "url": "https://www.nownews.com/news/6903390",
+          "source": "NOWnews今日新聞"
+        },
+        {
+          "title": "《2026 SBS歌謠大戰》壓軸神級舞台！「傳奇女王」BoA出道26年開麥超穩，合作舞台掀回憶殺",
+          "url": "https://woman.tvbs.com.tw/entertainment/69329",
+          "source": "女人我最大"
+        },
+        {
+          "title": "SBS歌謠大戰哪裡看？Jisoo回歸主持，CORTIS&ATEEZ登台，超過40組名單公開",
+          "url": "https://www.elle.com/tw/entertainment/gossip/g74756990/sbs-2026/",
+          "source": "ELLE"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "12/25有垃圾車嗎",
+      "traffic_label": "100+",
+      "published": "Thu, 24 Dec 2026 22:10:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "年末雙連假垃圾量恐增七成 桃園市清潔隊超前部屬",
+          "url": "https://www.cdns.com.tw/articles/1510521",
+          "source": "中華新聞雲／中華日報"
+        },
+        {
+          "title": "今天聖誕節有垃圾車？行憲紀念日台南停收、台中定點 全台一次看 | 生活消費 | 生活",
+          "url": "https://www.nownews.com/news/6903211",
+          "source": "NOWnews今日新聞"
+        },
+        {
+          "title": "元旦假期彰化垃圾收運調整公告 提醒民眾提前查詢",
+          "url": "https://n.yam.com/Article/20261224136160",
+          "source": "蕃新聞"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "潛艦",
+      "traffic_label": "100+",
+      "published": "Thu, 24 Dec 2026 22:10:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "交通部中央氣象局",
+      "traffic_label": "100000+",
+      "published": "Thu, 24 Dec 2026 22:00:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "18縣市低溫特報！首波寒流來襲今越晚越冷 最冷時間曝",
+          "url": "https://news.ebc.net.tw/news/living/587433",
+          "source": "東森新聞"
+        },
+        {
+          "title": "大範圍冷平流雲街好壯觀 粉專：寒流向南推進中 周末迎來最凍時刻",
+          "url": "https://money.udn.com/money/story/122328/9962008?from=edn_subcatelist_cate",
+          "source": "經濟日報"
+        },
+        {
+          "title": "天氣預報／吳德榮：各地越晚越冷 跨年夜再迎強冷空氣",
+          "url": "https://www.rti.org.tw/news?uid=3&pid=1059606",
+          "source": "Rti 中央廣播電臺"
         }
       ],
       "source": "google_trends_rss"
