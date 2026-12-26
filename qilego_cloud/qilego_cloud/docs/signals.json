@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T07:39:22.030191+00:00",
+  "updated_at": "2026-12-26T07:16:03.135919+00:00",
   "source": {
     "name": "Google Trends 台灣每日熱門搜尋 RSS",
     "url": "https://trends.google.com/trending/rss?geo=TW",
@@ -13,177 +13,193 @@
   },
   "records": [
     {
-      "term": "秀泰影城",
-      "traffic_label": "200+",
-      "published": "Thu, 24 Dec 2026 23:20:00 -0800",
+      "term": "段體佩",
+      "traffic_label": "100+",
+      "published": "Fri, 25 Dec 2026 23:00:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "南港新百貨2028年完工！「3.1萬坪商場」引進秀泰影城 美食市集、戶外綠平台搶先看",
-          "url": "https://travel.udn.com/travel/story/7160/9954507",
-          "source": "UDN"
+          "title": "背值星帶亮相！ 台中62歲素人議員段體佩「班長報到」成焦點",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5683409",
+          "source": "自由時報"
         },
         {
-          "title": "台灣又有新百貨公司！「大規模3.1萬坪商場、捷運出站就到」停車逛街都方便， 開幕地點時間一次看",
-          "url": "https://www.storm.mg/lifestyle/11192638",
+          "title": "【CNEWS】政黨內耗惹民怨！北屯班長打「無黨市場」 段體佩選上了喊換懶惰議員",
+          "url": "https://cnews.com.tw/%E3%80%90cnews%E3%80%91%E6%94%BF%E9%BB%A8%E5%85%A7%E8%80%97%E6%83%B9%E6%B0%91%E6%80%A8-%E5%8C%97%E5%B1%AF%E7%8F%AD%E9%95%B7%E6%89%93%E3%80%8C%E7%84%A1%E9%BB%A8%E5%B8%82%E5%A0%B4%E3%80%8D/",
+          "source": "匯流新聞網"
+        },
+        {
+          "title": "段體佩談教召應降低衝擊基層 台中議長選舉投票動向曝",
+          "url": "https://news.pchome.com.tw/politics/cnews/20261218/index-79757170358248227001.html",
+          "source": "PChome Online 新聞"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "康康",
+      "traffic_label": "100+",
+      "published": "Fri, 25 Dec 2026 23:00:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "直擊/NONO入獄！朱海君迎新年消瘦露面 康康爆私下互動",
+          "url": "https://tw.news.yahoo.com/%E7%9B%B4%E6%93%8A-nono%E5%85%A5%E7%8D%84-%E6%9C%B1%E6%B5%B7%E5%90%9B%E8%BF%8E%E6%96%B0%E5%B9%B4%E6%B6%88%E7%98%A6%E9%9C%B2%E9%9D%A2-%E5%BA%B7%E5%BA%B7%E7%88%86%E7%A7%81%E4%B8%8B%E4%BA%92%E5%8B%95-100235307.html",
+          "source": "Yahoo新聞"
+        },
+        {
+          "title": "朱海君消瘦現身除夕節目！康康曝私下暖心對話| NOW娛樂",
+          "url": "https://www.nownews.com/video/13992",
+          "source": "NOWnews今日新聞"
+        },
+        {
+          "title": "NONO入獄服刑首度公開露面！朱海君雙頰凹陷快閃進貨梯避媒體",
+          "url": "https://stars.udn.com/star/story/10091/9958004",
+          "source": "噓！星聞"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "雄獅旅遊系統遭異常存取的最新處理進度與反詐騙提醒為何?",
+      "traffic_label": "500+",
+      "published": "Fri, 25 Dec 2026 22:40:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "戰鬥機",
+      "traffic_label": "200+",
+      "published": "Fri, 25 Dec 2026 22:40:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "印度陣風「死而復生」照片惹疑 法國確認至少3 架戰機遭擊落起落架顏色不符成破綻",
+          "url": "https://www.bastillepost.com/hongkong/article/17462893-%E5%8D%B0%E5%BA%A6%E9%99%A3%E9%A2%A8%E3%80%8C%E6%AD%BB%E8%80%8C%E5%BE%A9%E7%94%9F%E3%80%8D%E7%85%A7%E7%89%87%E6%83%B9%E7%96%91-%E6%B3%95%E5%9C%8B%E7%A2%BA%E8%AA%8D%E8%87%B3%E5%B0%913%E6%9E%B6%E6%88%B0",
+          "source": "巴士的報"
+        },
+        {
+          "title": "印度陣風「死而復生」照片惹疑法國確認至少3架戰機遭擊落起落架顏色不符成破綻| 時事熱話| 國安專頁",
+          "url": "https://www.bastillepost.com/nls/article/17462893/%E5%8D%B0%E5%BA%A6%E9%99%A3%E9%A2%A8%E3%80%8C%E6%AD%BB%E8%80%8C%E5%BE%A9%E7%94%9F%E3%80%8D%E7%85%A7%E7%89%87%E6%83%B9%E7%96%91%20%E6%B3%95%E5%9C%8B%E7%A2%BA%E8%AA%8D%E8%87%B3%E5%B0%913%E6%9E%B6%E6%88%B0%E6%A9%9F%E9%81%AD%E6%93%8A%E8%90%BD%20%E8%B5%B7%E8%90%BD%E6%9E%B6%E9%A1%8F%E8%89%B2%E4%B8%8D%E7%AC%A6%E6%88%90%E7%A0%B4%E7%B6%BB/?ms_cat=37",
+          "source": "巴士的報"
+        },
+        {
+          "title": "土耳其「可汗」隱形戰機再突破 第二架原型機完成首次試飛",
+          "url": "https://def.ltn.com.tw/article/breakingnews/5683733",
+          "source": "自由軍武頻道"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "朱利安·斯特勞瑟",
+      "traffic_label": "200+",
+      "published": "Fri, 25 Dec 2026 22:10:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "Julian Strawther drops in 19 points vs. Warriors",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-26/julian-strawther-drops-in-19-points-vs-warriors",
+          "source": "NBC Sports"
+        },
+        {
+          "title": "Karlo Matkovic Injury: Marked questionable",
+          "url": "https://www.rotowire.com/basketball/headlines/karlo-matkovic-injury-marked-questionable-545509",
+          "source": "RotoWire"
+        },
+        {
+          "title": "Karlo Matkovic (Achilles) out again Sunday",
+          "url": "https://www.fantasypros.com/nba/news/627902/karlo-matkovic-achilles-out-again-sunday.php",
+          "source": "FantasyPros"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "苗博雅",
+      "traffic_label": "200+",
+      "published": "Fri, 25 Dec 2026 21:50:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "苗博雅時隔2周發文遭洗版追問殺警案 賈永婕留「加油阿苗」 也遭狂酸",
+          "url": "https://tw.news.yahoo.com/%E8%8B%97%E5%8D%9A%E9%9B%85%E6%99%82%E9%9A%942%E5%91%A8%E7%99%BC%E6%96%87%E9%81%AD%E6%B4%97%E7%89%88%E8%BF%BD%E5%95%8F%E6%AE%BA%E8%AD%A6%E6%A1%88-%E8%B3%88%E6%B0%B8%E5%A9%95%E7%95%99-%E5%8A%A0%E6%B2%B9%E9%98%BF%E8%8B%97-%E4%B9%9F%E9%81%AD%E7%8B%82%E9%85%B8-010630195.html",
+          "source": "Yahoo新聞"
+        },
+        {
+          "title": "苗博雅就職發文不談殺警案？網友湧入留言追問廢死 賈永婕喊「加油阿苗」 | 社群中心 | 風生活",
+          "url": "https://www.storm.mg/lifestyle/11194635",
           "source": "風傳媒"
         },
         {
-          "title": "南港又多一間全新商場！占地3.1萬坪「約微風信義３倍」，預計這時完工",
-          "url": "https://supertaste.tvbs.com.tw/hot/363023",
-          "source": "食尚玩家"
+          "title": "苗博雅連任發文遭灌爆！網狂問台南殺警案 賈永婕現身留「4字」暖挺",
+          "url": "https://ent.ltn.com.tw/news/breakingnews/5684205",
+          "source": "自由娛樂"
         }
       ],
       "source": "google_trends_rss"
     },
     {
-      "term": "日經平均指數",
-      "traffic_label": "100+",
-      "published": "Thu, 24 Dec 2026 23:20:00 -0800",
+      "term": "coach",
+      "traffic_label": "200+",
+      "published": "Fri, 25 Dec 2026 21:50:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "《日股早盤》半導體揚 日經漲320點；日產飆逾11% - 國際股市 - 新聞",
-          "url": "https://m.moneydj.com/news/internationalStock/01c1330a-44d8-46eb-a194-668213e51f55",
-          "source": "MoneyDJ理財網"
+          "title": "McVay takes blame for ill-fated QB sneak as Rams' playoff odds fall",
+          "url": "https://www.espn.com/nfl/story/_/id/50882495/rams-sean-mcvay-takes-blame-ill-fated-qb-sneak-loss",
+          "source": "ESPN"
         },
         {
-          "title": "日股開盤／日經早盤漲429點美股晶片股反彈、日銀升息壓力仍在| 優分析",
-          "url": "https://today.line.me/tw/v3/article/zNm6mv6",
-          "source": "LINE TODAY"
+          "title": "Seahawks capitalize on Rams' costly fourth-down gamble to strengthen playoff position",
+          "url": "https://www.news4jax.com/sports/2026/12/26/seahawks-capitalize-on-rams-costly-fourth-down-gamble-to-strengthen-playoff-position/",
+          "source": "News4JAX"
         },
         {
-          "title": "《日股》風險偏好回升惟追價力道不強，日經收漲0.70%",
-          "url": "https://www.ttv.com.tw/finance/view/1220262416142FB939BE0BAD47EF87166E73A559028FFC12/587",
-          "source": "台視全球資訊網"
+          "title": "Seahawks’ playoff picture becomes clear after Christmas win vs. Rams",
+          "url": "https://www.seattletimes.com/sports/seahawks/what-seahawks-playoff-picture-odds-look-like-after-beating-rams/",
+          "source": "The Seattle Times"
         }
       ],
       "source": "google_trends_rss"
     },
     {
-      "term": "華爾街對2027年美股與標普500指數的最新預測及分歧原因為何",
-      "traffic_label": "200+",
-      "published": "Thu, 24 Dec 2026 23:00:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "威秀影城",
-      "traffic_label": "200+",
-      "published": "Thu, 24 Dec 2026 23:00:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "爭鮮聖誕盲盒",
-      "traffic_label": "200+",
-      "published": "Thu, 24 Dec 2026 22:30:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "爭鮮30元抽聖誕盲盒！鮭魚、玉子燒襪超萌，藏壽司「這方法」提高扭蛋中獎率",
-          "url": "https://supertaste.tvbs.com.tw/food/363016",
-          "source": "食尚玩家"
-        },
-        {
-          "title": "壽司郎鮭魚20元！新北首家DIGIRO開幕優惠 帝王蟹、松葉蟹全台吃 | 美食旅遊 | 生活",
-          "url": "https://www.nownews.com/news/6903113",
-          "source": "NOWnews今日新聞"
-        },
-        {
-          "title": "壽司郎「多蟹款待」50 元起開吃！鮭魚聖誕樹限賣 7 天、《進擊的巨人》聯名周邊再加碼",
-          "url": "https://www.upmedia.mg/tw/lifestyle/food/277633",
-          "source": "上報Up Media"
-        }
-      ],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "台股暴跌1,396點失守38,000點,外資逆勢買超金融股與內資結帳的最新籌碼分析",
+      "term": "孫德榮針對范姜彥豐與粿粿婚變事件說了什麼最新內幕?",
       "traffic_label": "1000+",
-      "published": "Thu, 24 Dec 2026 22:10:00 -0800",
+      "published": "Fri, 25 Dec 2026 21:30:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [],
       "source": "google_trends_rss"
     },
     {
-      "term": "sbs 歌謠大戰",
+      "term": "台 指 期 夜 盤",
+      "traffic_label": "5000+",
+      "published": "Fri, 25 Dec 2026 21:20:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "威剛科技",
       "traffic_label": "200+",
-      "published": "Thu, 24 Dec 2026 22:10:00 -0800",
+      "published": "Fri, 25 Dec 2026 21:20:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "SBS歌謠大戰Day2今13:30~19:50直播 免費看連結、23組藝人出席表 | 日韓 | 娛樂",
-          "url": "https://www.nownews.com/news/6903390",
-          "source": "NOWnews今日新聞"
-        },
-        {
-          "title": "《2026 SBS歌謠大戰》壓軸神級舞台！「傳奇女王」BoA出道26年開麥超穩，合作舞台掀回憶殺",
-          "url": "https://woman.tvbs.com.tw/entertainment/69329",
-          "source": "女人我最大"
-        },
-        {
-          "title": "SBS歌謠大戰哪裡看？Jisoo回歸主持，CORTIS&ATEEZ登台，超過40組名單公開",
-          "url": "https://www.elle.com/tw/entertainment/gossip/g74756990/sbs-2026/",
-          "source": "ELLE"
-        }
-      ],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "12/25有垃圾車嗎",
-      "traffic_label": "100+",
-      "published": "Thu, 24 Dec 2026 22:10:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "年末雙連假垃圾量恐增七成 桃園市清潔隊超前部屬",
-          "url": "https://www.cdns.com.tw/articles/1510521",
-          "source": "中華新聞雲／中華日報"
-        },
-        {
-          "title": "今天聖誕節有垃圾車？行憲紀念日台南停收、台中定點 全台一次看 | 生活消費 | 生活",
-          "url": "https://www.nownews.com/news/6903211",
-          "source": "NOWnews今日新聞"
-        },
-        {
-          "title": "元旦假期彰化垃圾收運調整公告 提醒民眾提前查詢",
-          "url": "https://n.yam.com/Article/20261224136160",
-          "source": "蕃新聞"
-        }
-      ],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "潛艦",
-      "traffic_label": "100+",
-      "published": "Thu, 24 Dec 2026 22:10:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "交通部中央氣象局",
-      "traffic_label": "100000+",
-      "published": "Thu, 24 Dec 2026 22:00:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "18縣市低溫特報！首波寒流來襲今越晚越冷 最冷時間曝",
-          "url": "https://news.ebc.net.tw/news/living/587433",
-          "source": "東森新聞"
-        },
-        {
-          "title": "大範圍冷平流雲街好壯觀 粉專：寒流向南推進中 周末迎來最凍時刻",
-          "url": "https://money.udn.com/money/story/122328/9962008?from=edn_subcatelist_cate",
+          "title": "美晶片管制恐成「反向七傷拳」 威剛董座陳立白質疑加速大陸科技自主",
+          "url": "https://money.udn.com/money/story/5599/9962859",
           "source": "經濟日報"
         },
         {
-          "title": "天氣預報／吳德榮：各地越晚越冷 跨年夜再迎強冷空氣",
-          "url": "https://www.rti.org.tw/news?uid=3&pid=1059606",
-          "source": "Rti 中央廣播電臺"
+          "title": "《新冷戰下的經濟棋局》美國主導核心中國主導規模- 國際",
+          "url": "https://www.chinatimes.com/realtimenews/20261226000010-260408",
+          "source": "中時新聞網"
+        },
+        {
+          "title": "威剛陳立白嗆美國AI晶片管制是「反向七傷拳」！直言自傷七分，中國科技自主恐加速！",
+          "url": "https://www.juksy.com/article/160984",
+          "source": "JUKSY 街星"
         }
       ],
       "source": "google_trends_rss"
