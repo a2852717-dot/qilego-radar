@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T07:12:24.145470+00:00",
+  "updated_at": "2026-12-28T08:05:04.374526+00:00",
   "source": {
     "name": "Google Trends 台灣每日熱門搜尋 RSS",
     "url": "https://trends.google.com/trending/rss?geo=TW",
@@ -13,227 +13,179 @@
   },
   "records": [
     {
-      "term": "李慶然",
-      "traffic_label": "200+",
-      "published": "Sat, 26 Dec 2026 23:00:00 -0800",
+      "term": "bbc",
+      "traffic_label": "100+",
+      "published": "Sun, 27 Dec 2026 23:40:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "賴總統晉升李天龍、李慶然上將未循軍中慣例 引軍中「開綠燈」討論",
-          "url": "https://udn.com/news/story/10930/9964472",
-          "source": "UDN"
+          "title": "I love period dramas — an underrated 2000s BBC miniseries is 4 hours of perfection",
+          "url": "https://www.mirror.co.uk/tv/tv-news/perfect-period-drama-bbc-free-38007095",
+          "source": "The Mirror"
         },
         {
-          "title": "國防祕辛》鄭榮豐、李慶然的東歐神祕任務 半途遭盯上火速返台",
-          "url": "https://def.ltn.com.tw/article/breakingnews/5684226",
-          "source": "自由軍武頻道"
+          "title": "Why students in this university city face a 'housing curse'",
+          "url": "https://au.news.yahoo.com/why-students-university-city-face-072537039.html",
+          "source": "Yahoo News Australia"
         },
         {
-          "title": "政壇軍旅誌》從夜店浪子到金防部指揮官 二兵孔乃德不服輸拚上中將",
-          "url": "https://www.chinatimes.com/realtimenews/20261226001788-260417",
-          "source": "中時新聞網"
+          "title": "Parents who bonded with dying baby over books set up library",
+          "url": "https://www.bbc.co.uk/news/articles/c8lyywq3zr30o",
+          "source": "BBC"
         }
       ],
       "source": "google_trends_rss"
     },
     {
-      "term": "狄鶯",
+      "term": "兒少成長津貼",
       "traffic_label": "200+",
-      "published": "Sat, 26 Dec 2026 22:50:00 -0800",
+      "published": "Sun, 27 Dec 2026 23:30:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "cuba",
+      "traffic_label": "1000+",
+      "published": "Sun, 27 Dec 2026 23:20:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "獨家／狄鶯西進唱歌仔戲！合作當紅小生「小楊懷民」 驚人背景曝光",
-          "url": "https://tw.news.yahoo.com/%E7%8D%A8%E5%AE%B6-%E7%8B%84%E9%B6%AF%E8%A5%BF%E9%80%B2%E5%94%B1%E6%AD%8C%E4%BB%94%E6%88%B2-%E5%90%88%E4%BD%9C%E7%95%B6%E7%B4%85%E5%B0%8F%E7%94%9F-%E5%B0%8F%E6%A5%8A%E6%87%B7%E6%B0%91-%E9%A9%9A%E4%BA%BA%E8%83%8C%E6%99%AF%E6%9B%9D%E5%85%89-024800245.html",
-          "source": "Yahoo新聞"
+          "title": "US launches strike on Cuba, Trump says",
+          "url": "https://www.cnn.com/2026/12/28/politics/us-strike-cuba-trump-hnk",
+          "source": "CNN"
         },
         {
-          "title": "獨家》葉青、狄鶯師徒決裂延燒！郭美珠爆歌仔戲圈秘辛：我不是蹭流量- 娛樂",
-          "url": "https://www.chinatimes.com/realtimenews/20261226002129-260404",
-          "source": "中時新聞網"
+          "title": "US hit military targets in Cuba, says Trump",
+          "url": "https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/",
+          "source": "Reuters"
         },
         {
-          "title": "狄鶯才遭恩師切割！全身紅露面笑喊「我是溫州人」 赴陸回爺奶家鄉",
-          "url": "https://news.tvbs.com.tw/entertainment/drama/4070753",
+          "title": "U.S. military launches strikes against Cuba following weeks of anticipated action, Trump says",
+          "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
+          "source": "CBS News"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "日經平均指數",
+      "traffic_label": "200+",
+      "published": "Sun, 27 Dec 2026 23:10:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "《日股早盤》半導體軟 日經跌235點；MLCC漲 - 總體經濟 - 新聞",
+          "url": "https://m.moneydj.com/news/macroeconomics/72f2d5a5-1f66-4e6c-81b4-223264fe30af",
+          "source": "MoneyDJ理財網"
+        },
+        {
+          "title": "美股連兩週收紅走高 中日股市週五聖誕交易清淡同步跌逾0.6%",
+          "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E9%80%A3%E5%85%A9%E9%80%B1%E6%94%B6%E7%B4%85%E8%B5%B0%E9%AB%98-%E4%B8%AD%E6%97%A5%E8%82%A1%E5%B8%82%E9%80%B1%E4%BA%94%E8%81%96%E8%AA%95%E4%BA%A4%E6%98%93%E6%B8%85%E6%B7%A1%E5%90%8C%E6%AD%A5%E8%B7%8C%E9%80%BE0-6-225442951.html",
+          "source": "Yahoo股市"
+        },
+        {
+          "title": "日股收盤／日經跌370點 半導體股拖累、午後一度跌逾460點 | 優分析",
+          "url": "https://today.line.me/tw/v3/article/gzWkYRG",
+          "source": "LINE TODAY"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "asml",
+      "traffic_label": "200+",
+      "published": "Sun, 27 Dec 2026 23:10:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "Trump weigert plots wet te ondertekenen die ASML kan raken, maar houdt die niet tegen",
+          "url": "https://nos.nl/artikel/2645564-trump-weigert-plots-wet-te-ondertekenen-die-asml-kan-raken-maar-houdt-die-niet-tegen",
+          "source": "NOS"
+        },
+        {
+          "title": "Aziatische beurzen openen laatste beursweek lager",
+          "url": "https://www.deaandeelhouder.nl/nieuws/2026/12/28/aziatische-beurzen-openen-laatste-beursweek-lager/",
+          "source": "De AandeelHouder"
+        },
+        {
+          "title": "Nieuwe Amerikaanse chipwet kan volgende week voor onrust op financiële markten zorgen",
+          "url": "https://nieuws.btcdirect.eu/nieuwe-amerikaanse-chipwet-kan-volgende-week-voor-onrust-op-financiele-markten-zorgen/",
+          "source": "BLOX | Nieuws"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "快閃記憶體",
+      "traffic_label": "200+",
+      "published": "Sun, 27 Dec 2026 23:10:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "快閃記憶體價格崩近6成！股東笑不出來 股海老牛反喊「太好了」原因曝光",
+          "url": "https://tw.stock.yahoo.com/news/%E5%BF%AB%E9%96%83%E8%A8%98%E6%86%B6%E9%AB%94%E5%83%B9%E6%A0%BC%E5%B4%A9%E8%BF%916%E6%88%90-%E8%82%A1%E6%9D%B1%E7%AC%91%E4%B8%8D%E5%87%BA%E4%BE%86-%E8%82%A1%E6%B5%B7%E8%80%81%E7%89%9B%E5%8F%8D%E5%96%8A-%E5%A4%AA%E5%A5%BD%E4%BA%86-%E5%8E%9F%E5%9B%A0%E6%9B%9D%E5%85%89-032500322.html",
+          "source": "Yahoo股市"
+        },
+        {
+          "title": "記憶體不是不夠用嗎？PC、伺服器業者開始拋售庫存",
+          "url": "https://technews.tw/2026/12/28/pc-and-server-vendors-offload-memory-inventory/",
+          "source": "TechNews 科技新報"
+        },
+        {
+          "title": "崩跌59％震撼彈！快閃記憶體打回原形「一文看懂南亞科、威剛、群聯誰抗跌」專家點名這時間點恐爆更大拋售潮- 上市櫃",
+          "url": "https://wantrich.chinatimes.com/news/20261228900005-420101",
+          "source": "旺得富理財網"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "2887",
+      "traffic_label": "200+",
+      "published": "Sun, 27 Dec 2026 23:10:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "4919",
+      "traffic_label": "100+",
+      "published": "Sun, 27 Dec 2026 23:10:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "1536",
+      "traffic_label": "2000+",
+      "published": "Sun, 27 Dec 2026 23:00:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "和大開盤直攻漲停！人形機器人減速機布局添想像空間",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5685450",
+          "source": "自由財經"
+        },
+        {
+          "title": "13檔機器人概念股一次看，誰已出貨、誰還在送樣？為何大摩看好和大、上銀？",
+          "url": "https://www.bnext.com.tw/article/93669/robot-concept-stocks-taiwan-2026",
+          "source": "數位時代"
+        },
+        {
+          "title": "大摩估2050年機器人產值達25兆美元 和大、穎漢亮燈漲停",
+          "url": "https://news.tvbs.com.tw/money/4071429",
           "source": "TVBS新聞"
         }
       ],
       "source": "google_trends_rss"
     },
     {
-      "term": "駭客",
-      "traffic_label": "100+",
-      "published": "Sat, 26 Dec 2026 22:30:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "大陸50多家企業帳戶遭駭客AI入侵 有公司數百萬遭盜",
-          "url": "https://money.udn.com/money/story/5603/9964553?from=edn_search_tag_result",
-          "source": "經濟日報"
-        },
-        {
-          "title": "金管會證實13家銀行爆盜轉！資安風暴催生帳戶安全險新商機",
-          "url": "https://tw.news.yahoo.com/%E9%87%91%E7%AE%A1%E6%9C%83%E8%AD%89%E5%AF%A613%E5%AE%B6%E9%8A%80%E8%A1%8C%E7%88%86%E7%9B%9C%E8%BD%89-%E8%B3%87%E5%AE%89%E9%A2%A8%E6%9A%B4%E5%82%AC%E7%94%9F%E5%B8%B3%E6%88%B6%E5%AE%89%E5%85%A8%E9%9A%AA%E6%96%B0%E5%95%86%E6%A9%9F-085600720.html",
-          "source": "Yahoo新聞"
-        },
-        {
-          "title": "陸首見AI駭客入侵金融系統50多家支付機構受害- 兩岸",
-          "url": "https://www.ctee.com.tw/news/20261227700337-430804",
-          "source": "工商時報"
-        }
-      ],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "pchome online新闻",
-      "traffic_label": "100+",
-      "published": "Sat, 26 Dec 2026 22:10:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "不畏寒暑守護家園26年嘉義市頂庄里守望相助隊獲評特優| 雲嘉南| 地方",
-          "url": "https://udn.com/news/story/7326/9964638",
-          "source": "UDN"
-        },
-        {
-          "title": "頂庄守望相助隊26周年 王美惠感謝隊員無私守護治安",
-          "url": "https://n.yam.com/Article/20261227422134",
-          "source": "蕃新聞"
-        },
-        {
-          "title": "港灣新聞網 / 從社區巡守走向全民識詐！前鎮警串聯金融與民間力量 打造基層治安防護網",
-          "url": "https://enn.tw/826173/",
-          "source": "ENN台灣電報"
-        }
-      ],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "警察",
-      "traffic_label": "500+",
-      "published": "Sat, 26 Dec 2026 21:50:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "加給留得住警察嗎？從五年辭職人數翻倍，反思警政體制與勤務制度改革",
-          "url": "https://www.thenewslens.com/article/271862",
-          "source": "TNL The News Lens 關鍵評論網"
-        },
-        {
-          "title": "【專家之眼】守夜之後請交出護警成績單| 政治 | 要聞",
-          "url": "https://udn.com/news/story/6656/9963695",
-          "source": "UDN"
-        },
-        {
-          "title": "出勤「10分鐘到場」成催命符？游毓蘭揭「基層3大困境」：誰來守護活著的警察",
-          "url": "https://www.mirrordaily.news/story/105888",
-          "source": "鏡報"
-        }
-      ],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "謝伊·吉爾傑斯-亞歷山大",
+      "term": "全昭旻",
       "traffic_label": "200+",
-      "published": "Sat, 26 Dec 2026 21:50:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "Shai Gilgeous-Alexander to debut new Nike shoe in Christmas Day game - The Athletic",
-          "url": "https://www.nytimes.com/athletic/7886626/2026/12/25/shai-gilgeous-alexander-nike-thunder-christmas-shoe-converse/",
-          "source": "The New York Times"
-        },
-        {
-          "title": "Shai Gilgeous-Alexander’s Debut Nike Sneaker Has Landed",
-          "url": "https://www.gq.com/story/nike-shai-002-debut-12-25-2026",
-          "source": "GQ"
-        },
-        {
-          "title": "Shai Gilgeous-Alexander isn’t just designing sneakers. He’s building a world at Nike",
-          "url": "https://andscape.com/features/shai-gilgeous-alexander-nike-shai-002-signature-sneakers-debut-christmas/",
-          "source": "Andscape"
-        }
-      ],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "太平山國家森林遊樂區",
-      "traffic_label": "200+",
-      "published": "Sat, 26 Dec 2026 21:30:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "太平山驚現「樹冰」！20縣市低溫特報",
-          "url": "https://news.ebc.net.tw/news/living/587719",
-          "source": "東森新聞"
-        },
-        {
-          "title": "太平山現況曝光了！1333人搶上山追雪 車流「一度回堵至家源橋」",
-          "url": "https://tw.news.yahoo.com/%E5%A4%AA%E5%B9%B3%E5%B1%B1%E7%8F%BE%E6%B3%81%E6%9B%9D%E5%85%89%E4%BA%86-1333%E4%BA%BA%E6%90%B6%E4%B8%8A%E5%B1%B1%E8%BF%BD%E9%9B%AA-%E8%BB%8A%E6%B5%81-%E5%BA%A6%E5%9B%9E%E5%A0%B5%E8%87%B3%E5%AE%B6%E6%BA%90%E6%A9%8B-011400663.html",
-          "source": "Yahoo新聞"
-        },
-        {
-          "title": "宜蘭太平山飄冰霰 吸引逾4200人欣賞銀白世界",
-          "url": "https://www.rti.org.tw/news?uid=3&pid=1059820",
-          "source": "Rti 中央廣播電臺"
-        }
-      ],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "告訴我關於晶華軒在社群平台留言取消顧客訂位的最新爭議細節",
-      "traffic_label": "200+",
-      "published": "Sat, 26 Dec 2026 21:20:00 -0800",
+      "published": "Sun, 27 Dec 2026 22:50:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "蔣得勇",
-      "traffic_label": "200+",
-      "published": "Sat, 26 Dec 2026 21:10:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "蔣友柏突脫口「人都是犯賤的」！帥兒罕見露面 21歲練得跟老爸一樣壯",
-          "url": "https://tw.news.yahoo.com/%E8%94%A3%E5%8F%8B%E6%9F%8F%E7%AA%81%E8%84%AB%E5%8F%A3-%E4%BA%BA%E9%83%BD%E6%98%AF%E7%8A%AF%E8%B3%A4%E7%9A%84-%E5%B8%A5%E5%85%92%E7%BD%95%E8%A6%8B%E9%9C%B2%E9%9D%A2-21%E6%AD%B2%E7%B7%B4%E5%BE%97%E8%B7%9F%E8%80%81%E7%88%B8-%E6%A8%A3%E5%A3%AF-130744141.html",
-          "source": "Yahoo新聞"
-        },
-        {
-          "title": "蔣友柏21歲兒子練超壯！父子「猛男同框」他脫口：人都是犯賤",
-          "url": "https://www.ftvnews.com.tw/news/detail/2026C26W0451",
-          "source": "民視新聞網"
-        },
-        {
-          "title": "蔣家第五代、蔣友柏帥兒罕見露臉！21歲蔣得勇肌肉練得比爸爸還壯 | 綜藝 | 娛樂",
-          "url": "https://www.nownews.com/news/6903939",
-          "source": "NOWnews今日新聞"
-        }
-      ],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "寒流",
-      "traffic_label": "50000+",
-      "published": "Sat, 26 Dec 2026 20:30:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "24小時內 82人沒生命跡象",
-          "url": "https://news.ebc.net.tw/news/society/587749",
-          "source": "東森新聞"
-        },
-        {
-          "title": "今晚低溫恐跌破10度！冷氣團接力來襲 跨年、元旦天氣一次看",
-          "url": "https://tw.news.yahoo.com/%E4%BB%8A%E6%99%9A%E4%BD%8E%E6%BA%AB%E6%81%90%E8%B7%8C%E7%A0%B410%E5%BA%A6-%E5%86%B7%E6%B0%A3%E5%9C%98%E6%8E%A5%E5%8A%9B%E4%BE%86%E8%A5%B2-%E8%B7%A8%E5%B9%B4-%E5%85%83%E6%97%A6%E5%A4%A9%E6%B0%A3-%E6%AC%A1%E7%9C%8B-040404989.html",
-          "source": "Yahoo新聞"
-        },
-        {
-          "title": "新北富貴角最低溫僅7.8℃ 元旦再有新一波大陸冷氣團南下",
-          "url": "https://news.pts.org.tw/article/841831",
-          "source": "公視新聞"
-        }
-      ],
       "source": "google_trends_rss"
     }
   ],
