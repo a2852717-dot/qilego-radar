@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T08:05:04.374526+00:00",
+  "updated_at": "2026-12-29T08:19:10.391240+00:00",
   "source": {
     "name": "Google Trends 台灣每日熱門搜尋 RSS",
     "url": "https://trends.google.com/trending/rss?geo=TW",
@@ -13,177 +13,145 @@
   },
   "records": [
     {
-      "term": "bbc",
-      "traffic_label": "100+",
-      "published": "Sun, 27 Dec 2026 23:40:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "I love period dramas — an underrated 2000s BBC miniseries is 4 hours of perfection",
-          "url": "https://www.mirror.co.uk/tv/tv-news/perfect-period-drama-bbc-free-38007095",
-          "source": "The Mirror"
-        },
-        {
-          "title": "Why students in this university city face a 'housing curse'",
-          "url": "https://au.news.yahoo.com/why-students-university-city-face-072537039.html",
-          "source": "Yahoo News Australia"
-        },
-        {
-          "title": "Parents who bonded with dying baby over books set up library",
-          "url": "https://www.bbc.co.uk/news/articles/c8lyywq3zr30o",
-          "source": "BBC"
-        }
-      ],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "兒少成長津貼",
-      "traffic_label": "200+",
-      "published": "Sun, 27 Dec 2026 23:30:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "cuba",
-      "traffic_label": "1000+",
-      "published": "Sun, 27 Dec 2026 23:20:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "US launches strike on Cuba, Trump says",
-          "url": "https://www.cnn.com/2026/12/28/politics/us-strike-cuba-trump-hnk",
-          "source": "CNN"
-        },
-        {
-          "title": "US hit military targets in Cuba, says Trump",
-          "url": "https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/",
-          "source": "Reuters"
-        },
-        {
-          "title": "U.S. military launches strikes against Cuba following weeks of anticipated action, Trump says",
-          "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
-          "source": "CBS News"
-        }
-      ],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "日經平均指數",
-      "traffic_label": "200+",
-      "published": "Sun, 27 Dec 2026 23:10:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "《日股早盤》半導體軟 日經跌235點；MLCC漲 - 總體經濟 - 新聞",
-          "url": "https://m.moneydj.com/news/macroeconomics/72f2d5a5-1f66-4e6c-81b4-223264fe30af",
-          "source": "MoneyDJ理財網"
-        },
-        {
-          "title": "美股連兩週收紅走高 中日股市週五聖誕交易清淡同步跌逾0.6%",
-          "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E9%80%A3%E5%85%A9%E9%80%B1%E6%94%B6%E7%B4%85%E8%B5%B0%E9%AB%98-%E4%B8%AD%E6%97%A5%E8%82%A1%E5%B8%82%E9%80%B1%E4%BA%94%E8%81%96%E8%AA%95%E4%BA%A4%E6%98%93%E6%B8%85%E6%B7%A1%E5%90%8C%E6%AD%A5%E8%B7%8C%E9%80%BE0-6-225442951.html",
-          "source": "Yahoo股市"
-        },
-        {
-          "title": "日股收盤／日經跌370點 半導體股拖累、午後一度跌逾460點 | 優分析",
-          "url": "https://today.line.me/tw/v3/article/gzWkYRG",
-          "source": "LINE TODAY"
-        }
-      ],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "asml",
-      "traffic_label": "200+",
-      "published": "Sun, 27 Dec 2026 23:10:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "Trump weigert plots wet te ondertekenen die ASML kan raken, maar houdt die niet tegen",
-          "url": "https://nos.nl/artikel/2645564-trump-weigert-plots-wet-te-ondertekenen-die-asml-kan-raken-maar-houdt-die-niet-tegen",
-          "source": "NOS"
-        },
-        {
-          "title": "Aziatische beurzen openen laatste beursweek lager",
-          "url": "https://www.deaandeelhouder.nl/nieuws/2026/12/28/aziatische-beurzen-openen-laatste-beursweek-lager/",
-          "source": "De AandeelHouder"
-        },
-        {
-          "title": "Nieuwe Amerikaanse chipwet kan volgende week voor onrust op financiële markten zorgen",
-          "url": "https://nieuws.btcdirect.eu/nieuwe-amerikaanse-chipwet-kan-volgende-week-voor-onrust-op-financiele-markten-zorgen/",
-          "source": "BLOX | Nieuws"
-        }
-      ],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "快閃記憶體",
-      "traffic_label": "200+",
-      "published": "Sun, 27 Dec 2026 23:10:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [
-        {
-          "title": "快閃記憶體價格崩近6成！股東笑不出來 股海老牛反喊「太好了」原因曝光",
-          "url": "https://tw.stock.yahoo.com/news/%E5%BF%AB%E9%96%83%E8%A8%98%E6%86%B6%E9%AB%94%E5%83%B9%E6%A0%BC%E5%B4%A9%E8%BF%916%E6%88%90-%E8%82%A1%E6%9D%B1%E7%AC%91%E4%B8%8D%E5%87%BA%E4%BE%86-%E8%82%A1%E6%B5%B7%E8%80%81%E7%89%9B%E5%8F%8D%E5%96%8A-%E5%A4%AA%E5%A5%BD%E4%BA%86-%E5%8E%9F%E5%9B%A0%E6%9B%9D%E5%85%89-032500322.html",
-          "source": "Yahoo股市"
-        },
-        {
-          "title": "記憶體不是不夠用嗎？PC、伺服器業者開始拋售庫存",
-          "url": "https://technews.tw/2026/12/28/pc-and-server-vendors-offload-memory-inventory/",
-          "source": "TechNews 科技新報"
-        },
-        {
-          "title": "崩跌59％震撼彈！快閃記憶體打回原形「一文看懂南亞科、威剛、群聯誰抗跌」專家點名這時間點恐爆更大拋售潮- 上市櫃",
-          "url": "https://wantrich.chinatimes.com/news/20261228900005-420101",
-          "source": "旺得富理財網"
-        }
-      ],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "2887",
-      "traffic_label": "200+",
-      "published": "Sun, 27 Dec 2026 23:10:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "4919",
-      "traffic_label": "100+",
-      "published": "Sun, 27 Dec 2026 23:10:00 -0800",
-      "link": "https://trends.google.com/trending/rss?geo=TW",
-      "related_news": [],
-      "source": "google_trends_rss"
-    },
-    {
-      "term": "1536",
+      "term": "00406a 配 息",
       "traffic_label": "2000+",
-      "published": "Sun, 27 Dec 2026 23:00:00 -0800",
+      "published": "Tue, 29 Dec 2026 00:00:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [
         {
-          "title": "和大開盤直攻漲停！人形機器人減速機布局添想像空間",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5685450",
-          "source": "自由財經"
+          "title": "00406A下市機率有多高？陳重銘肯定句「很難」 曝雙面刃特性：股災可抄底",
+          "url": "https://tw.stock.yahoo.com/news/00406a%E4%B8%8B%E5%B8%82%E6%A9%9F%E7%8E%87%E6%9C%89%E5%A4%9A%E9%AB%98-%E9%99%B3%E9%87%8D%E9%8A%98%E8%82%AF%E5%AE%9A%E5%8F%A5-%E5%BE%88%E9%9B%A3-%E6%9B%9D%E9%9B%99%E9%9D%A2%E5%88%83%E7%89%B9%E6%80%A7-%E8%82%A1%E7%81%BD%E5%8F%AF%E6%8A%84%E5%BA%95-042200626.html",
+          "source": "Yahoo股市"
         },
         {
-          "title": "13檔機器人概念股一次看，誰已出貨、誰還在送樣？為何大摩看好和大、上銀？",
-          "url": "https://www.bnext.com.tw/article/93669/robot-concept-stocks-taiwan-2026",
-          "source": "數位時代"
+          "title": "2330 台積電 - 崩盤是撿高配息的好時機🔥 - 股市爆料同學會",
+          "url": "https://www.cmoney.tw/forum/article/192544061",
+          "source": "CMoney"
         },
         {
-          "title": "大摩估2050年機器人產值達25兆美元 和大、穎漢亮燈漲停",
-          "url": "https://news.tvbs.com.tw/money/4071429",
-          "source": "TVBS新聞"
+          "title": "半年慘賠4成ETF！78.38 萬受益人「這檔主動式」爆量58萬張股價卻萎靡 2族群同步緩跌",
+          "url": "https://www.ftnn.com.tw/news/608888",
+          "source": "FTNN 新聞網"
         }
       ],
       "source": "google_trends_rss"
     },
     {
-      "term": "全昭旻",
+      "term": "味全龍小龍女權喜原等4人離隊的最新消息與動向",
       "traffic_label": "200+",
-      "published": "Sun, 27 Dec 2026 22:50:00 -0800",
+      "published": "Tue, 29 Dec 2026 00:00:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "成長 津貼",
+      "traffic_label": "2000+",
+      "published": "Mon, 28 Dec 2026 23:30:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "「0至18歲兒少成長津貼」每月5千元 不限明年出生兒童 元旦開放申請",
+          "url": "https://udn.com/news/story/7266/9966220",
+          "source": "UDN"
+        },
+        {
+          "title": "最多領108萬！0至18歲成長津貼來了金額、申請資格一次看- 要聞",
+          "url": "https://www.ctee.com.tw/news/20261229701441-430104",
+          "source": "工商時報"
+        },
+        {
+          "title": "成長津貼預計1/1開放申請！從出生領到18歲「共108萬」，領取資格、何時發放一次看",
+          "url": "https://www.bnext.com.tw/article/93679/growth-allowance-2027-application",
+          "source": "數位時代"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "請告訴我西武獅球員林安可遭球迷跟蹤回家討簽名的最新消息與回應細節。",
+      "traffic_label": "200+",
+      "published": "Mon, 28 Dec 2026 23:30:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "台中公車",
+      "traffic_label": "500+",
+      "published": "Mon, 28 Dec 2026 23:00:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "2449",
+      "traffic_label": "100+",
+      "published": "Mon, 28 Dec 2026 23:00:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "50嵐漲價",
+      "traffic_label": "200+",
+      "published": "Mon, 28 Dec 2026 22:40:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "50嵐要漲價了！多數品項貴5元以上迷客夏等手搖飲業者這麼說- 產業",
+          "url": "https://www.ctee.com.tw/news/20261229701584-430503",
+          "source": "工商時報"
+        },
+        {
+          "title": "50嵐北區明起漲價「估最多貴15元」　中、南區明年1/4起跟進",
+          "url": "https://travel.ettoday.net/article/3296348.htm",
+          "source": "ETtoday旅遊雲"
+        },
+        {
+          "title": "50嵐漲價確定了！北區12/30全面調整價格 中區、南區：明年1/4起 | 美食旅遊 | 生活",
+          "url": "https://www.nownews.com/news/6904418",
+          "source": "NOWnews今日新聞"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "阮慕驊",
+      "traffic_label": "500+",
+      "published": "Mon, 28 Dec 2026 22:40:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [
+        {
+          "title": "別再買重複的ETF！阮慕驊：「明年天崩開局」反而是好事",
+          "url": "https://tw.stock.yahoo.com/news/%E5%88%A5%E5%86%8D%E8%B2%B7%E9%87%8D%E8%A4%87%E7%9A%84etf-%E9%98%AE%E6%85%95%E9%A9%8A-%E6%98%8E%E5%B9%B4%E5%A4%A9%E5%B4%A9%E9%96%8B%E5%B1%80-%E5%8F%8D%E8%80%8C%E6%98%AF%E5%A5%BD%E4%BA%8B-030200313.html",
+          "source": "Yahoo股市"
+        },
+        {
+          "title": "2027年台股衝57K！12家投顧點名22檔抱股過年名單台積電、聯發科、大立光入列- 日報",
+          "url": "https://www.ctee.com.tw/news/20261229700065-439901",
+          "source": "工商時報"
+        },
+        {
+          "title": "國泰證期:明年台股上肥下瘦，台積電法說將成轉折 - 頭條新聞 - 新聞",
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=6d901f97-d98d-440e-a651-c8d6a470e6b7",
+          "source": "MoneyDJ理財網"
+        }
+      ],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "2353",
+      "traffic_label": "100+",
+      "published": "Mon, 28 Dec 2026 22:40:00 -0800",
+      "link": "https://trends.google.com/trending/rss?geo=TW",
+      "related_news": [],
+      "source": "google_trends_rss"
+    },
+    {
+      "term": "2059",
+      "traffic_label": "500+",
+      "published": "Mon, 28 Dec 2026 22:30:00 -0800",
       "link": "https://trends.google.com/trending/rss?geo=TW",
       "related_news": [],
       "source": "google_trends_rss"
